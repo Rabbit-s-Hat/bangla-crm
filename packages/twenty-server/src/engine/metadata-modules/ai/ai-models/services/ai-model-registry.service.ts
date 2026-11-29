@@ -13,8 +13,6 @@ import {
   parseAiModelVariantId,
 } from 'twenty-shared/ai';
 
-import { MAX_SEATS_WITHOUT_ENTERPRISE_KEY } from 'src/engine/core-modules/enterprise/constants/max-seats-without-organization-key.constant';
-import { CustomAiProviderAccessService } from 'src/engine/core-modules/enterprise/services/custom-ai-provider-access.service';
 import { ConfigVariablesGroup } from 'src/engine/core-modules/twenty-config/enums/config-variables-group.enum';
 import { ConfigGroupHashService } from 'src/engine/core-modules/twenty-config/services/config-group-hash.service';
 import {
@@ -22,6 +20,10 @@ import {
   AiExceptionCode,
 } from 'src/engine/metadata-modules/ai/ai.exception';
 import { AiModelPreferencesService } from 'src/engine/metadata-modules/ai/ai-models/services/ai-model-preferences.service';
+import {
+  CUSTOM_AI_PROVIDER_MAX_USERS,
+  CustomAiProviderAllowanceService,
+} from 'src/engine/metadata-modules/ai/ai-models/services/custom-ai-provider-allowance.service';
 import { ProviderConfigService } from 'src/engine/metadata-modules/ai/ai-models/services/provider-config.service';
 import {
   SdkProviderFactoryService,
@@ -101,17 +103,17 @@ export class AiModelRegistryService {
     private readonly sdkProviderFactory: SdkProviderFactoryService,
     private readonly preferencesService: AiModelPreferencesService,
     private readonly configGroupHashService: ConfigGroupHashService,
-    private readonly customAiProviderAccessService: CustomAiProviderAccessService,
+    private readonly customAiProviderAllowanceService: CustomAiProviderAllowanceService,
   ) {}
 
-  // rebuilt lazily when the LLM config hash changes; seats are not in that hash, so the custom-provider entitlement
-  // is compared too and an instance past the threshold loses its custom models on the next read
+  // rebuilt lazily when the LLM config hash changes; the user count is not in that hash, so the custom-provider
+  // allowance is compared too and an instance past the allowance loses its custom models on the next read
   private ensureFresh(): void {
     const configHash = this.configGroupHashService.computeHash(
       ConfigVariablesGroup.LLM,
     );
     const areCustomProvidersAllowed =
-      this.customAiProviderAccessService.getCachedHasAccess();
+      this.customAiProviderAllowanceService.getCachedIsAllowed();
 
     if (
       configHash === this.currentConfigHash &&
@@ -663,7 +665,7 @@ export class AiModelRegistryService {
     );
   }
 
-  // a model dropped past the complimentary threshold would otherwise look like a typo
+  // a custom model dropped past the allowance would otherwise look like a typo
   private buildModelNotFoundMessage(modelId: string): string {
     const message = `Model with ID ${modelId} not found`;
 
@@ -680,7 +682,7 @@ export class AiModelRegistryService {
       return message;
     }
 
-    return `${message}. Custom AI providers require a valid enterprise key above ${MAX_SEATS_WITHOUT_ENTERPRISE_KEY} seats.`;
+    return `${message}. Custom AI providers are available for up to ${CUSTOM_AI_PROVIDER_MAX_USERS} users; use a built-in provider such as OpenRouter instead.`;
   }
 
   private createDefaultConfigForCustomModel(
