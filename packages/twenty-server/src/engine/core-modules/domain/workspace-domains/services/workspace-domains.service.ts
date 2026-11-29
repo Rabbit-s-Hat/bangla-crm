@@ -75,7 +75,7 @@ export class WorkspaceDomainsService {
       order: {
         createdAt: 'DESC',
       },
-      relations: ['workspaceSsoIdentityProviders'],
+      relations: [],
     });
 
     if (workspaces.length > 1) {
@@ -126,7 +126,7 @@ export class WorkspaceDomainsService {
 
       const registeredPublicDomain = await this.publicDomainRepository.findOne({
         where: { domain: hostname },
-        relations: ['workspace', 'workspace.workspaceSsoIdentityProviders'],
+        relations: ['workspace'],
       });
 
       if (isDefined(registeredPublicDomain)) {
@@ -140,7 +140,7 @@ export class WorkspaceDomainsService {
       const workspaceFromSubdomain = isDefined(subdomain)
         ? ((await this.workspaceRepository.findOne({
             where: { subdomain },
-            relations: ['workspaceSsoIdentityProviders'],
+            relations: [],
           })) ?? undefined)
         : undefined;
 
@@ -164,7 +164,7 @@ export class WorkspaceDomainsService {
     const workspaceFromCustomDomainOrSubdomain =
       (await this.workspaceRepository.findOne({
         where,
-        relations: ['workspaceSsoIdentityProviders'],
+        relations: [],
       })) ?? undefined;
 
     if (isDefined(workspaceFromCustomDomainOrSubdomain) || !isDefined(domain)) {
@@ -177,7 +177,7 @@ export class WorkspaceDomainsService {
 
     const publicDomain = await this.publicDomainRepository.findOne({
       where: { domain },
-      relations: ['workspace', 'workspace.workspaceSsoIdentityProviders'],
+      relations: ['workspace'],
     });
 
     return {

@@ -12,8 +12,6 @@ import { SettingsSecurityAuthBypassOptionsList } from '@/settings/security/compo
 import { SettingsSecurityAuthProvidersOptionsList } from '@/settings/security/components/SettingsSecurityAuthProvidersOptionsList';
 import { SettingsSecurityEditableProfileFields } from '@/settings/security/components/SettingsSecurityEditableProfileFields';
 import { SettingsSecurityIframeOrigins } from '@/settings/security/components/SettingsSecurityIframeOrigins';
-import { SettingsSsoIdentitiesProvidersListCard } from '@/settings/security/components/sso/SettingsSsoIdentitiesProvidersListCard';
-import { ssoIdentitiesProvidersState } from '@/settings/security/states/ssoIdentitiesProvidersState';
 import { ImpersonationSwitch } from '@/settings/workspace/components/ImpersonationSwitch';
 import { useAtomState } from '@/ui/utilities/state/jotai/hooks/useAtomState';
 import { useAtomStateValue } from '@/ui/utilities/state/jotai/hooks/useAtomStateValue';
@@ -25,10 +23,7 @@ import { IconClockHour8, IconHistory, IconTrash } from 'twenty-ui/icon';
 import { Card } from 'twenty-ui/primitives/surfaces';
 import { themeCssVariables } from 'twenty-ui/theme';
 import { useDebouncedCallback } from 'use-debounce';
-import {
-  BillingEntitlementKey,
-  UpdateWorkspaceDocument,
-} from '~/generated-metadata/graphql';
+import { UpdateWorkspaceDocument } from '~/generated-metadata/graphql';
 import { OrganizationAdornment } from '~/pages/settings/enterprise/components/OrganizationAdornment';
 
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
@@ -57,7 +52,6 @@ export const SettingsSecuritySettings = () => {
   );
   const isClickHouseConfigured = useAtomStateValue(isClickHouseConfiguredState);
   const authProviders = useAtomStateValue(authProvidersState);
-  const ssoIdentitiesProviders = useAtomStateValue(ssoIdentitiesProvidersState);
   const [currentWorkspace, setCurrentWorkspace] = useAtomState(
     currentWorkspaceState,
   );
@@ -127,7 +121,8 @@ export const SettingsSecuritySettings = () => {
 
   const roles = useSettingsAllRoles();
 
-  const hasSsoIdentityProviders = ssoIdentitiesProviders.length > 0;
+  // BanglaCRM: enterprise SSO is not part of this build, so the SSO bypass section never applies.
+  const hasSsoIdentityProviders = false;
   const hasDirectAuthEnabled =
     currentWorkspace?.isGoogleAuthEnabled ||
     currentWorkspace?.isMicrosoftAuthEnabled ||
@@ -144,33 +139,12 @@ export const SettingsSecuritySettings = () => {
   const hasEnterpriseAccess =
     currentWorkspace?.hasValidEnterpriseValidityToken === true;
   const isEventLogsEnabled = hasEnterpriseAccess && isClickHouseConfigured;
-  const hasSsoEntitlement =
-    currentWorkspace?.billingEntitlements?.some(
-      (entitlement) =>
-        entitlement.key === BillingEntitlementKey.SSO && entitlement.value,
-    ) === true;
 
   return (
     <>
       <SettingsRolesQueryEffect />
       <StyledMainContent>
         <StyledSectionContainer>
-          <Section.Root>
-            <Section.Header
-              title={t`SSO`}
-              description={t`Configure an SSO connection`}
-              adornment={<OrganizationAdornment />}
-            />
-            {hasSsoEntitlement ? (
-              <SettingsSsoIdentitiesProvidersListCard />
-            ) : (
-              <SettingsEnterpriseFeatureGateCard
-                title={t`Organization feature`}
-                description={t`Upgrade to Organization to configure SSO.`}
-                buttonTitle={t`Activate`}
-              />
-            )}
-          </Section.Root>
         </StyledSectionContainer>
 
         <Section.Root>

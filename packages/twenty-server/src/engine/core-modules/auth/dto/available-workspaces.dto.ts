@@ -1,19 +1,18 @@
-/* @license Enterprise */
-
 import { Field, ObjectType } from '@nestjs/graphql';
 
 import { UUIDScalarType } from 'src/engine/api/graphql/workspace-schema-builder/graphql-types/scalars';
-import { type SsoConfiguration } from 'src/engine/core-modules/sso/types/sso-configurations.type';
 import {
   IdentityProviderType,
   SsoIdentityProviderStatus,
-} from 'src/engine/core-modules/sso/workspace-sso-identity-provider.entity';
+} from 'src/engine/core-modules/auth/types/sso-identity-provider.enums';
 import { WorkspaceUrlsDTO } from 'src/engine/core-modules/workspace/dtos/workspace-urls.dto';
 
+// BanglaCRM: AGPL definition of the sign-in "available workspaces" types. The `sso` list keeps its GraphQL shape
+// for the front end but is always empty, because enterprise SSO is not part of this build.
 @ObjectType('SSOConnection')
 class SsoConnectionDTO {
   @Field(() => IdentityProviderType)
-  type: SsoConfiguration['type'];
+  type: IdentityProviderType;
 
   @Field(() => UUIDScalarType)
   id: string;
@@ -25,7 +24,7 @@ class SsoConnectionDTO {
   name: string;
 
   @Field(() => SsoIdentityProviderStatus)
-  status: SsoConfiguration['status'];
+  status: SsoIdentityProviderStatus;
 }
 
 @ObjectType('AvailableWorkspace')

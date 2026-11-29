@@ -310,7 +310,6 @@ export class ApprovedAccessDomainService {
     return this.approvedAccessDomainRepositoryUnscoped.find({
       relations: [
         'workspace',
-        'workspace.workspaceSsoIdentityProviders',
         'workspace.approvedAccessDomains',
       ],
       where: {
