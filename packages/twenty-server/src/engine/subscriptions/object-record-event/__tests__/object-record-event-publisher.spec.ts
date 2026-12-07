@@ -42,19 +42,10 @@ jest.mock(
   }),
 );
 
-jest.mock(
-  'src/engine/twenty-orm/utils/is-record-matching-rls-row-level-permission-predicate.util',
-  () => ({
-    isRecordMatchingRLSRowLevelPermissionPredicate: jest.fn(),
-  }),
-);
 
 const {
   buildRowLevelPermissionRecordFilter,
 } = require('src/engine/twenty-orm/utils/build-row-level-permission-record-filter.util');
-const {
-  isRecordMatchingRLSRowLevelPermissionPredicate,
-} = require('src/engine/twenty-orm/utils/is-record-matching-rls-row-level-permission-predicate.util');
 
 type MockObjectRecordEvent = {
   recordId: string;
@@ -320,9 +311,6 @@ describe('ObjectRecordEventPublisher', () => {
     };
 
     (buildRowLevelPermissionRecordFilter as jest.Mock).mockReturnValue({});
-    (
-      isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-    ).mockReturnValue(true);
 
     const module: TestingModule = await Test.createTestingModule({
       providers: [
@@ -586,9 +574,6 @@ describe('ObjectRecordEventPublisher', () => {
     });
 
     it('should not publish events when record does not match RLS filter', async () => {
-      (
-        isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-      ).mockReturnValue(false);
 
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
@@ -624,12 +609,6 @@ describe('ObjectRecordEventPublisher', () => {
     });
 
     it('should publish update events when only the BEFORE state matches the filter (record leaving the view)', async () => {
-      (
-        isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-      ).mockImplementation(
-        ({ record }: { record: { name?: string } }) =>
-          record.name === 'Open Company',
-      );
 
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
@@ -683,9 +662,6 @@ describe('ObjectRecordEventPublisher', () => {
 
 
     it('should not publish update events when neither state matches the filter', async () => {
-      (
-        isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-      ).mockReturnValue(false);
 
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
@@ -1262,16 +1238,16 @@ describe('ObjectRecordEventPublisher', () => {
 
       await service.publish(eventBatch as WorkspaceEventBatch<never>);
 
+      // The before snapshot matches the query filter, so the event is published
+      expect(mockSubscriptionService.publishToEventStream).toHaveBeenCalled();
+
+      const publishCall = (
+        mockSubscriptionService.publishToEventStream as jest.Mock
+      ).mock.calls[0][0];
+
       expect(
-        isRecordMatchingRLSRowLevelPermissionPredicate,
-      ).toHaveBeenCalledWith(
-        expect.objectContaining({
-          record: expect.objectContaining({
-            id: 'record-1',
-            name: 'Deleted Company',
-          }),
-        }),
-      );
+        publishCall.payload.objectRecordEventsWithQueryIds[0].queryIds,
+      ).toContain('query-1');
     });
 
     describe('subscribers without valid authentication', () => {

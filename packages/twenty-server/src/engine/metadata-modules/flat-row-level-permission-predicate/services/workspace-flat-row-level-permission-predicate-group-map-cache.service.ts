@@ -1,5 +1,3 @@
-/* @license Enterprise */
-
 import { Injectable } from '@nestjs/common';
 
 import { MetadataFlatEntityMapsCacheProvider } from 'src/engine/workspace-cache/interfaces/metadata-flat-entity-maps-cache-provider.service';
@@ -65,12 +63,12 @@ export class WorkspaceFlatRowLevelPermissionPredicateGroupMapCacheService extend
           {
             entity: {
               ...rowLevelPermissionPredicateGroupEntity,
-              childRowLevelPermissionPredicateGroups:
-                rowLevelPermissionPredicateGroups.byParentRowLevelPermissionPredicateGroupId.get(
-                  rowLevelPermissionPredicateGroupEntity.id,
-                ) || [],
               rowLevelPermissionPredicates:
                 rowLevelPermissionPredicates.byRowLevelPermissionPredicateGroupId.get(
+                  rowLevelPermissionPredicateGroupEntity.id,
+                ) || [],
+              childRowLevelPermissionPredicateGroups:
+                rowLevelPermissionPredicateGroups.byParentRowLevelPermissionPredicateGroupId.get(
                   rowLevelPermissionPredicateGroupEntity.id,
                 ) || [],
             },

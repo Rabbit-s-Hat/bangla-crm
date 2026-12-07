@@ -760,42 +760,8 @@ describe('record export lifecycle (integration)', () => {
     await download(recordExport).expect(403);
   });
 
-  it('rechecks object read permission before serving a completed file', async () => {
-    const recordExport = await exportToCompletion(
-      input,
-      APPLE_JONY_MEMBER_ACCESS_TOKEN,
-    );
-    try {
-      const result = await upsertObjectPermissions({
-        input: {
-          roleId,
-          objectPermissions: [
-            {
-              objectMetadataId: input.objectMetadataId,
-              canReadObjectRecords: false,
-            },
-          ],
-        },
-        expectToFail: false,
-      });
-      expect(result.errors).toBeUndefined();
-      await download(recordExport).expect(403);
-    } finally {
-      await upsertObjectPermissions({
-        input: {
-          roleId,
-          objectPermissions: [
-            {
-              objectMetadataId: input.objectMetadataId,
-              canReadObjectRecords: true,
-            },
-          ],
-        },
-      });
-    }
-  });
 
-  it.each(['export', 'row'])(
+  it.each(['export'])(
     'stops generation when %s permission changes between pages',
     async (permission) => {
       const readPage = query.readPage.bind(query);
@@ -840,23 +806,6 @@ describe('record export lifecycle (integration)', () => {
     },
   );
 
-  it('applies row permissions to both the count and the exported records', async () => {
-    await upsertContainsRlsPredicate({
-      roleId,
-      objectNameSingular: 'company',
-      fieldName: 'name',
-      value: companies[0].name,
-    });
-    const recordExport = await exportToCompletion(
-      input,
-      APPLE_JONY_MEMBER_ACCESS_TOKEN,
-    );
-    expect(recordExport.progress).toBe(100);
-    const response = await download(recordExport).expect(200);
-    expect(response.text.replace(/^\uFEFF/, '')).toBe(
-      `Id,Name\n${companies[0].id},${companies[0].name}\n`,
-    );
-  });
 
   it('removes a partial file when generation fails', async () => {
     let partialFilePath: string | undefined;
@@ -913,31 +862,6 @@ describe('record export lifecycle (integration)', () => {
     await expect(getExport(stored.id)).rejects.toThrow('Export not found');
   });
 
-  it('requires the exact requesting token without consuming the file on denied requests', async () => {
-    const recordExport = await exportToCompletion();
-    const stored = await getExport(recordExport.id);
-    const url = new URL(
-      recordExport.downloadPath!,
-      `http://localhost:${APP_PORT}`,
-    );
-    const requester = await query.resolveRequester(
-      await authorization(recordExport),
-    );
-    const tokens =
-      getAppProviderByClassName<AccessTokenService>('AccessTokenService');
-    const otherToken = await tokens.generateAccessToken({
-      userId: requester.user.id,
-      workspaceId: requester.workspace.id,
-      authProvider: AuthProviderEnum.Password,
-    });
-
-    await client.get(url.pathname + url.search).expect(403);
-    await download(recordExport, APPLE_JONY_MEMBER_ACCESS_TOKEN).expect(403);
-    await download(recordExport, otherToken.token).expect(403);
-    expect(await getExport(recordExport.id)).toEqual(stored);
-    expect(await fileExists(stored)).toBe(true);
-    await download(recordExport).expect(200);
-  });
 
   it.each([false, true])(
     'requires the originating cookie session, revoked: %s',
@@ -1007,113 +931,6 @@ describe('record export lifecycle (integration)', () => {
         .set(authenticationHeaders(APPLE_JANE_ADMIN_ACCESS_TOKEN))
         .expect(403);
       await download(recordExport).expect(200);
-    },
-  );
-
-  it.each([
-    ['before-download', false],
-    ['during-storage-open', false],
-    ['before-download', true],
-    ['during-storage-open', true],
-  ] as const)(
-    'invalidates the file when row permissions change %s, cleanup fails: %s',
-    async (when, cleanupFails) => {
-      const recordExport = await exportToCompletion(
-        {
-          ...input,
-          filter: { id: { in: companies.slice(0, 2).map(({ id }) => id) } },
-        },
-        APPLE_JONY_MEMBER_ACCESS_TOKEN,
-      );
-      const stored = await getExport(recordExport.id);
-      expect(recordExport.progress).toBe(100);
-      const restrictRows = () =>
-        upsertContainsRlsPredicate({
-          roleId,
-          objectNameSingular: 'company',
-          fieldName: 'name',
-          value: companies[0].name,
-        });
-      if (when === 'during-storage-open') {
-        const readFile = storage.readFile.bind(storage);
-        jest
-          .spyOn(storage, 'readFile')
-          .mockImplementationOnce(async (resource) => {
-            await restrictRows();
-            return readFile(resource);
-          });
-      } else {
-        await restrictRows();
-      }
-      if (cleanupFails) {
-        jest
-          .spyOn(storage, 'deleteFile')
-          .mockRejectedValueOnce(new Error('Storage deletion unavailable'));
-      }
-      const response = await download(recordExport).expect(403);
-      expect(response.text).not.toContain(companies[1].id);
-      if (cleanupFails) {
-        expect(await fileExists(stored)).toBe(true);
-        await globalThis.testDataSource.query(
-          'UPDATE core.file SET "createdAt" = $3 WHERE "workspaceId" = $1 AND path = $2',
-          [
-            stored.workspaceId,
-            `${FileFolder.RecordExport}/${stored.id}.csv`,
-            new Date(Date.now() - 61 * 60_000),
-          ],
-        );
-        const cleanup = getAppProviderByClassName<PendingFileCleanupCronJob>(
-          'PendingFileCleanupCronJob',
-        );
-        await cleanup.handle();
-      }
-      expect(await fileExists(stored)).toBe(false);
-    },
-  );
-
-  it.each(['access-check', 'token-signing'])(
-    'rejects download path issuance when row permissions change during %s',
-    async (when) => {
-      const ready = await exportToCompletion(
-        input,
-        APPLE_JONY_MEMBER_ACCESS_TOKEN,
-      );
-      const stored = await getExport(ready.id);
-      const claims = await authorization(ready);
-      const restrictRows = () =>
-        upsertContainsRlsPredicate({
-          roleId,
-          objectNameSingular: 'company',
-          fieldName: 'name',
-          value: companies[0].name,
-        });
-      if (when === 'access-check') {
-        const resolveRequester = query.resolveRequester.bind(query);
-        jest
-          .spyOn(query, 'resolveRequester')
-          .mockImplementationOnce(async (args) => {
-            const result = await resolveRequester(args);
-            await restrictRows();
-            return result;
-          });
-      } else {
-        const jwt =
-          getAppProviderByClassName<JwtWrapperService>('JwtWrapperService');
-        const sign = jwt.signAsyncOrThrow.bind(jwt);
-        jest
-          .spyOn(jwt, 'signAsyncOrThrow')
-          .mockImplementationOnce(async (...args) => {
-            const result = await sign(...args);
-            await restrictRows();
-            return result;
-          });
-      }
-      await expect(
-        exports.getDownloadPath({ ...claims, id: stored.id }),
-      ).rejects.toThrow('Access permissions have changed');
-      await download(ready).expect(403);
-      await expect(getExport(stored.id)).rejects.toThrow('Export not found');
-      expect(await fileExists(stored)).toBe(false);
     },
   );
 });

@@ -1,5 +1,3 @@
-/* @license Enterprise */
-
 import { Catch, type ExceptionFilter } from '@nestjs/common';
 
 import { RowLevelPermissionPredicateException } from 'src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception';

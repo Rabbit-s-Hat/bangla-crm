@@ -1,9 +1,3 @@
-/* @license Enterprise */
-
-import {
-  RowLevelPermissionPredicateGroup,
-  RowLevelPermissionPredicateGroupLogicalOperator,
-} from 'twenty-shared/types';
 import {
   Column,
   CreateDateColumn,
@@ -14,15 +8,19 @@ import {
   ManyToOne,
   OneToMany,
   PrimaryGeneratedColumn,
-  Relation,
+  type Relation,
   UpdateDateColumn,
 } from 'typeorm';
+import { RowLevelPermissionPredicateGroupLogicalOperator } from 'twenty-shared/types';
 
 import { ObjectMetadataEntity } from 'src/engine/metadata-modules/object-metadata/object-metadata.entity';
 import { RoleEntity } from 'src/engine/metadata-modules/role/role.entity';
 import { RowLevelPermissionPredicateEntity } from 'src/engine/metadata-modules/row-level-permission-predicate/entities/row-level-permission-predicate.entity';
 import { SyncableEntity } from 'src/engine/workspace-manager/types/syncable-entity.interface';
 
+// BanglaCRM: row-level permission rules are not available. This entity only
+// maps the existing core."rowLevelPermissionPredicateGroup" table so legacy
+// rows can still be loaded, synced and deleted.
 @Entity({ name: 'rowLevelPermissionPredicateGroup', schema: 'core' })
 @Index('IDX_RLPPG_WORKSPACE_ID_ROLE_ID_OBJECT_METADATA_ID', [
   'workspaceId',
@@ -32,12 +30,7 @@ import { SyncableEntity } from 'src/engine/workspace-manager/types/syncable-enti
 @Index('IDX_RLPPG_PARENT_GROUP_ID', [
   'parentRowLevelPermissionPredicateGroupId',
 ])
-export class RowLevelPermissionPredicateGroupEntity
-  extends SyncableEntity
-  implements
-    Required<RowLevelPermissionPredicateGroupEntity>,
-    RowLevelPermissionPredicateGroup
-{
+export class RowLevelPermissionPredicateGroupEntity extends SyncableEntity {
   @PrimaryGeneratedColumn('uuid')
   id: string;
 
@@ -70,7 +63,11 @@ export class RowLevelPermissionPredicateGroupEntity
   @DeleteDateColumn({ type: 'timestamptz' })
   deletedAt: Date | null;
 
-  @ManyToOne(() => RoleEntity, { onDelete: 'CASCADE' })
+  @ManyToOne(
+    () => RoleEntity,
+    (role) => role.rowLevelPermissionPredicateGroups,
+    { onDelete: 'CASCADE' },
+  )
   @JoinColumn({ name: 'roleId' })
   role: Relation<RoleEntity>;
 
@@ -82,7 +79,7 @@ export class RowLevelPermissionPredicateGroupEntity
     () => RowLevelPermissionPredicateGroupEntity,
     (rowLevelPermissionPredicateGroup) =>
       rowLevelPermissionPredicateGroup.childRowLevelPermissionPredicateGroups,
-    { onDelete: 'CASCADE' },
+    { onDelete: 'CASCADE', nullable: true },
   )
   @JoinColumn({ name: 'parentRowLevelPermissionPredicateGroupId' })
   parentRowLevelPermissionPredicateGroup: Relation<RowLevelPermissionPredicateGroupEntity> | null;
@@ -98,7 +95,8 @@ export class RowLevelPermissionPredicateGroupEntity
 
   @OneToMany(
     () => RowLevelPermissionPredicateEntity,
-    (predicate) => predicate.rowLevelPermissionPredicateGroup,
+    (rowLevelPermissionPredicate) =>
+      rowLevelPermissionPredicate.rowLevelPermissionPredicateGroup,
   )
   rowLevelPermissionPredicates: Relation<RowLevelPermissionPredicateEntity[]>;
 }

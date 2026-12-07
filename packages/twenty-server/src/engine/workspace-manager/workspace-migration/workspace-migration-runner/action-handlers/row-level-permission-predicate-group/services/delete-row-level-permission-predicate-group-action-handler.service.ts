@@ -1,17 +1,15 @@
-/* @license Enterprise */
-
 import { Injectable } from '@nestjs/common';
 
 import { WorkspaceMigrationRunnerActionHandler } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-runner/interfaces/workspace-migration-runner-action-handler-service.interface';
 
 import { RowLevelPermissionPredicateGroupEntity } from 'src/engine/metadata-modules/row-level-permission-predicate/entities/row-level-permission-predicate-group.entity';
 import {
-  FlatDeleteRowLevelPermissionPredicateGroupAction,
-  UniversalDeleteRowLevelPermissionPredicateGroupAction,
+  type FlatDeleteRowLevelPermissionPredicateGroupAction,
+  type UniversalDeleteRowLevelPermissionPredicateGroupAction,
 } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/builders/row-level-permission-predicate-group/types/workspace-migration-row-level-permission-predicate-group-action.type';
 import {
-  WorkspaceMigrationActionRunnerArgs,
-  WorkspaceMigrationActionRunnerContext,
+  type WorkspaceMigrationActionRunnerArgs,
+  type WorkspaceMigrationActionRunnerContext,
 } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-runner/types/workspace-migration-action-runner-args.type';
 
 @Injectable()
@@ -19,6 +17,10 @@ export class DeleteRowLevelPermissionPredicateGroupActionHandlerService extends 
   'delete',
   'rowLevelPermissionPredicateGroup',
 ) {
+  constructor() {
+    super();
+  }
+
   override async transpileUniversalActionToFlatAction(
     context: WorkspaceMigrationActionRunnerArgs<UniversalDeleteRowLevelPermissionPredicateGroupAction>,
   ): Promise<FlatDeleteRowLevelPermissionPredicateGroupAction> {
@@ -30,10 +32,9 @@ export class DeleteRowLevelPermissionPredicateGroupActionHandlerService extends 
   ): Promise<void> {
     const { flatAction, queryRunner, workspaceId } = context;
 
-    const repository =
-      queryRunner.manager.getRepository<RowLevelPermissionPredicateGroupEntity>(
-        RowLevelPermissionPredicateGroupEntity,
-      );
+    const repository = queryRunner.manager.getRepository<RowLevelPermissionPredicateGroupEntity>(
+      RowLevelPermissionPredicateGroupEntity,
+    );
 
     await repository.delete({
       id: flatAction.entityId,

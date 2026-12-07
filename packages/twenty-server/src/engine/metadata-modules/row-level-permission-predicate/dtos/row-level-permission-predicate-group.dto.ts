@@ -1,5 +1,3 @@
-/* @license Enterprise */
-
 import { Field, ObjectType, registerEnumType } from '@nestjs/graphql';
 
 import { RowLevelPermissionPredicateGroupLogicalOperator } from 'twenty-shared/types';
@@ -7,6 +5,8 @@ import { RowLevelPermissionPredicateGroupLogicalOperator } from 'twenty-shared/t
 registerEnumType(RowLevelPermissionPredicateGroupLogicalOperator, {
   name: 'RowLevelPermissionPredicateGroupLogicalOperator',
 });
+
+// Kept so the GraphQL schema stays stable; BanglaCRM always returns empty lists.
 @ObjectType('RowLevelPermissionPredicateGroup')
 export class RowLevelPermissionPredicateGroupDTO {
   @Field(() => String)
