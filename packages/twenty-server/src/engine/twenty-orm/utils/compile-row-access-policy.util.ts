@@ -1,8 +1,7 @@
+import { randomBytes } from 'node:crypto';
+
 import { assertUnreachable } from 'twenty-shared/utils';
 
-import { buildInheritedReadabilityCondition } from 'src/engine/core-modules/record-share/utils/build-inherited-readability-condition.util';
-import { buildRecordShareCondition } from 'src/engine/core-modules/record-share/utils/build-record-share-condition.util';
-import { buildRecordShareExceptionCondition } from 'src/engine/core-modules/record-share/utils/build-record-share-exception-condition.util';
 import {
   type CompiledRowAccessPolicy,
   type RowAccessExpression,
@@ -11,6 +10,7 @@ import {
   type SqlCondition,
 } from 'src/engine/twenty-orm/types/row-access-policy.type';
 import { combineSqlConditions } from 'src/engine/twenty-orm/utils/combine-sql-conditions.util';
+import { escapeIdentifier } from 'src/engine/workspace-manager/workspace-migration/utils/remove-sql-injection.util';
 
 export const compileRowAccessPolicy = ({
   policy,
@@ -47,52 +47,23 @@ export const compileRowAccessExpression = ({
       );
     case 'roleFilter':
       return expression.condition;
+    case 'createdByMember': {
+      const parameterName = `createdByMemberIds_${randomBytes(6).toString('hex')}`;
+      const column = `${escapeIdentifier(expression.tableAlias)}."createdByWorkspaceMemberId"`;
+
+      return {
+        sql: `(${column} = ANY(:${parameterName}) OR ${column} IS NULL)`,
+        parameters: { [parameterName]: expression.memberIds },
+      };
+    }
     case 'recordShared':
-      return buildRecordShareCondition({
-        ...expression,
-        recordShareTableExpression: environment.recordShareTableExpression,
-      });
     case 'recordNotRestricted':
-      return buildRecordShareExceptionCondition({
-        ...expression,
-        recordShareTableExpression: environment.recordShareTableExpression,
-      });
     case 'inheritedReadability':
-      return buildInheritedReadabilityCondition({
-        tableAlias: expression.tableAlias,
-        objectMetadataId: expression.objectMetadataId,
-        principalIds: expression.principalIds,
-        accessLevels: expression.accessLevels,
-        isOpenWhenDetached: expression.isOpenWhenDetached,
-        recordShareTableExpression: environment.recordShareTableExpression,
-        parents: expression.parents.map((parent) =>
-          parent.kind === 'column'
-            ? {
-                kind: 'column',
-                joinColumnName: parent.joinColumnName,
-                parentTableAlias: parent.parentTableAlias,
-                parentTableExpression: environment.resolveTableExpression(
-                  parent.parentFlatObjectMetadata.id,
-                ),
-                policy: compileRowAccessPolicy({
-                  policy: parent.policy,
-                  environment,
-                }),
-              }
-            : {
-                kind: 'children',
-                childTableAlias: parent.childTableAlias,
-                childJoinColumnName: parent.childJoinColumnName,
-                childTableExpression: environment.resolveTableExpression(
-                  parent.childFlatObjectMetadata.id,
-                ),
-                policy: compileRowAccessPolicy({
-                  policy: parent.policy,
-                  environment,
-                }),
-              },
-        ),
-      });
+      // Record sharing is not part of BanglaCRM; the policy builder never
+      // produces these
+      throw new Error(
+        `Row access expression "${expression.kind}" is not supported`,
+      );
     default:
       return assertUnreachable(expression);
   }

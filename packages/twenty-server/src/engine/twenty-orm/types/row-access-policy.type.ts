@@ -33,6 +33,13 @@ export type RowAccessExpression =
       isUncorrelated?: boolean;
     } & RecordShareExpressionTarget)
   | ({ kind: 'recordNotRestricted' } & RecordShareExpressionTarget)
+  | {
+      // BanglaCRM: PRIVATE objects show a member only the records they created
+      // (records created by automations, with no creator, stay visible)
+      kind: 'createdByMember';
+      tableAlias: string;
+      memberIds: string[];
+    }
   | ({
       kind: 'inheritedReadability';
       parents: InheritedReadabilityParentExpression[];

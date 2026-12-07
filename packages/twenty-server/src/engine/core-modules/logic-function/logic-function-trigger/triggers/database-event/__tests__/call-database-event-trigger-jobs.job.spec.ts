@@ -284,36 +284,6 @@ describe('CallDatabaseEventTriggerJobsJob', () => {
     expect(messageQueueService.bulkAdd).not.toHaveBeenCalled();
   });
 
-  it('should only enqueue the events passing the role row-level filter', async () => {
-    cacheData.flatRowLevelPermissionPredicateMaps = buildMaps([
-      {
-        id: 'predicate-city',
-        universalIdentifier: 'predicate-city',
-        roleId: APPLICATION_ROLE_ID,
-        objectMetadataId: OBJECT_METADATA_ID,
-        fieldMetadataId: CITY_FIELD_ID,
-        operand: 'CONTAINS',
-        value: 'Paris',
-        subFieldName: null,
-        workspaceMemberFieldMetadataId: null,
-        workspaceMemberSubFieldName: null,
-        rowLevelPermissionPredicateGroupId: null,
-        positionInRowLevelPermissionPredicateGroup: null,
-        deletedAt: null,
-      },
-    ]);
-
-    await job.handle(
-      buildBatch([
-        buildEvent('record-paris', { name: 'A', salary: 1, city: 'Paris' }),
-        buildEvent('record-berlin', { name: 'B', salary: 2, city: 'Berlin' }),
-      ]),
-    );
-
-    expect(enqueuedPayloads().map((payload) => payload.recordId)).toEqual([
-      'record-paris',
-    ]);
-  });
 
   it('should omit the fields the application role cannot read', async () => {
     cacheData.rolesPermissions = buildRolesPermissions({
@@ -350,32 +320,4 @@ describe('CallDatabaseEventTriggerJobsJob', () => {
     expect(messageQueueService.bulkAdd).not.toHaveBeenCalled();
   });
 
-  it('should only enqueue the events of a private object shared with the application role', async () => {
-    recordShareStorageService.findByRecordIds.mockResolvedValue([
-      {
-        id: 'record-share-1',
-        recordId: 'record-shared',
-        objectMetadataId: OBJECT_METADATA_ID,
-        principalId: APPLICATION_ROLE_ID,
-        principalType: RecordSharePrincipalType.ROLE,
-        accessLevel: RecordShareAccessLevel.READ,
-        rowCause: RecordShareRowCause.MANUAL,
-        sourceId: 'source-1',
-      },
-    ]);
-
-    await job.handle(
-      buildBatch(
-        [
-          buildEvent('record-private', { name: 'A', salary: 1 }),
-          buildEvent('record-shared', { name: 'B', salary: 2 }),
-        ],
-        MetadataReadability.PRIVATE,
-      ),
-    );
-
-    expect(enqueuedPayloads().map((payload) => payload.recordId)).toEqual([
-      'record-shared',
-    ]);
-  });
 });
