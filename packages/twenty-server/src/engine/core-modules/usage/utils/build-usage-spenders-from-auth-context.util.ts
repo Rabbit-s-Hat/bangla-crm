@@ -1,11 +1,10 @@
-/* @license Enterprise */
-
 import { isApiKeyAuthContext } from 'src/engine/core-modules/auth/guards/is-api-key-auth-context.guard';
 import { isApplicationAuthContext } from 'src/engine/core-modules/auth/guards/is-application-auth-context.guard';
 import { isUserAuthContext } from 'src/engine/core-modules/auth/guards/is-user-auth-context.guard';
 import { type WorkspaceAuthContext } from 'src/engine/core-modules/auth/types/workspace-auth-context.type';
 import { type UsageSpenders } from 'src/engine/core-modules/usage/types/usage-spenders.type';
 
+// BanglaCRM: maps the caller (API key, application or signed-in member) to the spenders usage limits apply to.
 export const buildUsageSpendersFromAuthContext = (
   authContext: WorkspaceAuthContext,
 ): UsageSpenders => {
@@ -17,13 +16,12 @@ export const buildUsageSpendersFromAuthContext = (
     return { applicationId: authContext.application.id };
   }
 
-  if (isUserAuthContext(authContext)) {
-    return {
-      userWorkspaceId: authContext.userWorkspaceId,
-      applicationId:
-        authContext.application?.id ?? authContext.viaApplication?.id,
-    };
+  if (!isUserAuthContext(authContext)) {
+    return {};
   }
 
-  return {};
+  const applicationId =
+    authContext.application?.id ?? authContext.viaApplication?.id;
+
+  return { userWorkspaceId: authContext.userWorkspaceId, applicationId };
 };

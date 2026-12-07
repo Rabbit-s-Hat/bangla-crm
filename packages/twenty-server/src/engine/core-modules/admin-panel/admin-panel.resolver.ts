@@ -6,7 +6,7 @@ import GraphQLJSON from 'graphql-type-json';
 import { AI_MODEL_TIERS } from 'twenty-shared/ai';
 import { PermissionFlagType } from 'twenty-shared/constants';
 import { isDefined } from 'twenty-shared/utils';
-import { In, type Repository } from 'typeorm';
+import { type Repository } from 'typeorm';
 
 import { UUIDScalarType } from 'src/engine/api/graphql/workspace-schema-builder/graphql-types/scalars';
 import { InstanceAndAllWorkspacesUpgradeStatusDTO } from 'src/engine/core-modules/upgrade/dtos/instance-and-all-workspaces-upgrade-status.dto';
@@ -86,8 +86,6 @@ import { ConfigVariableGraphqlApiExceptionFilter } from 'src/engine/core-modules
 import { TwentyConfigService } from 'src/engine/core-modules/twenty-config/twenty-config.service';
 import { ThrottlerGraphqlApiExceptionFilter } from 'src/engine/core-modules/throttler/filters/throttler-graphql-api-exception.filter';
 import { TwoFactorAuthenticationExceptionFilter } from 'src/engine/core-modules/two-factor-authentication/two-factor-authentication-exception.filter';
-import { UsageBreakdownItemDTO } from 'src/engine/core-modules/usage/dtos/usage-breakdown-item.dto';
-import { UsageAnalyticsService } from 'src/engine/core-modules/usage/services/usage-analytics.service';
 import { WorkspaceEntity } from 'src/engine/core-modules/workspace/workspace.entity';
 import { AuthUser } from 'src/engine/decorators/auth/auth-user.decorator';
 import { AuthWorkspace } from 'src/engine/decorators/auth/auth-workspace.decorator';
@@ -148,7 +146,6 @@ export class AdminPanelResolver {
     private featureFlagService: FeatureFlagService,
     private readonly twentyConfigService: TwentyConfigService,
     private readonly aiModelRegistryService: AiModelRegistryService,
-    private readonly usageAnalyticsService: UsageAnalyticsService,
     private readonly maintenanceModeService: MaintenanceModeService,
     private readonly upgradeStatusService: UpgradeStatusService,
     @InjectRepository(WorkspaceEntity)
@@ -565,49 +562,6 @@ export class AdminPanelResolver {
     @Args('input') input: AdminUpdateApplicationRegistrationInput,
   ): Promise<ApplicationRegistrationEntity> {
     return this.applicationRegistrationService.updateGlobal(input);
-  }
-
-  @UseGuards(AdminPanelGuard)
-  @Query(() => [UsageBreakdownItemDTO])
-  async getAdminAiUsageByWorkspace(
-    @Args('periodStart', { type: () => Date, nullable: true })
-    periodStart?: Date,
-    @Args('periodEnd', { type: () => Date, nullable: true })
-    periodEnd?: Date,
-  ): Promise<UsageBreakdownItemDTO[]> {
-    const defaultEnd = new Date();
-    const defaultStart = new Date();
-
-    defaultStart.setDate(defaultStart.getDate() - 30);
-
-    const useDollarMode = !this.twentyConfigService.get('IS_BILLING_ENABLED');
-
-    const items = await this.usageAnalyticsService.getAdminAiUsageByWorkspace({
-      periodStart: periodStart ?? defaultStart,
-      periodEnd: periodEnd ?? defaultEnd,
-      useDollarMode,
-    });
-
-    if (items.length === 0) {
-      return items;
-    }
-
-    const workspaceIds = items.map((item) => item.key);
-    const workspaces = await this.workspaceRepository.find({
-      where: { id: In(workspaceIds) },
-      select: { id: true, displayName: true },
-    });
-
-    const nameMap = new Map(
-      workspaces
-        .filter((workspace) => isDefined(workspace.displayName))
-        .map((workspace) => [workspace.id, workspace.displayName!]),
-    );
-
-    return items.map((item) => ({
-      ...item,
-      label: nameMap.get(item.key),
-    }));
   }
 
   @UseGuards(AdminPanelGuard)
