@@ -85,7 +85,6 @@ import { DashboardModule } from 'src/modules/dashboard/dashboard.module';
 import { AiToolCallAnswerModule } from 'src/engine/metadata-modules/ai/ai-tool-call-answer/ai-tool-call-answer.module';
 import { SendEmailModule } from 'src/modules/messaging/message-outbound-manager/send-email.module';
 import { ClientConfigModule } from './client-config/client-config.module';
-import { EventLogsViewerModule } from './event-logs/event-logs-viewer.module';
 import { FileApiModule } from './file/file-api.module';
 
 @Module({
@@ -181,7 +180,6 @@ import { FileApiModule } from './file/file-api.module';
     TrashCleanupModule,
     CodeInterpreterSessionCleanupModule,
     DashboardModule,
-    EventLogsViewerModule,
     PreInstalledAppsModule,
     AppBillingModule,
   ],
@@ -196,7 +194,6 @@ import { FileApiModule } from './file/file-api.module';
     },
   ],
   exports: [
-    EventLogsViewerModule,
     AuthModule,
     FeatureFlagModule,
     TimelineMessagingModule,

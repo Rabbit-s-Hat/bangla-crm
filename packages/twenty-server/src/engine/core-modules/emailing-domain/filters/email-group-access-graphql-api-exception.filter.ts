@@ -1,29 +1,12 @@
-/* @license Enterprise */
-
 import { Catch, type ExceptionFilter } from '@nestjs/common';
 
-import { assertUnreachable } from 'twenty-shared/utils';
+import { EmailGroupAccessException } from 'src/engine/core-modules/emailing-domain/exceptions/email-group-access.exception';
+import { ForbiddenError } from 'src/engine/core-modules/graphql/utils/graphql-errors.util';
 
-import {
-  EmailGroupAccessException,
-  EmailGroupAccessExceptionCode,
-} from 'src/engine/core-modules/emailing-domain/exceptions/email-group-access.exception';
-import {
-  ForbiddenError,
-  InternalServerError,
-} from 'src/engine/core-modules/graphql/utils/graphql-errors.util';
-
+// BanglaCRM: AGPL replacement — email group access denials are returned as GraphQL Forbidden errors.
 @Catch(EmailGroupAccessException)
 export class EmailGroupAccessGraphqlApiExceptionFilter implements ExceptionFilter {
   catch(exception: EmailGroupAccessException) {
-    switch (exception.code) {
-      case EmailGroupAccessExceptionCode.EMAIL_GROUP_ENTERPRISE_PLAN_REQUIRED:
-        throw new ForbiddenError(exception);
-      case EmailGroupAccessExceptionCode.INTERNAL_SERVER_ERROR:
-        throw new InternalServerError(exception);
-      default: {
-        assertUnreachable(exception.code);
-      }
-    }
+    throw new ForbiddenError(exception.message);
   }
 }
