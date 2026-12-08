@@ -84,7 +84,7 @@ BanglaCRM can use AI models through [OpenRouter](https://openrouter.ai) with **y
 
 Notes:
 - OpenRouter's free models have daily limits. Paid models are charged to your OpenRouter credits.
-- Custom AI providers are offered free of charge by Twenty for installations with **up to 25 members**. Above 25, Twenty requires an Enterprise key.
+- Custom AI providers (your own provider and API key) can be used in installations with **up to 25 members**. OpenRouter, which is built in, has no member limit.
 
 ## 4. Everyday use
 
