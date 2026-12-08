@@ -138,7 +138,6 @@ export class WorkspaceOrmManager {
       flatFieldMetadataMapsOrm,
       flatIndexMaps,
       featureFlagsMap,
-      billingEntitlements,
       rolesPermissions: permissionsPerRoleId,
       roleIdsWithAllRecordsAccess,
       userWorkspaceRoleMap,
@@ -150,7 +149,6 @@ export class WorkspaceOrmManager {
       'flatFieldMetadataMapsOrm',
       'flatIndexMaps',
       'featureFlagsMap',
-      'billingEntitlements',
       'rolesPermissions',
       'roleIdsWithAllRecordsAccess',
       'userWorkspaceRoleMap',
@@ -182,7 +180,6 @@ export class WorkspaceOrmManager {
       flatValidationRuleMaps,
       objectIdByNameSingular,
       featureFlagsMap,
-      billingEntitlements,
       permissionsPerRoleId,
       roleIdsWithAllRecordsAccess,
       userWorkspaceRoleMap,
@@ -198,11 +195,9 @@ export class WorkspaceOrmManager {
     const {
       flatObjectMetadataMaps,
       flatFieldMetadataMapsOrm,
-      billingEntitlements,
     } = await this.workspaceCacheService.getOrRecompute(workspaceId, [
       'flatObjectMetadataMaps',
       'flatFieldMetadataMapsOrm',
-      'billingEntitlements',
     ]);
 
     const { idByNameSingular: objectIdByNameSingular } =
@@ -229,7 +224,6 @@ export class WorkspaceOrmManager {
       },
       objectIdByNameSingular,
       featureFlagsMap: {} as ORMWorkspaceContext['featureFlagsMap'],
-      billingEntitlements,
       permissionsPerRoleId: {},
       roleIdsWithAllRecordsAccess: [],
       userWorkspaceRoleMap: {},

@@ -1,13 +1,10 @@
-/* @license Enterprise */
-
 import { Field, ObjectType } from '@nestjs/graphql';
 
-import { Min } from 'class-validator';
-
+// BanglaCRM has no in-app billing. The type is kept so the client config
+// GraphQL shape stays stable; the server always returns an empty list.
 @ObjectType('BillingTrialPeriod')
 export class BillingTrialPeriodDTO {
   @Field(() => Number)
-  @Min(0)
   duration: number;
 
   @Field(() => Boolean)

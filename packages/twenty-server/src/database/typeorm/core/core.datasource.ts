@@ -42,16 +42,11 @@ export const typeORMCoreModuleOptions: TypeOrmModuleOptions = {
   type: 'postgres',
   logging: getLoggingConfig(),
   schema: 'core',
-  entities:
-    process.env.IS_BILLING_ENABLED === 'true'
-      ? [
-          `${isJest ? 'src/' : 'dist/'}engine/core-modules/**/*.entity{.ts,.js}`,
-          `${isJest ? 'src/' : 'dist/'}engine/metadata-modules/**/*.entity{.ts,.js}`,
-        ]
-      : [
-          `${isJest ? 'src/' : 'dist/'}engine/core-modules/**/!(billing-*).entity.{ts,js}`,
-          `${isJest ? 'src/' : 'dist/'}engine/metadata-modules/**/*.entity{.ts,.js}`,
-        ],
+  // BanglaCRM has no billing entities (the billing module was removed).
+  entities: [
+    `${isJest ? 'src/' : 'dist/'}engine/core-modules/**/*.entity{.ts,.js}`,
+    `${isJest ? 'src/' : 'dist/'}engine/metadata-modules/**/*.entity{.ts,.js}`,
+  ],
   synchronize: false,
   migrationsRun: false,
   poolSize: Number(process.env.PG_POOL_MAX_CONNECTIONS ?? 10),

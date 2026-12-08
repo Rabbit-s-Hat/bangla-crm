@@ -27,7 +27,6 @@ import { buildSystemAuthContext } from 'src/engine/twenty-orm/utils/build-system
 import { CampaignSendSlotService } from 'src/modules/emailing/services/campaign-send-slot.service';
 import { CampaignVariableService } from 'src/modules/emailing/services/campaign-variable.service';
 import { EmailBillingService } from 'src/modules/emailing/services/email-billing.service';
-import { type UsageRefusal } from 'src/engine/core-modules/billing/types/usage-refusal.type';
 import { EmailingDomainSenderService } from 'src/modules/emailing/services/emailing-domain-sender.service';
 import { MessageCampaignLifecycleService } from 'src/modules/emailing/services/message-campaign-lifecycle.service';
 import { MessageCampaignStatisticsService } from 'src/modules/emailing/services/message-campaign-statistics.service';
@@ -83,12 +82,7 @@ export class MessageCampaignDeliveryService {
         return;
       }
 
-      const sendRefusal = await this.emailBillingService.findEmailSendRefusal({
-        workspaceId,
-        spenders: { userWorkspaceId: data.userWorkspaceId },
-      });
-
-      if (!isDefined(sendRefusal)) {
+      {
         const refusal = await this.campaignSendSlotService.findSendSlotRefusal({
           workspaceId,
         });
@@ -125,7 +119,6 @@ export class MessageCampaignDeliveryService {
         data,
         messageRepository,
         sendContext,
-        sendRefusal,
       });
 
       await this.messageCampaignStatisticsService
@@ -275,12 +268,10 @@ export class MessageCampaignDeliveryService {
     data,
     messageRepository,
     sendContext: { campaign, person, claimToken },
-    sendRefusal,
   }: {
     data: SendCampaignEmailJobData;
     messageRepository: WorkspaceRepository<MessageWorkspaceEntity>;
     sendContext: SendContext;
-    sendRefusal: UsageRefusal | null;
   }): Promise<void> {
     const {
       workspaceId,
@@ -290,19 +281,6 @@ export class MessageCampaignDeliveryService {
       emailingDomainId,
       userWorkspaceId,
     } = data;
-
-    if (isDefined(sendRefusal)) {
-      await this.settleClaimedDelivery({
-        messageId,
-        claimToken,
-        update: {
-          state: CAMPAIGN_DELIVERY_STATE.SKIPPED,
-          skipReason: CAMPAIGN_SKIP_REASON.OUT_OF_CREDITS,
-        },
-      });
-
-      return;
-    }
 
     const variables =
       await this.campaignVariableService.buildVariablesForPerson(
