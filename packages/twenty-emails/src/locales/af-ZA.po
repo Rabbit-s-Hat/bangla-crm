@@ -24,6 +24,11 @@ msgid "{actorName} updated server administrator access for {targetName} ({target
 msgstr "{actorName} het bedieneradministrateurtoegang vir {targetName} ({targetEmail}) opgedateer."
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "{PRODUCT_NAME} is a {COMPANY_NAME} product"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: src/emails/send-invite-link.email.tsx
 msgid "{senderName} (<0>{senderEmail}</0>) has invited you to join a workspace called <1>{workspaceName}</1>."
 msgstr "{senderName} (<0>{senderEmail}</0>) het jou genooi om by 'n werksruimte met die naam <1>{workspaceName}</1> aan te sluit."
@@ -54,6 +59,11 @@ msgid "After that, the workspace and all of its data will be permanently deleted
 msgstr "Daarna sal die werksruimte en al sy data permanent uitgevee word — en ons sal dit nie kan terugbring nie."
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Built on Twenty"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr ""
@@ -70,18 +80,13 @@ msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx
-msgid "Connect to Twenty"
-msgstr "Konnekteer met Twenty"
+msgid "Connect to {PRODUCT_NAME}"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx
 msgid "Dear {userName},"
 msgstr "Liewe {userName},"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "Ontwikkelaars"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -94,14 +99,14 @@ msgid "Enabled"
 msgstr "Geaktiveer"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Free and open-source software (AGPL-3.0)"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "Volledige toegang tot die administrasiepaneel: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "Github"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -169,8 +174,8 @@ msgstr "Die data daarvan is verwyder en kan nie meer herstel word nie."
 
 #. js-lingui-explicit-id
 #: src/emails/send-invite-link.email.tsx
-msgid "Join your team on Twenty"
-msgstr "Sluit aan by jou span op Twenty"
+msgid "Join your team on {PRODUCT_NAME}"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/billing-subscription-renewing.email.tsx
@@ -204,11 +209,6 @@ msgid "Reactivate workspace"
 msgstr "Heraktiveer werksruimte"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Twenty's user guide"
-msgstr "Lees Twenty se gebruikersgids"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "Stel terug"
@@ -217,11 +217,6 @@ msgstr "Stel terug"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "Stel jou wagwoord terug 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "San Francisco / Parys"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -237,6 +232,11 @@ msgstr "Stel"
 #: src/emails/password-reset-link.email.tsx
 msgid "Set your password 🗝"
 msgstr "Stel jou wagwoord 🗝"
+
+#. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Source code"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/clean-suspended-workspace.email.tsx
@@ -264,16 +264,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "Om jou werksruimte en alles wat jy gebou het te behou, voeg ’n betaalmetode by en kies ’n plan."
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Twenty.com, Public Benefit Corporation"
-msgstr "Twenty.com, Openbare Voordeelkorporasie"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "Gebruikersgids"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -286,18 +276,13 @@ msgstr "Verifieer E-pos"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
-msgid "Visit Twenty's developer documentation"
-msgstr "Besoek Twenty se ontwikkelaar dokumentasie"
+msgid "View the source code of {PRODUCT_NAME}"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
-msgid "Visit Twenty's GitHub repository"
-msgstr "Besoek Twenty se GitHub-bewaarplek"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's website"
-msgstr "Besoek Twenty se webwerf"
+msgid "Visit the website of Twenty, the open-source CRM this product is built on"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
@@ -305,14 +290,9 @@ msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "Ons hou nie van verrassingskoste nie, so hier is ’n vriendelike waarskuwing."
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "Webwerf"
-
-#. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx
-msgid "What is Twenty?"
-msgstr "Wat is Twenty?"
+msgid "What is {PRODUCT_NAME}?"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/billing-subscription-renewing.email.tsx

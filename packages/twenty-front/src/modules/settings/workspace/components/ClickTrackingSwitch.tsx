@@ -1,3 +1,4 @@
+import { PRODUCT_NAME } from 'twenty-shared/translations';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
 import { SettingsOptionCardContentSwitch } from '@/settings/components/SettingsOptions/SettingsOptionCardContentSwitch';
@@ -50,7 +51,7 @@ export const ClickTrackingSwitch = () => {
           <SettingsOptionCardContentSwitch
             Icon={IconClick}
             title={t`Track link clicks`}
-            description={t`Count clicks by routing campaign links through Twenty before the original page.`}
+            description={t`Count clicks by routing campaign links through ${PRODUCT_NAME} before the original page.`}
             checked={currentWorkspace.isCampaignClickTrackingEnabled}
             disabled={loading}
             onChange={handleChange}

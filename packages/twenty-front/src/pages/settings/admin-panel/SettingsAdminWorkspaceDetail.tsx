@@ -5,6 +5,7 @@ import { labPublicFeatureFlagsState } from '@/client-config/states/labPublicFeat
 import { AI_ADMIN_PATH } from '@/settings/admin-panel/ai/constants/AiAdminPath';
 import { useApolloAdminClient } from '@/settings/admin-panel/apollo/hooks/useApolloAdminClient';
 import { SettingsAdminWorkspaceContent } from '@/settings/admin-panel/components/SettingsAdminWorkspaceContent';
+import { BANGLA_CRM_HIDDEN_FEATURE_FLAGS } from '@/settings/admin-panel/constants/BanglaCrmHiddenFeatureFlags';
 import { SETTINGS_ADMIN_FEATURE_FLAG_METADATA } from '@/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata';
 import { GET_ADMIN_WORKSPACE_CHAT_THREADS } from '@/settings/admin-panel/graphql/queries/getAdminWorkspaceChatThreads';
 import { WORKSPACE_LOOKUP_ADMIN_PANEL } from '@/settings/admin-panel/graphql/queries/workspaceLookupAdminPanel';
@@ -212,6 +213,11 @@ export const SettingsAdminWorkspaceDetail = () => {
 
   const featureFlagItems = (workspace?.featureFlags ?? []).flatMap((flag) => {
     if (!isDefined(flag.key)) {
+      return [];
+    }
+
+    // BanglaCRM: record sharing was Enterprise-only code and is removed, so its flags are not offered
+    if (BANGLA_CRM_HIDDEN_FEATURE_FLAGS.includes(flag.key)) {
       return [];
     }
 

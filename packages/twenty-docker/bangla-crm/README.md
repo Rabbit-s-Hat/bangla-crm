@@ -74,17 +74,16 @@ As the administrator, open **Settings → Admin Panel → Config Variables** (�
 - `EMAIL_FROM_ADDRESS`: `you@gmail.com`, `EMAIL_FROM_NAME`: your company name
 
 ### AI features with OpenRouter (optional)
-BanglaCRM can use AI models through [OpenRouter](https://openrouter.ai) with **your own** OpenRouter key. No key is included with BanglaCRM.
-1. Create an API key at <https://openrouter.ai/keys>.
-2. In BanglaCRM open **Settings → Admin Panel → AI** and click **Add Custom Provider** (সেটিংস → অ্যাডমিন প্যানেল → AI → কাস্টম প্রোভাইডার যোগ করুন).
-3. Under **Provider**, pick **OpenRouter** if it is in the list. Otherwise click **Custom provider** (কাস্টম প্রোভাইডার).
-4. Fill in **Label**: `OpenRouter`, **API Key**: your key, and **Base URL**: `https://openrouter.ai/api/v1`. Then **Save**.
-5. Open the new OpenRouter entry. If it has no models yet, click **Add Model** (মডেল যোগ করুন) and enter the **Model ID** exactly as shown on <https://openrouter.ai/models> (for example a model ending in `:free`) and a label. Make sure the models you want are switched on.
-6. The models then appear wherever BanglaCRM offers an AI model.
+BanglaCRM has **OpenRouter built in**. It only needs **your own** OpenRouter key, because no key is included with BanglaCRM.
+1. Create an API key at <https://openrouter.ai/keys>. To use paid models, add credit to your OpenRouter account.
+2. In BanglaCRM, as the administrator, open **Settings → Admin Panel → Config Variables** (সেটিংস → অ্যাডমিন প্যানেল → কনফিগ ভেরিয়েবলসমূহ).
+3. In the AI (LLM) group, find **`OPENROUTER_API_KEY`**, paste your key and save.
+4. Open **Settings → Admin Panel → AI** and choose which of the OpenRouter models are the defaults.
 
 Notes:
-- OpenRouter's free models have daily limits. Paid models are charged to your OpenRouter credits.
-- Custom AI providers (your own provider and API key) can be used in installations with **up to 25 members**. OpenRouter, which is built in, has no member limit.
+- Usage is billed by OpenRouter to your own account. OpenRouter's free models have daily limits.
+- The built-in OpenRouter provider has **no member limit**. Other OpenAI-compatible providers can be added by an administrator through the `AI_PROVIDERS` config variable, and are available in installations with up to 25 members.
+- What you send to the AI goes to OpenRouter and the model provider you choose. Check their policies before you use AI with sensitive data.
 
 ## 4. Everyday use
 
