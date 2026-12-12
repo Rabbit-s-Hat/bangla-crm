@@ -44,7 +44,6 @@ export enum SettingsPath {
   NewApprovedAccessDomain = 'security/approved-access-domain/new',
   Community = 'community',
   AI = 'ai',
-  AiUsageUserDetail = 'ai/usage/user/:userWorkspaceId',
   AiPrompts = 'ai/prompts',
   AiNewAgent = 'ai/new-agent',
   AiAgentDetail = 'ai/agents/:agentId',

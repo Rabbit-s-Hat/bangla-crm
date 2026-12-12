@@ -110,9 +110,11 @@ describe('2-45 workspace command 1790876759146 - OpenShareRecordToEveryObjectCom
       isPinned: false,
       availabilityObjectMetadataId: null,
     });
+    // BanglaCRM ships the Share item hidden ('false'); the upgrade only moves an item that
+    // still holds the upstream expression, so it stays hidden.
     expect(shareRecord).toMatchObject({
       isPinned: true,
-      conditionalAvailabilityExpression: CHAT_OR_RECORD_SHARING_FLAG_EXPRESSION,
+      conditionalAvailabilityExpression: 'false',
     });
     expect(shareRecord.availabilityObjectMetadataId).not.toBeNull();
   });

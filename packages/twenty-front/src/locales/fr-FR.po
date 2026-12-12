@@ -104,14 +104,12 @@ msgstr "(sélectionné : {selectedIconKey})"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -171,12 +169,6 @@ msgstr "{0, plural, one {# Objet} other {# Objets}}"
 #: src/modules/settings/admin-panel/utils/getWorkspacesUpgradeHealthText.ts
 msgid "{0, plural, one {# workspace failed or behind} other {# workspaces failed or behind}}"
 msgstr ""
-
-#. js-lingui-id: EBaAnO
-#. placeholder {0}: otherFieldDiffs.length
-#: src/modules/log-console/components/LogConsoleChangesCell.tsx
-msgid "{0, plural, one {and # more} other {and # more}}"
-msgstr "{0, plural, one {et # de plus} other {et # de plus}}"
 
 #. js-lingui-id: V5p/Lu
 #. placeholder {0}: canceled.canceledMessageCount
@@ -276,13 +268,6 @@ msgstr "Édition de la mise en page des {0}"
 #: src/pages/settings/applications/tabs/SettingsApplicationConnectionsSection.tsx
 msgid "{0} OAuth is not yet set up by your server administrator. They need to fill in the OAuth client ID and secret on the application registration before you can add a connection."
 msgstr "{0} OAuth n’est pas encore configuré par votre administrateur de serveur. Votre administrateur de serveur doit renseigner l’ID client OAuth et le secret dans l’enregistrement de l’application avant que vous puissiez ajouter une connexion."
-
-#. js-lingui-id: FGOUAP
-#. placeholder {0}: formatNumber(displayedRecords.length)
-#. placeholder {1}: formatNumber(totalCount + liveRecords.length)
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "{0} of {1}"
-msgstr "{0} sur {1}"
 
 #. js-lingui-id: taLu6Q
 #. placeholder {0}: formatNumber(audiencePreview.trackingRefused)
@@ -431,21 +416,6 @@ msgstr "{browser} sur {operatingSystem}"
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "{callRecordingHours, plural, one {{formattedCallRecordingHours} hour} other {{formattedCallRecordingHours} hours}}"
 msgstr ""
-
-#. js-lingui-id: chd+3h
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} change} other {{formattedCount} changes}}"
-msgstr "{count, plural, one {{formattedCount} modification} other {{formattedCount} modifications}}"
-
-#. js-lingui-id: wtKNU8
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} page view} other {{formattedCount} page views}}"
-msgstr "{count, plural, one {{formattedCount} vue de page} other {{formattedCount} vues de page}}"
-
-#. js-lingui-id: JBM5me
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} usage event} other {{formattedCount} usage events}}"
-msgstr "{count, plural, one {{formattedCount} événement d'utilisation} other {{formattedCount} événements d'utilisation}}"
 
 #. js-lingui-id: M9lDqR
 #: src/modules/settings/data-model/fields/forms/number/components/SettingsDataModelFieldNumberForm.tsx
@@ -704,11 +674,6 @@ msgstr "{queuedCount, plural, one {Campagne mise en file d'attente pour {0} dest
 msgid "{queuedMessage}, skipping {skipReasons}"
 msgstr "{queuedMessage}, {skipReasons} ignoré(s)"
 
-#. js-lingui-id: r4MTJW
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "{retentionInDays, plural, one {# day} other {# days}}"
-msgstr "{retentionInDays, plural, one {# jour} other {# jours}}"
-
 #. js-lingui-id: 5d0hY6
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
@@ -774,11 +739,6 @@ msgstr "{selectedCount, plural, one {Réessayer {selectedCount} tâche} other {R
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownSourceSelect.tsx
 msgid "{selectedCount} source types"
 msgstr "{selectedCount} types de source"
-
-#. js-lingui-id: px4Svg
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-msgid "{selectedOptionCount} options"
-msgstr "{selectedOptionCount} options"
 
 #. js-lingui-id: hvL8np
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
@@ -1197,9 +1157,6 @@ msgid "action"
 msgstr "action"
 
 #. js-lingui-id: bwRvnp
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/side-panel/components/SidePanelWorkflowStepInfo.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/utils/getActionHeaderTypeOrThrow.ts
 msgid "Action"
@@ -1231,7 +1188,6 @@ msgstr "Actions que les utilisateurs peuvent effectuer sur cet objet"
 #: src/modules/settings/data-model/object-details/components/SettingsObjectFieldDisabledActionDropdown.tsx
 #: src/modules/settings/data-model/objects/components/SettingsObjectInactiveMenuDropDown.tsx
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 #: src/pages/settings/ai/components/SettingsSkillDangerZone.tsx
 #: src/pages/settings/ai/components/SettingsSkillInactiveMenuDropDown.tsx
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
@@ -1264,16 +1220,6 @@ msgstr "Active Sync"
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Activity visibility"
 msgstr "Visibilité de l'activité"
-
-#. js-lingui-id: Fo2bwm
-#: src/modules/log-console/constants/LogConsoleActorFilterField.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeActorColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-msgid "Actor"
-msgstr "Acteur"
 
 #. js-lingui-id: m16xKo
 #: src/modules/navigation-menu-item/display/sections/favorites/components/FavoritesSection.tsx
@@ -1995,7 +1941,6 @@ msgstr ""
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/logic-functions/SettingsLogicFunctionDetail.tsx
@@ -2018,11 +1963,6 @@ msgstr "Chat IA"
 msgid "AI chat threads for this workspace"
 msgstr "Fils de discussion IA pour cet espace de travail"
 
-#. js-lingui-id: kkfXGh
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI consumption over time."
-msgstr "Consommation d'IA au fil du temps."
-
 #. js-lingui-id: jwOWhc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "AI request prep"
@@ -2040,56 +1980,10 @@ msgstr "Paramètres de l’IA"
 msgid "AI tool"
 msgstr "Outil IA"
 
-#. js-lingui-id: tzhisR
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage"
-msgstr "Utilisation de l'IA"
-
-#. js-lingui-id: 55MeVT
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics is available with an Organization key."
-msgstr "Les analyses d'utilisation de l'IA sont disponibles avec une clé Organisation."
-
-#. js-lingui-id: U2F/HK
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics requires ClickHouse. Contact your administrator."
-msgstr "Les analyses d'utilisation de l'IA nécessitent ClickHouse. Contactez votre administrateur."
-
-#. js-lingui-id: KgAAyO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics will appear here once you start using AI features."
-msgstr ""
-
-#. js-lingui-id: SknniY
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Model"
-msgstr "Utilisation de l'IA par modèle"
-
-#. js-lingui-id: ehjYr9
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Type"
-msgstr "Utilisation de l'IA par type"
-
-#. js-lingui-id: X2afmM
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI Usage by User"
-msgstr "Utilisation de l'IA par utilisateur"
-
 #. js-lingui-id: JQW6M/
 #: src/modules/ai/components/AiChatUsageLimitReachedBanner.tsx
 msgid "AI usage limit reached. Ask an admin to raise the limit."
 msgstr "Limite d'utilisation de l'IA atteinte. Demandez à un administrateur d'augmenter la limite."
-
-#. js-lingui-id: KLyZ6L
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI User Usage"
-msgstr "Utilisation de l'IA par utilisateur"
 
 #. js-lingui-id: Zdun41
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -2190,11 +2084,6 @@ msgstr ""
 msgid "All lines"
 msgstr "Toutes les lignes"
 
-#. js-lingui-id: c3lkKf
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "All Members"
-msgstr "Tous les membres"
-
 #. js-lingui-id: dtwyLS
 #: src/modules/settings/components/__stories__/SettingsRadioCards.stories.tsx
 msgid "All messages"
@@ -2212,7 +2101,6 @@ msgstr "Tous les objets"
 
 #. js-lingui-id: aFE/OW
 #: src/modules/settings/developers/components/WebhookEntitySelect.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/modules/settings/roles/role-permissions/objects-permissions/components/SettingsRolePermissionsObjectsTableHeader.tsx
 msgid "All Objects"
 msgstr "Tous les objets"
@@ -2623,7 +2511,6 @@ msgid "Apostrophe and dot"
 msgstr "Apostrophe et point"
 
 #. js-lingui-id: LMUw1U
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
 #: src/modules/settings/data-model/object-details/components/SettingsObjectRelationsTable.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
 #: src/pages/settings/ai/components/SettingsAgentToolsTable.tsx
@@ -2637,16 +2524,6 @@ msgstr "Application"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationDangerZone.tsx
 msgid "App deleted successfully"
 msgstr "Application supprimée avec succès"
-
-#. js-lingui-id: Oh+wHS
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "App logs"
-msgstr "Journaux d'application"
-
-#. js-lingui-id: ZGfGyx
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "App logs are kept {retentionInDays} days."
-msgstr "Les journaux d'application sont conservés pendant {retentionInDays} jours."
 
 #. js-lingui-id: hIGwzP
 #: src/pages/settings/applications/tabs/SettingsApplicationFunctionDomainSection.tsx
@@ -2701,11 +2578,6 @@ msgstr "Détails de l'application"
 #: src/modules/marketplace/hooks/useInstallMarketplaceApp.ts
 msgid "Application installed successfully."
 msgstr "Application installée avec succès."
-
-#. js-lingui-id: LllWIc
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Application Logs"
-msgstr "Journaux de l'application"
 
 #. js-lingui-id: l/T809
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
@@ -3152,11 +3024,6 @@ msgstr "Participants"
 msgid "Audit Logs"
 msgstr "Journaux d'audit"
 
-#. js-lingui-id: APXe7E
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "Audit logs are kept {retentionInDays} days."
-msgstr "Les journaux d'audit sont conservés pendant {retentionInDays} jours."
-
 #. js-lingui-id: 6TRVUO
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "Augment Code"
@@ -3513,12 +3380,6 @@ msgstr ""
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "Breakdown"
 msgstr ""
-
-#. js-lingui-id: 1hGdwj
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Breakdown across AI models."
-msgstr "Répartition par modèles d'IA."
 
 #. js-lingui-id: qDsMss
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowOutputSchemaBuilder.tsx
@@ -4018,13 +3879,6 @@ msgstr "Passer au thème clair"
 msgid "Change theme to system"
 msgstr "Passer au thème système"
 
-#. js-lingui-id: a5zD9f
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-msgid "Changes"
-msgstr "Modifications"
-
 #. js-lingui-id: lfFsZ4
 #: src/modules/settings/workspace/components/SettingsWorkspaceEmailGroupSection.tsx
 msgid "Channels"
@@ -4263,7 +4117,6 @@ msgid "Claude install links require an HTTPS MCP URL."
 msgstr "Les liens d'installation Claude nécessitent une URL MCP en HTTPS."
 
 #. js-lingui-id: xCJdfg
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/ui/input/components/internal/date/components/DatePicker.tsx
 #: src/modules/ui/input/components/internal/date/components/DateTimePicker.tsx
 msgid "Clear"
@@ -4290,12 +4143,6 @@ msgstr "Effacez le champ ou \"X\" pour revenir à la valeur par défaut de l'env
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "CLI config"
 msgstr "Configuration CLI"
-
-#. js-lingui-id: Gt8ndY
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Click a user to see their daily breakdown."
-msgstr "Cliquez sur un utilisateur pour voir sa répartition quotidienne."
 
 #. js-lingui-id: uWe4QF
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -4347,12 +4194,6 @@ msgstr "Acceptation par clic"
 msgid "ClickHouse is required for audit logs. Contact your administrator."
 msgstr "ClickHouse est requis pour les journaux d'audit. Contactez votre administrateur."
 
-#. js-lingui-id: CTdw8/
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "ClickHouse Not Configured"
-msgstr "ClickHouse non configuré"
-
 #. js-lingui-id: GhPnTR
 #: src/modules/settings/unsubscribers/components/SettingsUnsubscribersList.tsx
 msgid "Clicks only"
@@ -4386,7 +4227,6 @@ msgstr "Le presse-papiers nécessite une connexion sécurisée (HTTPS). Veuillez
 #. js-lingui-id: yz7wBu
 #: src/modules/ai/components/AiChatCloseButton.tsx
 #: src/modules/front-components/media-session/components/FrontComponentMediaPermissionModal.tsx
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/object-record/object-sort-dropdown/components/ObjectSortDropdownButton.tsx
 #: src/modules/onboarding/components/OnboardingSkipDialog.tsx
 #: src/modules/settings/applications/components/SettingsApplicationScreenshotLightbox.tsx
@@ -4404,11 +4244,6 @@ msgstr "Fermer"
 msgid "Close banner"
 msgstr "Fermer la bannière"
 
-#. js-lingui-id: n5fb8M
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Close details"
-msgstr "Fermer les détails"
-
 #. js-lingui-id: c2EYjZ
 #: src/modules/spreadsheet-import/components/SpreadSheetImportModalCloseButton.tsx
 msgid "Close import"
@@ -4418,11 +4253,6 @@ msgstr "Fermer l’importation"
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuDialog.tsx
 msgid "Close keyboard shortcuts"
 msgstr "Fermer les raccourcis clavier"
-
-#. js-lingui-id: hAei0W
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Close logs console"
-msgstr "Fermer la console des journaux"
 
 #. js-lingui-id: vcpc5o
 #: src/modules/blocknote-editor/components/BlockEditor.tsx
@@ -4501,15 +4331,12 @@ msgstr "Coder votre fonction"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -5186,18 +5013,12 @@ msgid "Copies a Cloudflare setup prompt for your AI coding tool"
 msgstr "Copie une invite de configuration Cloudflare pour votre outil de codage IA"
 
 #. js-lingui-id: he3ygx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/hooks/useGetSecondaryFieldButton.ts
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 #: src/modules/settings/developers/components/ApiKeyInput.tsx
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Copy"
 msgstr "Copier"
-
-#. js-lingui-id: Qv14oC
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Copy as JSON"
-msgstr "Copier au format JSON"
 
 #. js-lingui-id: 6gAr5+
 #: src/modules/page-layout/widgets/call-recording-transcript/components/WidgetActionCallRecordingTranscript.tsx
@@ -5763,7 +5584,6 @@ msgid "Create, edit, and delete workspace views"
 msgstr "Créer, éditer et supprimer des vues de l'espace de travail"
 
 #. js-lingui-id: d+F6q9
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
@@ -5812,22 +5632,10 @@ msgstr "Création de votre <0>espace de travail</0>..."
 msgid "Credentials and scopes for OAuth authorization flows"
 msgstr ""
 
-#. js-lingui-id: 7iwYAn
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit consumption over time."
-msgstr "Consommation de crédits au fil du temps."
-
-#. js-lingui-id: 6/q4+J
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit usage breakdown for your workspace."
-msgstr "Répartition de l'utilisation des crédits dans votre espace de travail."
-
 #. js-lingui-id: lDIOek
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/settings/billing/constants/UsageLimitMeterLabels.ts
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
 msgid "Credits"
 msgstr "Crédits"
 
@@ -5938,27 +5746,12 @@ msgstr "personnalisé"
 msgid "Custom"
 msgstr "Personnalisé"
 
-#. js-lingui-id: GAD3Dx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Custom domain"
-msgstr "Domaine personnalisé"
-
 #. js-lingui-id: XQ681Q
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 msgid "Custom Domain"
 msgstr "Domaine personnalisé"
-
-#. js-lingui-id: ML4S78
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain activated"
-msgstr "Domaine personnalisé activé"
-
-#. js-lingui-id: Kj25t7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain deactivated"
-msgstr "Domaine personnalisé désactivé"
 
 #. js-lingui-id: +ub6QN
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -6071,17 +5864,6 @@ msgstr "Cyan"
 #: src/localization/hooks/useLocaleOptions.ts
 msgid "Czech"
 msgstr "Tchèque"
-
-#. js-lingui-id: ShUrwO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Daily AI Usage"
-msgstr "Utilisation quotidienne de l'IA"
-
-#. js-lingui-id: KXQkvT
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Daily Usage"
-msgstr "Utilisation quotidienne"
 
 #. js-lingui-id: Zz6Cxn
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectSettings.tsx
@@ -6333,11 +6115,6 @@ msgstr "Désactiver ce champ"
 #: src/pages/settings/profile/SettingsProfile.tsx
 msgid "Deactivated"
 msgstr "Désactivé"
-
-#. js-lingui-id: Osn70z
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-msgid "Debug"
-msgstr "Débogage"
 
 #. js-lingui-id: Iotuxe
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
@@ -6758,7 +6535,6 @@ msgstr "Supprimer l'ensemble de l'espace de travail"
 
 #. js-lingui-id: vGjmyl
 #: src/modules/ai/constants/AgentChatThreadFilterStatusLabels.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/object-record/record-group/components/RecordGroupRelationChip.tsx
 #: src/modules/object-record/record-index/hooks/useHandleToggleTrashColumnFilter.ts
 #: src/modules/object-record/record-show/utils/getRecordGroupByValueLabel.ts
@@ -6894,9 +6670,6 @@ msgstr "Détail par espace de travail"
 
 #. js-lingui-id: URmyfc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationFrontComponentSettingsTab.tsx
@@ -6909,12 +6682,6 @@ msgstr "Détails"
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
 msgid "Detected application version running on this instance"
 msgstr "Version de l'application détectée en cours d'exécution sur cette instance"
-
-#. js-lingui-id: rE8ljt
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "developer"
-msgstr "développeur"
 
 #. js-lingui-id: 7aDnUb
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -7798,7 +7565,6 @@ msgstr "Employés"
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventFieldDiff.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 #: src/modules/object-record/record-inline-cell/components/RecordInlineCellDisplayMode.tsx
 #: src/modules/validation-rules/components/SettingsValidationRulePreview.tsx
@@ -7810,14 +7576,12 @@ msgstr "Vide"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7836,14 +7600,12 @@ msgstr "Boîte de réception vide"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7885,7 +7647,6 @@ msgstr "Activer les fonctionnalités spécifiques au modèle"
 
 #. js-lingui-id: IrI9pg
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "End date"
 msgstr "Date de fin"
 
@@ -7894,13 +7655,7 @@ msgstr "Date de fin"
 msgid "End date must be after start date."
 msgstr "La date de fin doit être postérieure à la date de début."
 
-#. js-lingui-id: FCKppt
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-msgid "Endpoint"
-msgstr "Point de terminaison"
-
 #. js-lingui-id: T3juzf
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/developers/components/SettingsDevelopersWebhookForm.tsx
 msgid "Endpoint URL"
 msgstr "URL du point de terminaison"
@@ -8202,8 +7957,6 @@ msgid "Erasure of soft-deleted records"
 msgstr "Effacement des enregistrements supprimés en douceur"
 
 #. js-lingui-id: SlfejT
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
 #: src/modules/page-layout/widgets/components/PageLayoutWidgetErrorDisplay.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTableRow.tsx
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -8337,21 +8090,9 @@ msgid "Evaluations"
 msgstr "Évaluations"
 
 #. js-lingui-id: 0pC/y6
-#: src/modules/log-console/constants/LogConsoleSecurityEventColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Event"
 msgstr "Événement"
-
-#. js-lingui-id: cW8SdW
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Event type"
-msgstr "Type d'événement"
 
 #. js-lingui-id: poC90w
 #: src/modules/settings/accounts/components/SettingsAccountsCalendarChannelDetails.tsx
@@ -8477,17 +8218,6 @@ msgstr "Exclure les personnes et domaines suivants de la synchronisation des cou
 msgid "Executed copies"
 msgstr "Copies signées"
 
-#. js-lingui-id: t+R8+P
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Execution"
-msgstr "Exécution"
-
-#. js-lingui-id: B0clc7
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Execution ID"
-msgstr "ID d'exécution"
-
 #. js-lingui-id: M7tutU
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Execution quotas"
@@ -8503,11 +8233,6 @@ msgstr "Champ existant"
 msgid "Exit"
 msgstr "Quitter"
 
-#. js-lingui-id: IkOhTI
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Exit full screen"
-msgstr "Quitter le plein écran"
-
 #. js-lingui-id: XB4onr
 #: src/modules/spreadsheet-import/provider/components/SpreadsheetImport.tsx
 msgid "Exit import flow"
@@ -8518,14 +8243,12 @@ msgstr "Quitter le flux d'importation"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -9345,8 +9068,6 @@ msgid "Fill with sample input from"
 msgstr "Remplir avec une entrée d'exemple à partir de"
 
 #. js-lingui-id: o7J4JM
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowsFilterBar.tsx
 #: src/modules/object-core/workflows/hooks/useOpenCoreWorkflowFiltersSidePanel.ts
 #: src/modules/object-record/record-table/record-table-header/components/RecordTableColumnHeadDropdownMenu.tsx
@@ -9360,20 +9081,10 @@ msgstr "Remplir avec une entrée d'exemple à partir de"
 msgid "Filter"
 msgstr "Filtre"
 
-#. js-lingui-id: LjNPDA
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by event"
-msgstr "Filtrer par événement"
-
 #. js-lingui-id: yZOiaW
 #: src/modules/side-panel/components/SidePanelObjectFilterDropdown.tsx
 msgid "Filter by object type"
 msgstr "Filtrer par type d'objet"
-
-#. js-lingui-id: gVEHcL
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by record ID"
-msgstr "Filtrer par ID d'enregistrement"
 
 #. js-lingui-id: /+U0Y/
 #: src/modules/ai/components/AiChatThreadFilterDropdown.tsx
@@ -9753,11 +9464,6 @@ msgstr "Nom complet"
 msgid "Full page"
 msgstr "Page complète"
 
-#. js-lingui-id: OwIqiD
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Full screen"
-msgstr "Plein écran"
-
 #. js-lingui-id: CU/Sq6
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "full server access"
@@ -9769,9 +9475,6 @@ msgid "Full-height Widget"
 msgstr "Widget pleine hauteur"
 
 #. js-lingui-id: YMZBxa
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Function"
 msgstr "Fonction"
@@ -10588,37 +10291,16 @@ msgid "impersonation"
 msgstr "usurpation d'identité"
 
 #. js-lingui-id: gFoGWm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
 #: src/modules/settings/profile/devices/components/SettingsDeviceSessionRowRightComponent.tsx
 msgid "Impersonation"
 msgstr "Usurpation d'identité"
 
-#. js-lingui-id: 2Ay+wL
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation ended"
-msgstr "Usurpation d'identité terminée"
-
-#. js-lingui-id: 6C6HwH
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation failed"
-msgstr "Échec de l'usurpation d'identité"
-
 #. js-lingui-id: yImXof
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "Impersonation is disabled for this workspace"
 msgstr "L'usurpation d'identité est désactivée pour cet espace de travail"
-
-#. js-lingui-id: Qzg4zX
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation requested"
-msgstr "Usurpation d'identité demandée"
-
-#. js-lingui-id: 5LAZwq
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation started"
-msgstr "Usurpation d'identité commencée"
 
 #. js-lingui-id: l3s5ri
 #: src/modules/settings/accounts/components/SettingsAccountsMessageChannelDetails.tsx
@@ -10753,7 +10435,6 @@ msgid "Inferred version"
 msgstr "Version déduite"
 
 #. js-lingui-id: CE+M2e
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 msgid "Info"
@@ -10773,11 +10454,6 @@ msgstr "Informations sur l'utilisateur actuel (générées automatiquement et in
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Infos"
 msgstr "Informations"
-
-#. js-lingui-id: XP/nZ1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Initial values"
-msgstr "Valeurs initiales"
 
 #. js-lingui-id: XU5AOg
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
@@ -11452,7 +11128,6 @@ msgid "Last"
 msgstr "Dernière"
 
 #. js-lingui-id: DU27lO
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 1 hour"
 msgstr "Dernière 1 heure"
@@ -11482,29 +11157,12 @@ msgstr "12 dernières heures"
 msgid "Last 12 Hours (oldest → newest)"
 msgstr "Dernières 12 heures (du plus ancien au plus récent)"
 
-#. js-lingui-id: evdQsU
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 15 minutes"
-msgstr "15 dernières minutes"
-
-#. js-lingui-id: aK4uBd
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 24 hours"
-msgstr "24 dernières heures"
-
 #. js-lingui-id: j5nqnO
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 24 Hours (oldest → newest)"
 msgstr "Dernières 24 heures (du plus ancien au plus récent)"
 
-#. js-lingui-id: uq2BmQ
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 30 days"
-msgstr "30 derniers jours"
-
 #. js-lingui-id: gdAJ4I
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 4 hours"
 msgstr "4 dernières heures"
@@ -11514,22 +11172,10 @@ msgstr "4 dernières heures"
 msgid "Last 4 Hours (oldest → newest)"
 msgstr "Dernières 4 heures (du plus ancien au plus récent)"
 
-#. js-lingui-id: ct2SYD
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 7 days"
-msgstr "7 derniers jours"
-
 #. js-lingui-id: GQgBSj
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 7 Days (oldest → newest)"
 msgstr "Derniers 7 jours (du plus ancien au plus récent)"
-
-#. js-lingui-id: XgOuA7
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 90 days"
-msgstr "90 derniers jours"
 
 #. js-lingui-id: ZdXEWi
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -11806,14 +11452,6 @@ msgstr "Laisser chaque membre décider"
 #: src/modules/advanced-text-editor/constants/getAdvancedTextEditorTypographySettings.ts
 msgid "Letter spacing"
 msgstr "Espacement des lettres"
-
-#. js-lingui-id: oCHfGC
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Level"
-msgstr "Niveau"
 
 #. js-lingui-id: BCFc3b
 #. placeholder {0}: index + 1
@@ -12096,7 +11734,6 @@ msgstr "Chargement des données de métriques..."
 #. js-lingui-id: tVSmFT
 #: src/modules/activities/components/CustomResolverFetchMoreLoader.tsx
 #: src/modules/object-record/record-picker/multiple-record-picker/components/MultipleRecordPickerFetchMoreLoader.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
 #: src/modules/ui/input/components/IconPicker.tsx
 msgid "Loading more..."
 msgstr "Chargement supplémentaire..."
@@ -12165,11 +11802,6 @@ msgstr "Verrouiller le diagramme"
 msgid "Log a new deal (company, amount, stage, expected close). Details: "
 msgstr "Enregistrer une nouvelle affaire (entreprise, montant, étape, clôture prévue). Détails : "
 
-#. js-lingui-id: RV6CK8
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Log copied as JSON"
-msgstr "Journal copié au format JSON"
-
 #. js-lingui-id: FgAxTj
 #: src/modules/auth/sign-in-up/components/WorkspaceSelectionFooter.tsx
 #: src/modules/onboarding/components/upgrade-free-trial/ChooseYourPlanErrorState.tsx
@@ -12188,20 +11820,10 @@ msgstr "Se déconnecter de tous les autres appareils"
 msgid "Log retention"
 msgstr "Rétention des journaux"
 
-#. js-lingui-id: ZQMmpY
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Log sources"
-msgstr "Sources des journaux"
-
 #. js-lingui-id: hykMbH
 #: src/modules/information-banner/components/impersonate/InformationBannerIsImpersonating.tsx
 msgid "Logged in as {impersonatedUser}"
 msgstr "Connecté en tant que {impersonatedUser}"
-
-#. js-lingui-id: mxY4xF
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Logged out"
-msgstr "Déconnecté"
 
 #. js-lingui-id: ILNASD
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -12262,7 +11884,6 @@ msgstr "journaux"
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/side-panel/pages/workflow/step/view-run/components/SidePanelWorkflowRunViewStepContent.tsx
 #: src/pages/settings/ai/components/SettingsAgentFormContent.tsx
-#: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Logs"
 msgstr "Journal"
 
@@ -12270,17 +11891,6 @@ msgstr "Journal"
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Logs console"
 msgstr "Console des journaux"
-
-#. js-lingui-id: fHuZPA
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Logs console hidden. Press {toggleHotkeyLabel} to open it again."
-msgstr "Console des journaux masquée. Appuyez sur {toggleHotkeyLabel} pour l'ouvrir à nouveau."
-
-#. js-lingui-id: MspNoT
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Logs require ClickHouse to be configured. Please contact your administrator."
-msgstr "Les journaux nécessitent la configuration de ClickHouse. Veuillez contacter votre administrateur."
 
 #. js-lingui-id: FJBbw5
 #: src/modules/object-metadata/hooks/useSortSubFieldChoicesForField.ts
@@ -12579,13 +12189,6 @@ msgstr "Moyen"
 msgid "Medium section heading"
 msgstr ""
 
-#. js-lingui-id: OvoEq7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Member"
-msgstr "Membre"
-
 #. js-lingui-id: lXyaAg
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Member details"
@@ -12665,9 +12268,6 @@ msgid "Merging..."
 msgstr "Fusion en cours..."
 
 #. js-lingui-id: xDAtGP
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleForm.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/send-chat-message-action/components/WorkflowEditActionSendChatMessage.tsx
 msgid "Message"
@@ -12893,7 +12493,6 @@ msgstr "Plus d'actions"
 #. js-lingui-id: 3Siwmw
 #: src/modules/activities/files/components/AttachmentDropdown.tsx
 #: src/modules/command-menu-item/edit/components/SidePanelCommandMenuItemEditPage.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderNavigationDrawerItemDropdown.tsx
 #: src/modules/object-record/record-board/record-board-column/components/RecordBoardColumnHeader.tsx
 #: src/modules/object-record/record-field-list/record-detail-section/relation/components/RecordDetailRelationRecordsListItem.tsx
@@ -12982,11 +12581,6 @@ msgstr "Déplacer vers le haut"
 msgid "Move work forward across teams and agents"
 msgstr "Faites avancer le travail entre équipes et agents"
 
-#. js-lingui-id: Qf/mt6
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Moved to trash"
-msgstr "Déplacé vers la corbeille"
-
 #. js-lingui-id: XXzjfC
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 msgid "Msgs"
@@ -13071,7 +12665,6 @@ msgstr "N/A"
 #: src/modules/settings/roles/role-permissions/object-level-permissions/field-permissions/components/SettingsRolePermissionsObjectLevelObjectFieldPermissionTable.tsx
 #: src/modules/settings/roles/role-permissions/object-level-permissions/object-form/components/SettingsRolePermissionsObjectLevelObjectFormObjectLevelTableHeader.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
 #: src/modules/settings/workspace/components/NameField.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -13171,8 +12764,6 @@ msgid "Needs a Select field"
 msgstr "Nécessite un champ de type Sélection"
 
 #. js-lingui-id: wW3b68
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
 msgid "Network error"
 msgstr "Erreur réseau"
@@ -13519,11 +13110,6 @@ msgstr "Aucun agent disponible"
 msgid "No agents match your search"
 msgstr "Aucun agent ne correspond à votre recherche"
 
-#. js-lingui-id: nPalt1
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No AI consumption recorded for this user."
-msgstr "Aucune consommation d'IA enregistrée pour cet utilisateur."
-
 #. js-lingui-id: iH1iv+
 #: src/modules/ai/components/AiChatEditorSection.tsx
 #: src/modules/ai/hooks/useAgentChat.ts
@@ -13737,12 +13323,6 @@ msgstr ""
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 msgid "No evaluations yet for this turn"
 msgstr ""
-
-#. js-lingui-id: SIR5Ix
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
-msgid "No event logs found"
-msgstr "Aucun journal d'événements trouvé"
 
 #. js-lingui-id: l7y8S8
 #: src/modules/activities/calendar/components/CalendarEventsCardContent.tsx
@@ -14007,8 +13587,6 @@ msgstr "Aucun corps de réponse"
 
 #. js-lingui-id: Ev2r9A
 #: src/modules/activities/emails/recipients/components/EmailRecipientSuggestionsDropdownContent.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCountrySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCurrencySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownOptionSelect.tsx
@@ -14146,17 +13724,6 @@ msgstr "Aucun déclencheur n'est activé. Activez l'une des options ci-dessus po
 msgid "No unsubscribers found"
 msgstr "Aucun désabonné trouvé"
 
-#. js-lingui-id: WwlPOG
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No usage data"
-msgstr "Aucune donnée d'utilisation"
-
-#. js-lingui-id: TayaS7
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "No usage data yet"
-msgstr "Aucune donnée d'utilisation pour le moment"
-
 #. js-lingui-id: ywC9IM
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsFilterDropdown.tsx
 msgid "No user reply"
@@ -14179,11 +13746,6 @@ msgstr "Aucune valeur"
 #: src/modules/views/utils/mapViewGroupsToRecordGroupDefinitions.ts
 msgid "No Value"
 msgstr "Aucune valeur"
-
-#. js-lingui-id: P9sVTw
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "No values kept"
-msgstr "Aucune valeur conservée"
 
 #. js-lingui-id: 4jhave
 #: src/modules/workflow/workflow-variables/components/WorkflowVariablesDropdown.tsx
@@ -14522,9 +14084,6 @@ msgstr "objet"
 
 #. js-lingui-id: W0i24j
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -14556,16 +14115,6 @@ msgstr "Objet supprimé"
 msgid "Object destination"
 msgstr "Destination de l'objet"
 
-#. js-lingui-id: /clmEa
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Object Events"
-msgstr "Événements d'objet"
-
-#. js-lingui-id: 79D4Az
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Object ID"
-msgstr "ID de l'objet"
-
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
 msgid "Object not shared"
@@ -14585,11 +14134,6 @@ msgstr "Options des autorisations d'objet"
 #: src/pages/settings/data-model/SettingsObjectDetailPage.tsx
 msgid "Object settings"
 msgstr "Paramètres de l’objet"
-
-#. js-lingui-id: gaqIMK
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Object type"
-msgstr "Type d'objet"
 
 #. js-lingui-id: rDycBw
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionUpsertRecord.tsx
@@ -14742,11 +14286,6 @@ msgstr "Intégration uniquement"
 msgid "One or more filters reference deactivated or deleted fields and will be automatically removed on save."
 msgstr "Un ou plusieurs filtres font référence à des champs désactivés ou supprimés et seront automatiquement supprimés lors de l'enregistrement."
 
-#. js-lingui-id: JEtonz
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Only application logs are available on your current plan. Other log types require an Organization subscription."
-msgstr "Seuls les journaux d'application sont disponibles avec votre forfait actuel. Les autres types de journaux nécessitent un abonnement Organization."
-
 #. js-lingui-id: JzXn58
 #: src/pages/settings/applications/utils/getClaimErrorContent.ts
 msgid "Only applications published to npm can be claimed this way."
@@ -14822,7 +14361,6 @@ msgid "Only you will be able to see your emails and events"
 msgstr "Vous seul pourrez voir vos e-mails et événements"
 
 #. js-lingui-id: 1TNIig
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectAboutForm.tsx
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
@@ -14906,18 +14444,12 @@ msgstr "Ouvrir dans le panneau latéral"
 msgid "Open link"
 msgstr "Ouvrir le lien"
 
-#. js-lingui-id: uNObrK
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Open logs console"
-msgstr "Ouvrir la console des journaux"
-
 #. js-lingui-id: xGd6Ih
 #: src/modules/auth/sign-in-up/components/EmailVerificationSent.tsx
 msgid "Open Outlook"
 msgstr "Ouvrir Outlook"
 
 #. js-lingui-id: VL5vJy
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-list/components/RecordListRow.tsx
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellEditButton.tsx
 msgid "Open record"
@@ -14960,27 +14492,16 @@ msgstr "Ouvrir le panneau latéral"
 msgid "Open Twenty's official ChatGPT integration for your workspace."
 msgstr "Ouvrez l'intégration ChatGPT officielle de Twenty pour votre espace de travail."
 
-#. js-lingui-id: tirDue
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Open webhook settings"
-msgstr "Ouvrir les paramètres du webhook"
-
 #. js-lingui-id: OV5wZZ
 #: src/modules/navigation-menu-item/display/sections/components/NavigationDrawerOpenedSection.tsx
 msgid "Opened"
 msgstr "Ouvert"
 
 #. js-lingui-id: Fzfj4N
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownInnerSelectOperandDropdown.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
 msgid "Operand"
 msgstr "Opérande"
-
-#. js-lingui-id: FZg3wM
-#: src/modules/log-console/constants/LogConsoleUsageOperationColumn.tsx
-msgid "Operation"
-msgstr "Opération"
 
 #. js-lingui-id: 8m1COB
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthStatusRightContainer.tsx
@@ -15076,7 +14597,6 @@ msgstr "Organisation"
 
 #. js-lingui-id: 0Ogq/s
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 msgid "Organization feature"
 msgstr "Fonctionnalité Organisation"
 
@@ -15242,7 +14762,6 @@ msgid "Padding"
 msgstr "Marge interne"
 
 #. js-lingui-id: 6WdDG7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -15285,11 +14804,6 @@ msgstr "widget de mise en page"
 msgid "Page layouts"
 msgstr "Mises en page"
 
-#. js-lingui-id: zQF6Kb
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Page name"
-msgstr "Nom de la page"
-
 #. js-lingui-id: Lt0KB1
 #: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | {PRODUCT_NAME}"
@@ -15301,16 +14815,6 @@ msgstr ""
 #: src/modules/side-panel/pages/email-block-settings/components/EmailPageStyleSection.tsx
 msgid "Page style"
 msgstr "Style de page"
-
-#. js-lingui-id: QbrUIo
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Page views"
-msgstr "Vues de page"
-
-#. js-lingui-id: sF+Xp9
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Page Views"
-msgstr "Vues de page"
 
 #. js-lingui-id: wRR604
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
@@ -15383,9 +14887,7 @@ msgid "Path"
 msgstr "Chemin"
 
 #. js-lingui-id: IgrLD/
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/page-layout/widgets/call-recording-transcript/components/CallRecordingAudioPlayer.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 msgid "Pause"
 msgstr "Pause"
 
@@ -15416,11 +14918,6 @@ msgstr "Personnes à qui j'ai envoyé des emails."
 msgid "Per"
 msgstr "Par"
 
-#. js-lingui-id: qMTN0w
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Per-day AI consumption."
-msgstr "Consommation d'IA par jour."
-
 #. js-lingui-id: SrVzRe
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownContent.tsx
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownMenuContent.tsx
@@ -15450,25 +14947,10 @@ msgstr "Pourcentage"
 msgid "Perform administrative actions or permanently delete this user"
 msgstr "Effectuer des actions d'administration ou supprimer définitivement cet utilisateur"
 
-#. js-lingui-id: NtQvjo
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Period"
-msgstr "Période"
-
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
 msgid "Permanent deletion. Enter the number of days."
 msgstr "Suppression permanente. Entrez le nombre de jours."
-
-#. js-lingui-id: e7kLp1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Permanently deleted"
-msgstr "Supprimé définitivement"
-
-#. js-lingui-id: Qun2bc
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
-msgid "Permanently deleted records keep no values."
-msgstr "Les enregistrements supprimés définitivement ne conservent aucune valeur."
 
 #. js-lingui-id: EPkrPQ
 #: src/modules/command-menu-item/engine-command/record/components/DestroyRecordsCommand.tsx
@@ -15949,11 +15431,6 @@ msgstr "Photo de profil"
 msgid "Prompt"
 msgstr "Prompt"
 
-#. js-lingui-id: l/UFPv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Properties"
-msgstr "Propriétés"
-
 #. js-lingui-id: 8B+pY5
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
@@ -16013,12 +15490,6 @@ msgstr "Violet"
 #: src/modules/ai/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "Exécution du code Python"
-
-#. js-lingui-id: VbWX2u
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Quantity"
-msgstr "Quantité"
 
 #. js-lingui-id: 2vudsu
 #: src/modules/side-panel/pages/page-layout/utils/getDateGranularityLabel.ts
@@ -16098,11 +15569,6 @@ msgstr "Note"
 #: src/modules/side-panel/pages/page-layout/hooks/useChartSettingsValues.ts
 msgid "Ratio"
 msgstr "Ratio"
-
-#. js-lingui-id: 05e9XO
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Raw event"
-msgstr "Événement brut"
 
 #. js-lingui-id: wdlYqX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -16277,7 +15743,6 @@ msgid "record"
 msgstr "enregistrement"
 
 #. js-lingui-id: w80YWM
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
@@ -16301,11 +15766,6 @@ msgstr "Enregistrement (ID)"
 msgid "Record {displayedRecordNumber} of {recordCount}"
 msgstr ""
 
-#. js-lingui-id: VW8X7n
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Record changes"
-msgstr "Modifications d'enregistrements"
-
 #. js-lingui-id: zod7Md
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Record creation form"
@@ -16320,13 +15780,6 @@ msgstr "La création d'enregistrements s'est arrêtée. {formattedCreatedRecords
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterRecordFilterOptionsDropdown.tsx
 msgid "Record filter rule options"
 msgstr "Options des règles de filtrage des enregistrements"
-
-#. js-lingui-id: xSAYIn
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Record ID"
-msgstr "ID de l'enregistrement"
 
 #. js-lingui-id: mj1fkT
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectIdentifiersForm.tsx
@@ -16427,11 +15880,6 @@ msgstr "URIs de redirection"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationOAuthTab.tsx
 msgid "Redirect URIs updated"
 msgstr "URI de redirection mis à jour"
-
-#. js-lingui-id: lCF0wC
-#: src/modules/log-console/components/LogConsoleResults.tsx
-msgid "Refresh"
-msgstr "Actualiser"
 
 #. js-lingui-id: pTGa/J
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
@@ -16876,11 +16324,6 @@ msgstr "Redimensionner les journaux"
 msgid "Resize output"
 msgstr "Redimensionner la sortie"
 
-#. js-lingui-id: esl+Tv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Resource Type"
-msgstr "Type de ressource"
-
 #. js-lingui-id: s+MGs7
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Resources"
@@ -16935,16 +16378,6 @@ msgstr "Restaurer {objectLabel}"
 msgid "Restore the activity type settings defined by the application"
 msgstr "Restaurer les paramètres du type d'activité définis par l'application"
 
-#. js-lingui-id: o8va6N
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored"
-msgstr "Restauré"
-
-#. js-lingui-id: fkvsIG
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored from trash"
-msgstr "Restauré depuis la corbeille"
-
 #. js-lingui-id: RD6AE9
 #: src/modules/workflow/workflow-steps/workflow-actions/code-action/components/WorkflowEditActionCode.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/logic-function-action/components/WorkflowEditActionLogicFunction.tsx
@@ -16957,16 +16390,9 @@ msgid "Results"
 msgstr "Résultats"
 
 #. js-lingui-id: v39wLo
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/delay-actions/components/WorkflowEditActionDelay.tsx
 msgid "Resume"
 msgstr "Reprendre"
-
-#. js-lingui-id: nBz1I/
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "Retention"
-msgstr "Rétention"
 
 #. js-lingui-id: 6gRgw8
 #: src/modules/ai/components/AiChatErrorMessage.tsx
@@ -17574,7 +17000,6 @@ msgid "search field metadata"
 msgstr "métadonnées du champ de recherche"
 
 #. js-lingui-id: 7taA9j
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarFieldsContent.tsx
@@ -17601,11 +17026,6 @@ msgstr "Champs de recherche..."
 #: src/modules/settings/accounts/components/message-folders/SettingsAccountsMessageFoldersCard.tsx
 msgid "Search folders..."
 msgstr "Rechercher des dossiers..."
-
-#. js-lingui-id: uHAV+O
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-msgid "Search for a user..."
-msgstr "Rechercher un utilisateur..."
 
 #. js-lingui-id: ofuw3g
 #: src/pages/settings/data-model/SettingsObjectTable.tsx
@@ -17755,7 +17175,6 @@ msgid "Section"
 msgstr "Section"
 
 #. js-lingui-id: a3LDKx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
 #: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Security"
@@ -18257,12 +17676,6 @@ msgstr "Serbe (latin)"
 msgid "Server access"
 msgstr "Accès au serveur"
 
-#. js-lingui-id: OtiC0G
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Server administrator access updated"
-msgstr "Accès administrateur au serveur mis à jour"
-
 #. js-lingui-id: 4Fpy78
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "Server administrator access updated."
@@ -18277,26 +17690,6 @@ msgstr "Variables serveur"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationConfigTab.tsx
 msgid "Server variables are applied to all workspace installations."
 msgstr "Les variables serveur sont appliquées à toutes les installations de l'espace de travail."
-
-#. js-lingui-id: CqO9qC
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-msgid "Session"
-msgstr "Session"
-
-#. js-lingui-id: jvivc3
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Session ID"
-msgstr "ID de session"
-
-#. js-lingui-id: uRGnZ7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Session revoked"
-msgstr "Session révoquée"
-
-#. js-lingui-id: 4cEClj
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Sessions"
-msgstr "Sessions"
 
 #. js-lingui-id: 4FANIj
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellDisplayContainer.tsx
@@ -18645,17 +18038,6 @@ msgstr "Copie signée"
 msgid "Signed DPA generated and downloaded"
 msgstr "DPA signé généré et téléchargé"
 
-#. js-lingui-id: q2v4sG
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed in"
-msgstr "Connecté"
-
-#. js-lingui-id: t8SqKm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed up"
-msgstr "Inscrit"
-
 #. js-lingui-id: X1zsRT
 #: src/modules/settings/admin-panel/signing-keys/hooks/useRevokeSigningKey.ts
 msgid "Signing key revoked"
@@ -18864,12 +18246,6 @@ msgstr "Un problème est survenu lors de la création de votre espace de travail
 msgid "Something went wrong while fetching this record's conversations."
 msgstr ""
 
-#. js-lingui-id: teokEm
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Something went wrong while loading logs. Please try again."
-msgstr "Un problème est survenu lors du chargement des journaux. Veuillez réessayer."
-
 #. js-lingui-id: YaUOHN
 #: src/modules/side-panel/routing/components/SidePanelRoutedPage.tsx
 msgid "Something went wrong while loading this page."
@@ -18971,12 +18347,6 @@ msgstr "Vitesse"
 msgid "Speed up reads on the fields you filter or sort by most. Each index also slows down writes and uses disk space, so add them with intent."
 msgstr "Accélérez les lectures sur les champs que vous filtrez ou triez le plus souvent. Chaque index ralentit aussi les écritures et utilise de l’espace disque ; ajoutez-les donc de manière réfléchie."
 
-#. js-lingui-id: wwdak+
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Spender"
-msgstr "Consommateur"
-
 #. js-lingui-id: gsifzp
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
@@ -19031,7 +18401,6 @@ msgstr "Widgets standard"
 
 #. js-lingui-id: WAjFYI
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Start date"
 msgstr "Date de début"
 
@@ -19085,8 +18454,6 @@ msgstr "Texte statique partagé sur toutes les pages d'enregistrement"
 #. js-lingui-id: uAQUqI
 #: src/modules/ai/components/AiChatThreadFilterDropdownRootMenu.tsx
 #: src/modules/ai/components/AiChatThreadFilterDropdownStatusMenu.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/settings/accounts/components/SettingsConnectedAccountsTableHeader.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
@@ -19366,11 +18733,6 @@ msgstr "Dimanche"
 msgid "Support"
 msgstr "Support"
 
-#. js-lingui-id: y1H7Uc
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Support team"
-msgstr "Équipe d’assistance"
-
 #. js-lingui-id: yYneQW
 #: src/modules/settings/accounts/components/SettingsAccountsNewEmailGroupChannel.tsx
 msgid "Support Team"
@@ -19457,7 +18819,6 @@ msgid "Syncing will stop and this account's credentials will be removed. Your em
 msgstr "La synchronisation s'arrêtera et les identifiants de ce compte seront supprimés. Vos e-mails et événements seront conservés et disponibles après votre reconnexion."
 
 #. js-lingui-id: D+NlUC
-#: src/modules/log-console/utils/getLogConsoleRecordChangeActor.ts
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderSubItem.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/ui/navigation/navigation-drawer/components/MultiWorkspaceDropdown/internal/MultiWorkspaceDropdownThemesComponents.tsx
@@ -19521,7 +18882,6 @@ msgstr "Paramètres de l'onglet"
 #. js-lingui-id: 4hJhzz
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuOpenContent.tsx
 #: src/modules/page-layout/widgets/record-table/types/RecordTableWidgetLayoutViewType.ts
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
 #: src/modules/side-panel/pages/page-layout/components/record-page/SidePanelRecordPageFieldSettings.tsx
 #: src/modules/views/types/ViewType.ts
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
@@ -20387,12 +19747,6 @@ msgstr "Ranger le flux de travail"
 msgid "Tim"
 msgstr "Tim"
 
-#. js-lingui-id: LhMjLm
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleTimeColumn.tsx
-msgid "Time"
-msgstr "Heure"
-
 #. js-lingui-id: n9nSNJ
 #: src/modules/settings/experience/components/DateTimeSettingsTimeFormatSelect.tsx
 msgid "Time format"
@@ -20400,8 +19754,6 @@ msgstr "Format de l'heure"
 
 #. js-lingui-id: Mz2JN2
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/settings/experience/components/DateTimeSettingsTimeZoneSelect.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Time zone"
@@ -20436,7 +19788,6 @@ msgstr "Délai d’expiration"
 
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Timestamp"
 msgstr "Horodatage"
 
@@ -20483,7 +19834,6 @@ msgstr "À"
 #. js-lingui-id: ecUA8p
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/object-record/record-calendar/components/RecordCalendarTopBar.tsx
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 #: src/utils/date-utils.ts
@@ -20644,13 +19994,6 @@ msgstr "Nombre total de tâches"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "Total time"
 msgstr "Temps total"
-
-#. js-lingui-id: BxecEJ
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Track AI consumption across your workspace."
-msgstr "Suivez la consommation d'IA dans votre espace de travail."
 
 #. js-lingui-id: tdtdiH
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
@@ -21183,11 +20526,6 @@ msgstr "Locuteur inconnu"
 msgid "Unknown topic"
 msgstr "Sujet inconnu"
 
-#. js-lingui-id: 63niL6
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Unknown user"
-msgstr "Utilisateur inconnu"
-
 #. js-lingui-id: m/o1+r
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesByHealthAccordion.tsx
 msgid "Unknown workspace"
@@ -21288,9 +20626,6 @@ msgstr "Format d’image non pris en charge"
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/internal/AgentChatFilePreview.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/components/LogConsoleMemberChip.tsx
-#: src/modules/log-console/components/LogConsoleRecordCell.tsx
 #: src/modules/mention/components/MentionRecordChip.tsx
 #: src/modules/object-core/components/cells/CoreObjectNameCell.tsx
 #: src/modules/object-record/components/RecordChip.tsx
@@ -21415,7 +20750,6 @@ msgid "updated"
 msgstr "mis à jour"
 
 #. js-lingui-id: +b7T3G
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
@@ -21440,11 +20774,6 @@ msgstr "{objectLabel} mis à jour"
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Updating {objectLabel}"
 msgstr "Mise à jour de {objectLabel}"
-
-#. js-lingui-id: kwkhPe
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade"
-msgstr "Mettre à niveau"
 
 #. js-lingui-id: IEtN5Y
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesStatusSummaryCard.tsx
@@ -21479,11 +20808,6 @@ msgstr "Statut de mise à niveau actualisé"
 #: src/pages/settings/applications/tabs/SettingsApplicationDetailGeneralTab.tsx
 msgid "Upgrade to {0}"
 msgstr "Passer à la version {0}"
-
-#. js-lingui-id: bihQKI
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade to access audit logs"
-msgstr "Passez à un forfait supérieur pour accéder aux journaux d'audit"
 
 #. js-lingui-id: q10MiT
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -21552,11 +20876,6 @@ msgstr "Le contenu téléversé est trop volumineux."
 msgid "Uploading..."
 msgstr "Téléversement en cours..."
 
-#. js-lingui-id: +Ueo4g
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Upserted"
-msgstr "Upserté"
-
 #. js-lingui-id: PZd7QF
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Upserted {objectLabel}"
@@ -21598,11 +20917,6 @@ msgstr "URL à intégrer"
 
 #. js-lingui-id: 7FaY4u
 #: src/modules/ai/components/internal/AiChatContextUsageButton.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-#: src/pages/settings/ai/SettingsAI.tsx
 msgid "Usage"
 msgstr "Utilisation"
 
@@ -21610,42 +20924,6 @@ msgstr "Utilisation"
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralStats.tsx
 msgid "Usage across all non-deleted workspaces on this server"
 msgstr "Utilisation sur tous les espaces de travail non supprimés de ce serveur"
-
-#. js-lingui-id: 21hsGI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage Analytics"
-msgstr "Analyses d'utilisation"
-
-#. js-lingui-id: 7Kq6TI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics requires ClickHouse. Contact your administrator."
-msgstr "Les analyses d'utilisation nécessitent ClickHouse. Contactez votre administrateur."
-
-#. js-lingui-id: XglEba
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics will appear here once you start using credits."
-msgstr "Les analyses d'utilisation s'afficheront ici dès que vous commencerez à utiliser des crédits."
-
-#. js-lingui-id: hYXHVl
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by App"
-msgstr "Utilisation par application"
-
-#. js-lingui-id: 7vRxpC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by Type"
-msgstr "Utilisation par type"
-
-#. js-lingui-id: 4C6sMs
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by User"
-msgstr "Utilisation par utilisateur"
-
-#. js-lingui-id: CedRjP
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Usage Events"
-msgstr "Événements d'utilisation"
 
 #. js-lingui-id: js4Y6w
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -21737,7 +21015,6 @@ msgstr "Utile pour les tables pivot/de jonction"
 #: src/modules/settings/accounts/components/SettingsAccountsNewImapSmtpCaldavConnection.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/billing/constants/UsageLimitSpenderTypeLabels.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/accounts/SettingsAccounts.tsx
 #: src/pages/settings/accounts/SettingsAccountsCalendars.tsx
@@ -21758,13 +21035,6 @@ msgstr "Utilisateur"
 msgid "User Context"
 msgstr "Contexte utilisateur"
 
-#. js-lingui-id: GjhOGB
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User ID"
-msgstr "Identifiant de l'utilisateur"
-
 #. js-lingui-id: tNT8wT
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "User Info"
@@ -21782,11 +21052,6 @@ msgstr "Informations utilisateur"
 #: src/modules/settings/security/components/SettingsSecurityEditableProfileFields.tsx
 msgid "User is not logged in"
 msgstr "L'utilisateur n'est pas connecté"
-
-#. js-lingui-id: UC8MH6
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User workspace ID"
-msgstr "ID de l'espace de travail de l'utilisateur"
 
 #. js-lingui-id: FYgCVU
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -21874,12 +21139,6 @@ msgstr "La valeur est définie dans l'environnement du serveur, elle peut être 
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
 msgid "Values"
 msgstr "Valeurs"
-
-#. js-lingui-id: z1s/GQ
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Values before deletion"
-msgstr "Valeurs avant suppression"
 
 #. js-lingui-id: M9lOpp
 #: src/modules/settings/config-variables/components/ConfigVariableEdit.tsx
@@ -22024,11 +21283,6 @@ msgstr "Vue"
 #: src/modules/workflow/workflow-steps/components/WorkflowStepFooter.tsx
 msgid "View Agent"
 msgstr ""
-
-#. js-lingui-id: noHthC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "View AI usage breakdown"
-msgstr "Afficher la répartition de l'utilisation de l'IA"
 
 #. js-lingui-id: lFgRxz
 #: src/modules/settings/admin-panel/ai/components/SettingsAdminAI.tsx
@@ -22241,7 +21495,6 @@ msgid "Walkthrough"
 msgstr "Guide de prise en main"
 
 #. js-lingui-id: r6y+jM
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 msgid "Warning"
 msgstr "Avertissement"
@@ -22399,11 +21652,6 @@ msgstr "Appel de Webhook"
 msgid "Webhook deleted successfully"
 msgstr "Webhook supprimé avec succès"
 
-#. js-lingui-id: 0PSwb2
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Webhook ID"
-msgstr "ID du webhook"
-
 #. js-lingui-id: 8bfORM
 #: src/modules/settings/developers/hooks/useWebhookForm.ts
 msgid "Webhook ID is required for deletion"
@@ -22420,7 +21668,6 @@ msgid "Webhook rate limits"
 msgstr "Limites de débit des webhooks"
 
 #. js-lingui-id: v1kQyJ
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/billing/constants/UsageLimitResourceTypeLabels.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22734,7 +21981,6 @@ msgstr "Workflows"
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22806,11 +22052,6 @@ msgstr "Détails de l'espace de travail"
 msgid "Workspace domain"
 msgstr "Domaine de l'espace de travail"
 
-#. js-lingui-id: J2q6WC
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Workspace Events"
-msgstr "Événements de l'espace de travail"
-
 #. js-lingui-id: J22jAC
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 msgid "Workspace Info"
@@ -22838,7 +22079,6 @@ msgid "Workspace member"
 msgstr "Membre de l'espace de travail"
 
 #. js-lingui-id: wtxjAY
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/SettingsWorkspaceMembers.tsx
 msgid "Workspace members"
@@ -22978,7 +22218,6 @@ msgstr "Oui"
 #. js-lingui-id: y/0uwd
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 msgid "Yesterday"
 msgstr "Hier"
 

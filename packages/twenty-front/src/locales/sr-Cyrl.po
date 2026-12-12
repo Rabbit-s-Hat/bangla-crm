@@ -104,14 +104,12 @@ msgstr "(изабрано: {selectedIconKey})"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -171,12 +169,6 @@ msgstr "{0, plural, one {# Објекат} few {# Објекта} other {# Об�
 #: src/modules/settings/admin-panel/utils/getWorkspacesUpgradeHealthText.ts
 msgid "{0, plural, one {# workspace failed or behind} other {# workspaces failed or behind}}"
 msgstr "{0, plural, one {# неуспео или заостао радни простор} few {# неуспела или заостала радна простора} other {# неуспелих или заосталих радних простора}}"
-
-#. js-lingui-id: EBaAnO
-#. placeholder {0}: otherFieldDiffs.length
-#: src/modules/log-console/components/LogConsoleChangesCell.tsx
-msgid "{0, plural, one {and # more} other {and # more}}"
-msgstr "{0, plural, one {и још #} few {и још #} other {и још #}}"
 
 #. js-lingui-id: V5p/Lu
 #. placeholder {0}: canceled.canceledMessageCount
@@ -276,13 +268,6 @@ msgstr "Уређивање распореда за {0}"
 #: src/pages/settings/applications/tabs/SettingsApplicationConnectionsSection.tsx
 msgid "{0} OAuth is not yet set up by your server administrator. They need to fill in the OAuth client ID and secret on the application registration before you can add a connection."
 msgstr "{0} OAuth још није подешен од стране администратора вашег сервера. Потребно је да у подацима о регистрацији апликације унесу OAuth ID клијента и тајну пре него што можете да додате повезивање."
-
-#. js-lingui-id: FGOUAP
-#. placeholder {0}: formatNumber(displayedRecords.length)
-#. placeholder {1}: formatNumber(totalCount + liveRecords.length)
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "{0} of {1}"
-msgstr "{0} од {1}"
 
 #. js-lingui-id: taLu6Q
 #. placeholder {0}: formatNumber(audiencePreview.trackingRefused)
@@ -430,21 +415,6 @@ msgstr "{browser} на {operatingSystem}"
 #. js-lingui-id: p8aaxP
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "{callRecordingHours, plural, one {{formattedCallRecordingHours} hour} other {{formattedCallRecordingHours} hours}}"
-msgstr ""
-
-#. js-lingui-id: chd+3h
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} change} other {{formattedCount} changes}}"
-msgstr "{count, plural, one {{formattedCount} измена} few {{formattedCount} измене} other {{formattedCount} измена}}"
-
-#. js-lingui-id: wtKNU8
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} page view} other {{formattedCount} page views}}"
-msgstr "{count, plural, one {{formattedCount} приказ странице} few {{formattedCount} приказа странице} other {{formattedCount} приказа странице}}"
-
-#. js-lingui-id: JBM5me
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} usage event} other {{formattedCount} usage events}}"
 msgstr ""
 
 #. js-lingui-id: M9lDqR
@@ -704,11 +674,6 @@ msgstr "{queuedCount, plural, one {Кампања је стављена у ре�
 msgid "{queuedMessage}, skipping {skipReasons}"
 msgstr "{queuedMessage}, прескаче се {skipReasons}"
 
-#. js-lingui-id: r4MTJW
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "{retentionInDays, plural, one {# day} other {# days}}"
-msgstr "{retentionInDays, plural, one {# дан} few {# дана} other {# дана}}"
-
 #. js-lingui-id: 5d0hY6
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
@@ -774,11 +739,6 @@ msgstr "{selectedCount, plural, one {Понови {selectedCount} посао} fe
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownSourceSelect.tsx
 msgid "{selectedCount} source types"
 msgstr "{selectedCount} типова извора"
-
-#. js-lingui-id: px4Svg
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-msgid "{selectedOptionCount} options"
-msgstr "{selectedOptionCount} опција"
 
 #. js-lingui-id: hvL8np
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
@@ -1197,9 +1157,6 @@ msgid "action"
 msgstr "акција"
 
 #. js-lingui-id: bwRvnp
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/side-panel/components/SidePanelWorkflowStepInfo.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/utils/getActionHeaderTypeOrThrow.ts
 msgid "Action"
@@ -1231,7 +1188,6 @@ msgstr "Акције које корисници могу спровести н�
 #: src/modules/settings/data-model/object-details/components/SettingsObjectFieldDisabledActionDropdown.tsx
 #: src/modules/settings/data-model/objects/components/SettingsObjectInactiveMenuDropDown.tsx
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 #: src/pages/settings/ai/components/SettingsSkillDangerZone.tsx
 #: src/pages/settings/ai/components/SettingsSkillInactiveMenuDropDown.tsx
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
@@ -1264,16 +1220,6 @@ msgstr "Активна синхронизација"
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Activity visibility"
 msgstr "Видљивост активности"
-
-#. js-lingui-id: Fo2bwm
-#: src/modules/log-console/constants/LogConsoleActorFilterField.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeActorColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-msgid "Actor"
-msgstr "Актер"
 
 #. js-lingui-id: m16xKo
 #: src/modules/navigation-menu-item/display/sections/favorites/components/FavoritesSection.tsx
@@ -1995,7 +1941,6 @@ msgstr ""
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/logic-functions/SettingsLogicFunctionDetail.tsx
@@ -2018,11 +1963,6 @@ msgstr "AI ћаскање"
 msgid "AI chat threads for this workspace"
 msgstr "AI нити ћаскања за овај радни простор"
 
-#. js-lingui-id: kkfXGh
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI consumption over time."
-msgstr "Потрошња AI током времена."
-
 #. js-lingui-id: jwOWhc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "AI request prep"
@@ -2040,56 +1980,10 @@ msgstr "AI подешавања"
 msgid "AI tool"
 msgstr "AI алат"
 
-#. js-lingui-id: tzhisR
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage"
-msgstr "Коришћење AI"
-
-#. js-lingui-id: 55MeVT
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics is available with an Organization key."
-msgstr "Аналитика коришћења AI доступна је уз кључ организације."
-
-#. js-lingui-id: U2F/HK
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics requires ClickHouse. Contact your administrator."
-msgstr "Аналитика коришћења AI захтева ClickHouse. Контактирајте администратора."
-
-#. js-lingui-id: KgAAyO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics will appear here once you start using AI features."
-msgstr "Аналитика коришћења AI ће се појавити овде када почнете да користите AI функције."
-
-#. js-lingui-id: SknniY
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Model"
-msgstr "Коришћење AI по моделу"
-
-#. js-lingui-id: ehjYr9
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Type"
-msgstr "Коришћење AI по типу"
-
-#. js-lingui-id: X2afmM
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI Usage by User"
-msgstr "Коришћење AI по кориснику"
-
 #. js-lingui-id: JQW6M/
 #: src/modules/ai/components/AiChatUsageLimitReachedBanner.tsx
 msgid "AI usage limit reached. Ask an admin to raise the limit."
 msgstr "Достигнуто је ограничење коришћења ВИ. Затражите од администратора да повећа ограничење."
-
-#. js-lingui-id: KLyZ6L
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI User Usage"
-msgstr "Корисничко коришћење AI"
 
 #. js-lingui-id: Zdun41
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -2190,11 +2084,6 @@ msgstr ""
 msgid "All lines"
 msgstr "Све линије"
 
-#. js-lingui-id: c3lkKf
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "All Members"
-msgstr "Сви чланови"
-
 #. js-lingui-id: dtwyLS
 #: src/modules/settings/components/__stories__/SettingsRadioCards.stories.tsx
 msgid "All messages"
@@ -2212,7 +2101,6 @@ msgstr "Сви објекти"
 
 #. js-lingui-id: aFE/OW
 #: src/modules/settings/developers/components/WebhookEntitySelect.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/modules/settings/roles/role-permissions/objects-permissions/components/SettingsRolePermissionsObjectsTableHeader.tsx
 msgid "All Objects"
 msgstr "Сви објекти"
@@ -2623,7 +2511,6 @@ msgid "Apostrophe and dot"
 msgstr "Апостроф и тачка"
 
 #. js-lingui-id: LMUw1U
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
 #: src/modules/settings/data-model/object-details/components/SettingsObjectRelationsTable.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
 #: src/pages/settings/ai/components/SettingsAgentToolsTable.tsx
@@ -2637,16 +2524,6 @@ msgstr "Апликација"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationDangerZone.tsx
 msgid "App deleted successfully"
 msgstr "Апликација успешно обрисана"
-
-#. js-lingui-id: Oh+wHS
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "App logs"
-msgstr "Апликациони дневници"
-
-#. js-lingui-id: ZGfGyx
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "App logs are kept {retentionInDays} days."
-msgstr "Апликациони дневници се чувају {retentionInDays} дана."
 
 #. js-lingui-id: hIGwzP
 #: src/pages/settings/applications/tabs/SettingsApplicationFunctionDomainSection.tsx
@@ -2701,11 +2578,6 @@ msgstr "Детаљи апликације"
 #: src/modules/marketplace/hooks/useInstallMarketplaceApp.ts
 msgid "Application installed successfully."
 msgstr "Апликација је успешно инсталирана."
-
-#. js-lingui-id: LllWIc
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Application Logs"
-msgstr "Дневници апликације"
 
 #. js-lingui-id: l/T809
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
@@ -3152,11 +3024,6 @@ msgstr "Учесници"
 msgid "Audit Logs"
 msgstr "Контролни дневници"
 
-#. js-lingui-id: APXe7E
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "Audit logs are kept {retentionInDays} days."
-msgstr "Дневници ревизије се чувају {retentionInDays} дана."
-
 #. js-lingui-id: 6TRVUO
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "Augment Code"
@@ -3513,12 +3380,6 @@ msgstr ""
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "Breakdown"
 msgstr ""
-
-#. js-lingui-id: 1hGdwj
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Breakdown across AI models."
-msgstr "Подела по AI моделима."
 
 #. js-lingui-id: qDsMss
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowOutputSchemaBuilder.tsx
@@ -4018,13 +3879,6 @@ msgstr "Промени тему у светлу"
 msgid "Change theme to system"
 msgstr "Промени тему у системску"
 
-#. js-lingui-id: a5zD9f
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-msgid "Changes"
-msgstr "Промене"
-
 #. js-lingui-id: lfFsZ4
 #: src/modules/settings/workspace/components/SettingsWorkspaceEmailGroupSection.tsx
 msgid "Channels"
@@ -4263,7 +4117,6 @@ msgid "Claude install links require an HTTPS MCP URL."
 msgstr "Claude линкови за инсталацију захтевају HTTPS MCP URL."
 
 #. js-lingui-id: xCJdfg
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/ui/input/components/internal/date/components/DatePicker.tsx
 #: src/modules/ui/input/components/internal/date/components/DateTimePicker.tsx
 msgid "Clear"
@@ -4290,12 +4143,6 @@ msgstr "Очистите поље или \"X\" да се вратите на п�
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "CLI config"
 msgstr "CLI конфигурација"
-
-#. js-lingui-id: Gt8ndY
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Click a user to see their daily breakdown."
-msgstr "Кликните на корисника да бисте видели дневни преглед."
 
 #. js-lingui-id: uWe4QF
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -4347,12 +4194,6 @@ msgstr "Прихватање кликом"
 msgid "ClickHouse is required for audit logs. Contact your administrator."
 msgstr "ClickHouse је неопходан за ревизијске дневнике. Контактирајте администратора."
 
-#. js-lingui-id: CTdw8/
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "ClickHouse Not Configured"
-msgstr "ClickHouse није подешен"
-
 #. js-lingui-id: GhPnTR
 #: src/modules/settings/unsubscribers/components/SettingsUnsubscribersList.tsx
 msgid "Clicks only"
@@ -4386,7 +4227,6 @@ msgstr "Клипборд захтева безбедну везу (HTTPS). Пр�
 #. js-lingui-id: yz7wBu
 #: src/modules/ai/components/AiChatCloseButton.tsx
 #: src/modules/front-components/media-session/components/FrontComponentMediaPermissionModal.tsx
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/object-record/object-sort-dropdown/components/ObjectSortDropdownButton.tsx
 #: src/modules/onboarding/components/OnboardingSkipDialog.tsx
 #: src/modules/settings/applications/components/SettingsApplicationScreenshotLightbox.tsx
@@ -4404,11 +4244,6 @@ msgstr "Затвори"
 msgid "Close banner"
 msgstr "Затвори банер"
 
-#. js-lingui-id: n5fb8M
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Close details"
-msgstr "Затвори детаље"
-
 #. js-lingui-id: c2EYjZ
 #: src/modules/spreadsheet-import/components/SpreadSheetImportModalCloseButton.tsx
 msgid "Close import"
@@ -4418,11 +4253,6 @@ msgstr "Затвори увоз"
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuDialog.tsx
 msgid "Close keyboard shortcuts"
 msgstr "Затвори пречице на тастатури"
-
-#. js-lingui-id: hAei0W
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Close logs console"
-msgstr "Затвори конзолу дневника"
 
 #. js-lingui-id: vcpc5o
 #: src/modules/blocknote-editor/components/BlockEditor.tsx
@@ -4501,15 +4331,12 @@ msgstr "Напишите вашу функцију"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -5186,18 +5013,12 @@ msgid "Copies a Cloudflare setup prompt for your AI coding tool"
 msgstr "Копира упит за подешавање Cloudflare-а за ваш AI алат за програмирање"
 
 #. js-lingui-id: he3ygx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/hooks/useGetSecondaryFieldButton.ts
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 #: src/modules/settings/developers/components/ApiKeyInput.tsx
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Copy"
 msgstr "Копирај"
-
-#. js-lingui-id: Qv14oC
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Copy as JSON"
-msgstr "Копирај као JSON"
 
 #. js-lingui-id: 6gAr5+
 #: src/modules/page-layout/widgets/call-recording-transcript/components/WidgetActionCallRecordingTranscript.tsx
@@ -5763,7 +5584,6 @@ msgid "Create, edit, and delete workspace views"
 msgstr "Креирајте, измените и избришите приказе радног простора"
 
 #. js-lingui-id: d+F6q9
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
@@ -5812,22 +5632,10 @@ msgstr "Креирање вашег <0>радног простора</0>..."
 msgid "Credentials and scopes for OAuth authorization flows"
 msgstr "Акредитиви и опсези за OAuth токове ауторизације"
 
-#. js-lingui-id: 7iwYAn
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit consumption over time."
-msgstr "Потрошња кредита током времена."
-
-#. js-lingui-id: 6/q4+J
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit usage breakdown for your workspace."
-msgstr "Преглед коришћења кредита за ваш радни простор."
-
 #. js-lingui-id: lDIOek
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/settings/billing/constants/UsageLimitMeterLabels.ts
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
 msgid "Credits"
 msgstr "Кредити"
 
@@ -5938,27 +5746,12 @@ msgstr "прилагођено"
 msgid "Custom"
 msgstr "Прилагођено"
 
-#. js-lingui-id: GAD3Dx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Custom domain"
-msgstr "Кориснички домен"
-
 #. js-lingui-id: XQ681Q
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 msgid "Custom Domain"
 msgstr "Кориснички домен"
-
-#. js-lingui-id: ML4S78
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain activated"
-msgstr "Кориснички домен је активиран"
-
-#. js-lingui-id: Kj25t7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain deactivated"
-msgstr "Кориснички домен је деактивиран"
 
 #. js-lingui-id: +ub6QN
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -6071,17 +5864,6 @@ msgstr "Цијан"
 #: src/localization/hooks/useLocaleOptions.ts
 msgid "Czech"
 msgstr "Чешки"
-
-#. js-lingui-id: ShUrwO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Daily AI Usage"
-msgstr "Дневно коришћење AI"
-
-#. js-lingui-id: KXQkvT
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Daily Usage"
-msgstr "Дневно коришћење"
 
 #. js-lingui-id: Zz6Cxn
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectSettings.tsx
@@ -6333,11 +6115,6 @@ msgstr "Деактивирај ово поље"
 #: src/pages/settings/profile/SettingsProfile.tsx
 msgid "Deactivated"
 msgstr "Деактивирано"
-
-#. js-lingui-id: Osn70z
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-msgid "Debug"
-msgstr "Отклањање грешака"
 
 #. js-lingui-id: Iotuxe
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
@@ -6758,7 +6535,6 @@ msgstr "Обриши цео свој простор за рад"
 
 #. js-lingui-id: vGjmyl
 #: src/modules/ai/constants/AgentChatThreadFilterStatusLabels.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/object-record/record-group/components/RecordGroupRelationChip.tsx
 #: src/modules/object-record/record-index/hooks/useHandleToggleTrashColumnFilter.ts
 #: src/modules/object-record/record-show/utils/getRecordGroupByValueLabel.ts
@@ -6894,9 +6670,6 @@ msgstr "Детаљи по радном простору"
 
 #. js-lingui-id: URmyfc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationFrontComponentSettingsTab.tsx
@@ -6909,12 +6682,6 @@ msgstr "Детаљи"
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
 msgid "Detected application version running on this instance"
 msgstr "Откривена верзија апликације која се покреће на овој инстанци"
-
-#. js-lingui-id: rE8ljt
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "developer"
-msgstr "програмер"
 
 #. js-lingui-id: 7aDnUb
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -7798,7 +7565,6 @@ msgstr "Запослени"
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventFieldDiff.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 #: src/modules/object-record/record-inline-cell/components/RecordInlineCellDisplayMode.tsx
 #: src/modules/validation-rules/components/SettingsValidationRulePreview.tsx
@@ -7810,14 +7576,12 @@ msgstr "Празно"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7836,14 +7600,12 @@ msgstr "Празан пријемни сандуче"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7885,7 +7647,6 @@ msgstr "Омогући специфичне карактеристике мод�
 
 #. js-lingui-id: IrI9pg
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "End date"
 msgstr "Датум завршетка"
 
@@ -7894,13 +7655,7 @@ msgstr "Датум завршетка"
 msgid "End date must be after start date."
 msgstr "Датум завршетка мора бити после датума почетка."
 
-#. js-lingui-id: FCKppt
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-msgid "Endpoint"
-msgstr "Ендпоинт"
-
 #. js-lingui-id: T3juzf
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/developers/components/SettingsDevelopersWebhookForm.tsx
 msgid "Endpoint URL"
 msgstr "Ендпоинт УРЛ"
@@ -8202,8 +7957,6 @@ msgid "Erasure of soft-deleted records"
 msgstr "Брисање меко-обрисаних записа"
 
 #. js-lingui-id: SlfejT
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
 #: src/modules/page-layout/widgets/components/PageLayoutWidgetErrorDisplay.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTableRow.tsx
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -8337,21 +8090,9 @@ msgid "Evaluations"
 msgstr ""
 
 #. js-lingui-id: 0pC/y6
-#: src/modules/log-console/constants/LogConsoleSecurityEventColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Event"
 msgstr "Догађај"
-
-#. js-lingui-id: cW8SdW
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Event type"
-msgstr "Тип догађаја"
 
 #. js-lingui-id: poC90w
 #: src/modules/settings/accounts/components/SettingsAccountsCalendarChannelDetails.tsx
@@ -8477,17 +8218,6 @@ msgstr "Искључите следеће особе и домене из син
 msgid "Executed copies"
 msgstr "Потписане копије"
 
-#. js-lingui-id: t+R8+P
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Execution"
-msgstr "Извршавање"
-
-#. js-lingui-id: B0clc7
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Execution ID"
-msgstr "ID извршавања"
-
 #. js-lingui-id: M7tutU
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Execution quotas"
@@ -8503,11 +8233,6 @@ msgstr "Постојеће поље"
 msgid "Exit"
 msgstr "Излаз"
 
-#. js-lingui-id: IkOhTI
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Exit full screen"
-msgstr "Изађи из режима целог екрана"
-
 #. js-lingui-id: XB4onr
 #: src/modules/spreadsheet-import/provider/components/SpreadsheetImport.tsx
 msgid "Exit import flow"
@@ -8518,14 +8243,12 @@ msgstr "Излаз из процеса увоза"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -9345,8 +9068,6 @@ msgid "Fill with sample input from"
 msgstr "Попуни примером уноса из"
 
 #. js-lingui-id: o7J4JM
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowsFilterBar.tsx
 #: src/modules/object-core/workflows/hooks/useOpenCoreWorkflowFiltersSidePanel.ts
 #: src/modules/object-record/record-table/record-table-header/components/RecordTableColumnHeadDropdownMenu.tsx
@@ -9360,20 +9081,10 @@ msgstr "Попуни примером уноса из"
 msgid "Filter"
 msgstr "Филтер"
 
-#. js-lingui-id: LjNPDA
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by event"
-msgstr "Филтрирајте по догађају"
-
 #. js-lingui-id: yZOiaW
 #: src/modules/side-panel/components/SidePanelObjectFilterDropdown.tsx
 msgid "Filter by object type"
 msgstr "Филтрирајте по типу објекта"
-
-#. js-lingui-id: gVEHcL
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by record ID"
-msgstr "Филтрирајте по ИД-у записа"
 
 #. js-lingui-id: /+U0Y/
 #: src/modules/ai/components/AiChatThreadFilterDropdown.tsx
@@ -9753,11 +9464,6 @@ msgstr "Пуно име"
 msgid "Full page"
 msgstr "Цела страница"
 
-#. js-lingui-id: OwIqiD
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Full screen"
-msgstr "Цео екран"
-
 #. js-lingui-id: CU/Sq6
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "full server access"
@@ -9769,9 +9475,6 @@ msgid "Full-height Widget"
 msgstr "Виџет пуне висине"
 
 #. js-lingui-id: YMZBxa
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Function"
 msgstr "Функција"
@@ -10588,37 +10291,16 @@ msgid "impersonation"
 msgstr "имперсонација"
 
 #. js-lingui-id: gFoGWm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
 #: src/modules/settings/profile/devices/components/SettingsDeviceSessionRowRightComponent.tsx
 msgid "Impersonation"
 msgstr "Имперсонација"
 
-#. js-lingui-id: 2Ay+wL
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation ended"
-msgstr "Имперсонација је завршена"
-
-#. js-lingui-id: 6C6HwH
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation failed"
-msgstr "Имперсонација није успела"
-
 #. js-lingui-id: yImXof
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "Impersonation is disabled for this workspace"
 msgstr "Имитирање је онемогућено за овај радни простор"
-
-#. js-lingui-id: Qzg4zX
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation requested"
-msgstr "Имперсонација је затражена"
-
-#. js-lingui-id: 5LAZwq
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation started"
-msgstr "Имперсонација је започета"
 
 #. js-lingui-id: l3s5ri
 #: src/modules/settings/accounts/components/SettingsAccountsMessageChannelDetails.tsx
@@ -10753,7 +10435,6 @@ msgid "Inferred version"
 msgstr "Изведена верзија"
 
 #. js-lingui-id: CE+M2e
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 msgid "Info"
@@ -10773,11 +10454,6 @@ msgstr "Информације о тренутном кориснику (аут�
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Infos"
 msgstr "Информације"
-
-#. js-lingui-id: XP/nZ1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Initial values"
-msgstr "Почетне вредности"
 
 #. js-lingui-id: XU5AOg
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
@@ -11452,7 +11128,6 @@ msgid "Last"
 msgstr "Последње"
 
 #. js-lingui-id: DU27lO
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 1 hour"
 msgstr "Последњих 1 сат"
@@ -11482,29 +11157,12 @@ msgstr "Последњих 12 сати"
 msgid "Last 12 Hours (oldest → newest)"
 msgstr "Последњих 12 сати (од најстаријег → најновијег)"
 
-#. js-lingui-id: evdQsU
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 15 minutes"
-msgstr "Последњих 15 минута"
-
-#. js-lingui-id: aK4uBd
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 24 hours"
-msgstr "Последњих 24 сати"
-
 #. js-lingui-id: j5nqnO
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 24 Hours (oldest → newest)"
 msgstr "Последњих 24 сата (од најстаријег → најновијег)"
 
-#. js-lingui-id: uq2BmQ
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 30 days"
-msgstr "Последњих 30 дана"
-
 #. js-lingui-id: gdAJ4I
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 4 hours"
 msgstr "Последња 4 сата"
@@ -11514,22 +11172,10 @@ msgstr "Последња 4 сата"
 msgid "Last 4 Hours (oldest → newest)"
 msgstr "Последња 4 сата (од најстаријег → најновијег)"
 
-#. js-lingui-id: ct2SYD
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 7 days"
-msgstr "Последњих 7 дана"
-
 #. js-lingui-id: GQgBSj
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 7 Days (oldest → newest)"
 msgstr "Последњих 7 дана (од најстаријег → најновијег)"
-
-#. js-lingui-id: XgOuA7
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 90 days"
-msgstr "Последњих 90 дана"
 
 #. js-lingui-id: ZdXEWi
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -11806,14 +11452,6 @@ msgstr "Нека сваки члан одлучи за себе"
 #: src/modules/advanced-text-editor/constants/getAdvancedTextEditorTypographySettings.ts
 msgid "Letter spacing"
 msgstr "Размак између слова"
-
-#. js-lingui-id: oCHfGC
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Level"
-msgstr "Ниво"
 
 #. js-lingui-id: BCFc3b
 #. placeholder {0}: index + 1
@@ -12096,7 +11734,6 @@ msgstr "Учитавање података о метрикама..."
 #. js-lingui-id: tVSmFT
 #: src/modules/activities/components/CustomResolverFetchMoreLoader.tsx
 #: src/modules/object-record/record-picker/multiple-record-picker/components/MultipleRecordPickerFetchMoreLoader.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
 #: src/modules/ui/input/components/IconPicker.tsx
 msgid "Loading more..."
 msgstr "Учитавање још..."
@@ -12165,11 +11802,6 @@ msgstr "Закључај дијаграм"
 msgid "Log a new deal (company, amount, stage, expected close). Details: "
 msgstr "Евидентирајте нови договор (компанија, износ, фаза, очекивано затварање). Детаљи: "
 
-#. js-lingui-id: RV6CK8
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Log copied as JSON"
-msgstr "Дневник је копиран као JSON"
-
 #. js-lingui-id: FgAxTj
 #: src/modules/auth/sign-in-up/components/WorkspaceSelectionFooter.tsx
 #: src/modules/onboarding/components/upgrade-free-trial/ChooseYourPlanErrorState.tsx
@@ -12188,20 +11820,10 @@ msgstr "Одјави се са свих других уређаја"
 msgid "Log retention"
 msgstr "Период чувања дневника"
 
-#. js-lingui-id: ZQMmpY
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Log sources"
-msgstr "Извори дневника"
-
 #. js-lingui-id: hykMbH
 #: src/modules/information-banner/components/impersonate/InformationBannerIsImpersonating.tsx
 msgid "Logged in as {impersonatedUser}"
 msgstr "Пријављени сте као {impersonatedUser}"
-
-#. js-lingui-id: mxY4xF
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Logged out"
-msgstr "Одјављен"
 
 #. js-lingui-id: ILNASD
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -12262,7 +11884,6 @@ msgstr "дневници"
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/side-panel/pages/workflow/step/view-run/components/SidePanelWorkflowRunViewStepContent.tsx
 #: src/pages/settings/ai/components/SettingsAgentFormContent.tsx
-#: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Logs"
 msgstr "Дневници"
 
@@ -12270,17 +11891,6 @@ msgstr "Дневници"
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Logs console"
 msgstr "Конзола дневника"
-
-#. js-lingui-id: fHuZPA
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Logs console hidden. Press {toggleHotkeyLabel} to open it again."
-msgstr "Конзола дневника је скривена. Притисните {toggleHotkeyLabel} да бисте је поново отворили."
-
-#. js-lingui-id: MspNoT
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Logs require ClickHouse to be configured. Please contact your administrator."
-msgstr "Дневници захтевају да ClickHouse буде подешен. Контактирајте администратора."
 
 #. js-lingui-id: FJBbw5
 #: src/modules/object-metadata/hooks/useSortSubFieldChoicesForField.ts
@@ -12579,13 +12189,6 @@ msgstr "Средње"
 msgid "Medium section heading"
 msgstr ""
 
-#. js-lingui-id: OvoEq7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Member"
-msgstr "Члан"
-
 #. js-lingui-id: lXyaAg
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Member details"
@@ -12665,9 +12268,6 @@ msgid "Merging..."
 msgstr "Спајање..."
 
 #. js-lingui-id: xDAtGP
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleForm.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/send-chat-message-action/components/WorkflowEditActionSendChatMessage.tsx
 msgid "Message"
@@ -12893,7 +12493,6 @@ msgstr "Још радњи"
 #. js-lingui-id: 3Siwmw
 #: src/modules/activities/files/components/AttachmentDropdown.tsx
 #: src/modules/command-menu-item/edit/components/SidePanelCommandMenuItemEditPage.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderNavigationDrawerItemDropdown.tsx
 #: src/modules/object-record/record-board/record-board-column/components/RecordBoardColumnHeader.tsx
 #: src/modules/object-record/record-field-list/record-detail-section/relation/components/RecordDetailRelationRecordsListItem.tsx
@@ -12982,11 +12581,6 @@ msgstr "Премести нагоре"
 msgid "Move work forward across teams and agents"
 msgstr "Унапредите рад у тимовима и међу агентима"
 
-#. js-lingui-id: Qf/mt6
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Moved to trash"
-msgstr "Премештено у смеће"
-
 #. js-lingui-id: XXzjfC
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 msgid "Msgs"
@@ -13071,7 +12665,6 @@ msgstr "N/A"
 #: src/modules/settings/roles/role-permissions/object-level-permissions/field-permissions/components/SettingsRolePermissionsObjectLevelObjectFieldPermissionTable.tsx
 #: src/modules/settings/roles/role-permissions/object-level-permissions/object-form/components/SettingsRolePermissionsObjectLevelObjectFormObjectLevelTableHeader.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
 #: src/modules/settings/workspace/components/NameField.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -13171,8 +12764,6 @@ msgid "Needs a Select field"
 msgstr "Потребно је поље за избор"
 
 #. js-lingui-id: wW3b68
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
 msgid "Network error"
 msgstr "Грешка мреже"
@@ -13519,11 +13110,6 @@ msgstr "Нема доступних агената"
 msgid "No agents match your search"
 msgstr "Ниједан агент не одговара вашој претрази"
 
-#. js-lingui-id: nPalt1
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No AI consumption recorded for this user."
-msgstr "За овог корисника није забележена потрошња AI."
-
 #. js-lingui-id: iH1iv+
 #: src/modules/ai/components/AiChatEditorSection.tsx
 #: src/modules/ai/hooks/useAgentChat.ts
@@ -13737,12 +13323,6 @@ msgstr ""
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 msgid "No evaluations yet for this turn"
 msgstr ""
-
-#. js-lingui-id: SIR5Ix
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
-msgid "No event logs found"
-msgstr "Нису пронађени дневници догађаја"
 
 #. js-lingui-id: l7y8S8
 #: src/modules/activities/calendar/components/CalendarEventsCardContent.tsx
@@ -14007,8 +13587,6 @@ msgstr "Нема тела одговора"
 
 #. js-lingui-id: Ev2r9A
 #: src/modules/activities/emails/recipients/components/EmailRecipientSuggestionsDropdownContent.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCountrySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCurrencySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownOptionSelect.tsx
@@ -14146,17 +13724,6 @@ msgstr "Ниједан окидач није омогућен. Пребацит�
 msgid "No unsubscribers found"
 msgstr "Нема одјављених корисника"
 
-#. js-lingui-id: WwlPOG
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No usage data"
-msgstr "Нема података о коришћењу"
-
-#. js-lingui-id: TayaS7
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "No usage data yet"
-msgstr "Још нема података о коришћењу"
-
 #. js-lingui-id: ywC9IM
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsFilterDropdown.tsx
 msgid "No user reply"
@@ -14179,11 +13746,6 @@ msgstr "Нема вредности"
 #: src/modules/views/utils/mapViewGroupsToRecordGroupDefinitions.ts
 msgid "No Value"
 msgstr "Нема вредности"
-
-#. js-lingui-id: P9sVTw
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "No values kept"
-msgstr "Ниједна вредност није сачувана"
 
 #. js-lingui-id: 4jhave
 #: src/modules/workflow/workflow-variables/components/WorkflowVariablesDropdown.tsx
@@ -14522,9 +14084,6 @@ msgstr "објекат"
 
 #. js-lingui-id: W0i24j
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -14556,16 +14115,6 @@ msgstr "Објекат је обрисан"
 msgid "Object destination"
 msgstr "Одредишни објекат"
 
-#. js-lingui-id: /clmEa
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Object Events"
-msgstr "Догађаји објекта"
-
-#. js-lingui-id: 79D4Az
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Object ID"
-msgstr "Идентификатор објекта"
-
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
 msgid "Object not shared"
@@ -14585,11 +14134,6 @@ msgstr "Опције дозвола објекта"
 #: src/pages/settings/data-model/SettingsObjectDetailPage.tsx
 msgid "Object settings"
 msgstr "Подешавања објекта"
-
-#. js-lingui-id: gaqIMK
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Object type"
-msgstr "Тип објекта"
 
 #. js-lingui-id: rDycBw
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionUpsertRecord.tsx
@@ -14742,11 +14286,6 @@ msgstr "Само уводни разговори"
 msgid "One or more filters reference deactivated or deleted fields and will be automatically removed on save."
 msgstr "Један или више филтера референцирају деактивирана или обрисана поља и биће аутоматски уклоњени приликом чувања."
 
-#. js-lingui-id: JEtonz
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Only application logs are available on your current plan. Other log types require an Organization subscription."
-msgstr "У вашем тренутном пакету доступни су само апликациони дневници. Остали типови дневника захтевају претплату за организацију."
-
 #. js-lingui-id: JzXn58
 #: src/pages/settings/applications/utils/getClaimErrorContent.ts
 msgid "Only applications published to npm can be claimed this way."
@@ -14822,7 +14361,6 @@ msgid "Only you will be able to see your emails and events"
 msgstr "Само ћете ви моћи да видите своје имејлове и догађаје"
 
 #. js-lingui-id: 1TNIig
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectAboutForm.tsx
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
@@ -14906,18 +14444,12 @@ msgstr "Отвори у бочном панелу"
 msgid "Open link"
 msgstr "Отвори везу"
 
-#. js-lingui-id: uNObrK
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Open logs console"
-msgstr "Отвори конзолу дневника"
-
 #. js-lingui-id: xGd6Ih
 #: src/modules/auth/sign-in-up/components/EmailVerificationSent.tsx
 msgid "Open Outlook"
 msgstr "Отвори Outlook"
 
 #. js-lingui-id: VL5vJy
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-list/components/RecordListRow.tsx
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellEditButton.tsx
 msgid "Open record"
@@ -14960,27 +14492,16 @@ msgstr "Отвори бочни панел"
 msgid "Open Twenty's official ChatGPT integration for your workspace."
 msgstr "Отворите званичну Twenty ChatGPT интеграцију за свој радни простор."
 
-#. js-lingui-id: tirDue
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Open webhook settings"
-msgstr "Отвори подешавања вебхука"
-
 #. js-lingui-id: OV5wZZ
 #: src/modules/navigation-menu-item/display/sections/components/NavigationDrawerOpenedSection.tsx
 msgid "Opened"
 msgstr "Отворено"
 
 #. js-lingui-id: Fzfj4N
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownInnerSelectOperandDropdown.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
 msgid "Operand"
 msgstr "Операнд"
-
-#. js-lingui-id: FZg3wM
-#: src/modules/log-console/constants/LogConsoleUsageOperationColumn.tsx
-msgid "Operation"
-msgstr "Операција"
 
 #. js-lingui-id: 8m1COB
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthStatusRightContainer.tsx
@@ -15076,7 +14597,6 @@ msgstr "Организација"
 
 #. js-lingui-id: 0Ogq/s
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 msgid "Organization feature"
 msgstr "Функција за организације"
 
@@ -15242,7 +14762,6 @@ msgid "Padding"
 msgstr "Унутрашња маргина"
 
 #. js-lingui-id: 6WdDG7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -15285,11 +14804,6 @@ msgstr "виџет Распоред странице"
 msgid "Page layouts"
 msgstr "Распореди страница"
 
-#. js-lingui-id: zQF6Kb
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Page name"
-msgstr "Назив странице"
-
 #. js-lingui-id: Lt0KB1
 #: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | {PRODUCT_NAME}"
@@ -15301,16 +14815,6 @@ msgstr ""
 #: src/modules/side-panel/pages/email-block-settings/components/EmailPageStyleSection.tsx
 msgid "Page style"
 msgstr "Стил странице"
-
-#. js-lingui-id: QbrUIo
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Page views"
-msgstr "Прегледи страница"
-
-#. js-lingui-id: sF+Xp9
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Page Views"
-msgstr "Прегледи страница"
 
 #. js-lingui-id: wRR604
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
@@ -15383,9 +14887,7 @@ msgid "Path"
 msgstr "Стаза"
 
 #. js-lingui-id: IgrLD/
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/page-layout/widgets/call-recording-transcript/components/CallRecordingAudioPlayer.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 msgid "Pause"
 msgstr "Паузирај"
 
@@ -15416,11 +14918,6 @@ msgstr "Људи којима сам слао имејлове."
 msgid "Per"
 msgstr "По"
 
-#. js-lingui-id: qMTN0w
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Per-day AI consumption."
-msgstr "Потрошња AI по дану."
-
 #. js-lingui-id: SrVzRe
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownContent.tsx
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownMenuContent.tsx
@@ -15450,25 +14947,10 @@ msgstr "Проценат"
 msgid "Perform administrative actions or permanently delete this user"
 msgstr ""
 
-#. js-lingui-id: NtQvjo
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Period"
-msgstr "Период"
-
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
 msgid "Permanent deletion. Enter the number of days."
 msgstr "Трајно брисање. Унесите број дана."
-
-#. js-lingui-id: e7kLp1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Permanently deleted"
-msgstr "Трајно обрисано"
-
-#. js-lingui-id: Qun2bc
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
-msgid "Permanently deleted records keep no values."
-msgstr "Трајно обрисани записи не чувају вредности."
 
 #. js-lingui-id: EPkrPQ
 #: src/modules/command-menu-item/engine-command/record/components/DestroyRecordsCommand.tsx
@@ -15949,11 +15431,6 @@ msgstr ""
 msgid "Prompt"
 msgstr ""
 
-#. js-lingui-id: l/UFPv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Properties"
-msgstr "Својства"
-
 #. js-lingui-id: 8B+pY5
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
@@ -16013,12 +15490,6 @@ msgstr "Љубичаста"
 #: src/modules/ai/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "Извршавање Python кода"
-
-#. js-lingui-id: VbWX2u
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Quantity"
-msgstr "Количина"
 
 #. js-lingui-id: 2vudsu
 #: src/modules/side-panel/pages/page-layout/utils/getDateGranularityLabel.ts
@@ -16098,11 +15569,6 @@ msgstr "Оцена"
 #: src/modules/side-panel/pages/page-layout/hooks/useChartSettingsValues.ts
 msgid "Ratio"
 msgstr "Однос"
-
-#. js-lingui-id: 05e9XO
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Raw event"
-msgstr "Сирови догађај"
 
 #. js-lingui-id: wdlYqX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -16277,7 +15743,6 @@ msgid "record"
 msgstr "запис"
 
 #. js-lingui-id: w80YWM
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
@@ -16301,11 +15766,6 @@ msgstr "Запис (ИД)"
 msgid "Record {displayedRecordNumber} of {recordCount}"
 msgstr ""
 
-#. js-lingui-id: VW8X7n
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Record changes"
-msgstr "Промене записа"
-
 #. js-lingui-id: zod7Md
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Record creation form"
@@ -16320,13 +15780,6 @@ msgstr "Креирање записа заустављено. {formattedCreatedR
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterRecordFilterOptionsDropdown.tsx
 msgid "Record filter rule options"
 msgstr "Опције правила филтера записа"
-
-#. js-lingui-id: xSAYIn
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Record ID"
-msgstr "Идентификатор записа"
 
 #. js-lingui-id: mj1fkT
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectIdentifiersForm.tsx
@@ -16427,11 +15880,6 @@ msgstr "URI-ји за преусмеравање"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationOAuthTab.tsx
 msgid "Redirect URIs updated"
 msgstr "URI-ји за преусмеравање су ажурирани"
-
-#. js-lingui-id: lCF0wC
-#: src/modules/log-console/components/LogConsoleResults.tsx
-msgid "Refresh"
-msgstr "Освежите"
 
 #. js-lingui-id: pTGa/J
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
@@ -16876,11 +16324,6 @@ msgstr "Промени величину евиденција"
 msgid "Resize output"
 msgstr "Промени величину излаза"
 
-#. js-lingui-id: esl+Tv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Resource Type"
-msgstr "Тип ресурса"
-
 #. js-lingui-id: s+MGs7
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Resources"
@@ -16935,16 +16378,6 @@ msgstr "Врати {objectLabel}"
 msgid "Restore the activity type settings defined by the application"
 msgstr "Вратите поставке типа активности које је дефинисала апликација"
 
-#. js-lingui-id: o8va6N
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored"
-msgstr "Враћено"
-
-#. js-lingui-id: fkvsIG
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored from trash"
-msgstr "Враћено из смећа"
-
 #. js-lingui-id: RD6AE9
 #: src/modules/workflow/workflow-steps/workflow-actions/code-action/components/WorkflowEditActionCode.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/logic-function-action/components/WorkflowEditActionLogicFunction.tsx
@@ -16957,16 +16390,9 @@ msgid "Results"
 msgstr "Резултати"
 
 #. js-lingui-id: v39wLo
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/delay-actions/components/WorkflowEditActionDelay.tsx
 msgid "Resume"
 msgstr "Наставите"
-
-#. js-lingui-id: nBz1I/
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "Retention"
-msgstr "Задржавање"
 
 #. js-lingui-id: 6gRgw8
 #: src/modules/ai/components/AiChatErrorMessage.tsx
@@ -17574,7 +17000,6 @@ msgid "search field metadata"
 msgstr "метаподаци поља за претрагу"
 
 #. js-lingui-id: 7taA9j
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarFieldsContent.tsx
@@ -17601,11 +17026,6 @@ msgstr "Претражите поља..."
 #: src/modules/settings/accounts/components/message-folders/SettingsAccountsMessageFoldersCard.tsx
 msgid "Search folders..."
 msgstr "Претражите фасцикле..."
-
-#. js-lingui-id: uHAV+O
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-msgid "Search for a user..."
-msgstr "Претражите корисника..."
 
 #. js-lingui-id: ofuw3g
 #: src/pages/settings/data-model/SettingsObjectTable.tsx
@@ -17755,7 +17175,6 @@ msgid "Section"
 msgstr "Секција"
 
 #. js-lingui-id: a3LDKx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
 #: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Security"
@@ -18257,12 +17676,6 @@ msgstr "Српски (латиница)"
 msgid "Server access"
 msgstr "Приступ серверу"
 
-#. js-lingui-id: OtiC0G
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Server administrator access updated"
-msgstr "Приступ администратора сервера је ажуриран"
-
 #. js-lingui-id: 4Fpy78
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "Server administrator access updated."
@@ -18277,26 +17690,6 @@ msgstr "Серверске променљиве"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationConfigTab.tsx
 msgid "Server variables are applied to all workspace installations."
 msgstr "Серверске променљиве се примењују на све инсталације радног простора."
-
-#. js-lingui-id: CqO9qC
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-msgid "Session"
-msgstr "Сесија"
-
-#. js-lingui-id: jvivc3
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Session ID"
-msgstr "ID сесије"
-
-#. js-lingui-id: uRGnZ7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Session revoked"
-msgstr "Сесија је опозвана"
-
-#. js-lingui-id: 4cEClj
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Sessions"
-msgstr "Сесије"
 
 #. js-lingui-id: 4FANIj
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellDisplayContainer.tsx
@@ -18645,17 +18038,6 @@ msgstr "Потписана копија"
 msgid "Signed DPA generated and downloaded"
 msgstr "Потписани DPA је генерисан и преузет"
 
-#. js-lingui-id: q2v4sG
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed in"
-msgstr "Пријављен"
-
-#. js-lingui-id: t8SqKm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed up"
-msgstr "Регистрован"
-
 #. js-lingui-id: X1zsRT
 #: src/modules/settings/admin-panel/signing-keys/hooks/useRevokeSigningKey.ts
 msgid "Signing key revoked"
@@ -18864,12 +18246,6 @@ msgstr "Нешто је пошло наопако приликом креира�
 msgid "Something went wrong while fetching this record's conversations."
 msgstr ""
 
-#. js-lingui-id: teokEm
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Something went wrong while loading logs. Please try again."
-msgstr "Нешто је пошло наопако приликом учитавања логова. Покушајте поново."
-
 #. js-lingui-id: YaUOHN
 #: src/modules/side-panel/routing/components/SidePanelRoutedPage.tsx
 msgid "Something went wrong while loading this page."
@@ -18971,12 +18347,6 @@ msgstr "Брзина"
 msgid "Speed up reads on the fields you filter or sort by most. Each index also slows down writes and uses disk space, so add them with intent."
 msgstr "Убрзајте читање поља по којима најчешће филтрирате или сортирате. Сваки индекс такође успорава уписе и користи простор на диску, зато их додајте промишљено."
 
-#. js-lingui-id: wwdak+
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Spender"
-msgstr "Потрошач"
-
 #. js-lingui-id: gsifzp
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
@@ -19031,7 +18401,6 @@ msgstr "Стандардни виџети"
 
 #. js-lingui-id: WAjFYI
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Start date"
 msgstr "Датум почетка"
 
@@ -19085,8 +18454,6 @@ msgstr "Статички текст који се дели на свим стр�
 #. js-lingui-id: uAQUqI
 #: src/modules/ai/components/AiChatThreadFilterDropdownRootMenu.tsx
 #: src/modules/ai/components/AiChatThreadFilterDropdownStatusMenu.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/settings/accounts/components/SettingsConnectedAccountsTableHeader.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
@@ -19366,11 +18733,6 @@ msgstr "Недеља"
 msgid "Support"
 msgstr "Подршка"
 
-#. js-lingui-id: y1H7Uc
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Support team"
-msgstr "Тим за подршку"
-
 #. js-lingui-id: yYneQW
 #: src/modules/settings/accounts/components/SettingsAccountsNewEmailGroupChannel.tsx
 msgid "Support Team"
@@ -19457,7 +18819,6 @@ msgid "Syncing will stop and this account's credentials will be removed. Your em
 msgstr "Синхронизација ће се зауставити, а акредитиви овог налога ће бити уклоњени. Ваше е-поруке и догађаји ће бити сачувани и доступни након што се поново повежете."
 
 #. js-lingui-id: D+NlUC
-#: src/modules/log-console/utils/getLogConsoleRecordChangeActor.ts
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderSubItem.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/ui/navigation/navigation-drawer/components/MultiWorkspaceDropdown/internal/MultiWorkspaceDropdownThemesComponents.tsx
@@ -19521,7 +18882,6 @@ msgstr "Подешавања таба"
 #. js-lingui-id: 4hJhzz
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuOpenContent.tsx
 #: src/modules/page-layout/widgets/record-table/types/RecordTableWidgetLayoutViewType.ts
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
 #: src/modules/side-panel/pages/page-layout/components/record-page/SidePanelRecordPageFieldSettings.tsx
 #: src/modules/views/types/ViewType.ts
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
@@ -20385,12 +19745,6 @@ msgstr "Средити workflow"
 msgid "Tim"
 msgstr "Tim"
 
-#. js-lingui-id: LhMjLm
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleTimeColumn.tsx
-msgid "Time"
-msgstr "Време"
-
 #. js-lingui-id: n9nSNJ
 #: src/modules/settings/experience/components/DateTimeSettingsTimeFormatSelect.tsx
 msgid "Time format"
@@ -20398,8 +19752,6 @@ msgstr "Формат времена"
 
 #. js-lingui-id: Mz2JN2
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/settings/experience/components/DateTimeSettingsTimeZoneSelect.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Time zone"
@@ -20434,7 +19786,6 @@ msgstr "Истек времена"
 
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Timestamp"
 msgstr "Временска ознака"
 
@@ -20481,7 +19832,6 @@ msgstr ""
 #. js-lingui-id: ecUA8p
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/object-record/record-calendar/components/RecordCalendarTopBar.tsx
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 #: src/utils/date-utils.ts
@@ -20642,13 +19992,6 @@ msgstr "Укупно послова"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "Total time"
 msgstr "Укупно време"
-
-#. js-lingui-id: BxecEJ
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Track AI consumption across your workspace."
-msgstr "Пратите потрошњу AI у свом радном простору."
 
 #. js-lingui-id: tdtdiH
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
@@ -21181,11 +20524,6 @@ msgstr "Непознат говорник"
 msgid "Unknown topic"
 msgstr "Непозната тема"
 
-#. js-lingui-id: 63niL6
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Unknown user"
-msgstr "Непознат корисник"
-
 #. js-lingui-id: m/o1+r
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesByHealthAccordion.tsx
 msgid "Unknown workspace"
@@ -21286,9 +20624,6 @@ msgstr "Неподржан формат слике"
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/internal/AgentChatFilePreview.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/components/LogConsoleMemberChip.tsx
-#: src/modules/log-console/components/LogConsoleRecordCell.tsx
 #: src/modules/mention/components/MentionRecordChip.tsx
 #: src/modules/object-core/components/cells/CoreObjectNameCell.tsx
 #: src/modules/object-record/components/RecordChip.tsx
@@ -21413,7 +20748,6 @@ msgid "updated"
 msgstr "ажурирано"
 
 #. js-lingui-id: +b7T3G
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
@@ -21438,11 +20772,6 @@ msgstr "Ажурирано {objectLabel}"
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Updating {objectLabel}"
 msgstr "Ажурирање {objectLabel}"
-
-#. js-lingui-id: kwkhPe
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade"
-msgstr "Унапређење"
 
 #. js-lingui-id: IEtN5Y
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesStatusSummaryCard.tsx
@@ -21477,11 +20806,6 @@ msgstr "Статус надоградње је освежен"
 #: src/pages/settings/applications/tabs/SettingsApplicationDetailGeneralTab.tsx
 msgid "Upgrade to {0}"
 msgstr "Надоградите на {0}"
-
-#. js-lingui-id: bihQKI
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade to access audit logs"
-msgstr "Надоградите да бисте приступили ревизијским дневницима"
 
 #. js-lingui-id: q10MiT
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -21550,11 +20874,6 @@ msgstr "Отпремљени садржај је превелик."
 msgid "Uploading..."
 msgstr "Отпремање..."
 
-#. js-lingui-id: +Ueo4g
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Upserted"
-msgstr "Upsert"
-
 #. js-lingui-id: PZd7QF
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Upserted {objectLabel}"
@@ -21596,11 +20915,6 @@ msgstr "URL за уметање"
 
 #. js-lingui-id: 7FaY4u
 #: src/modules/ai/components/internal/AiChatContextUsageButton.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-#: src/pages/settings/ai/SettingsAI.tsx
 msgid "Usage"
 msgstr "Употреба"
 
@@ -21608,42 +20922,6 @@ msgstr "Употреба"
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralStats.tsx
 msgid "Usage across all non-deleted workspaces on this server"
 msgstr "Коришћење у свим необрисаним радним просторима на овом серверу"
-
-#. js-lingui-id: 21hsGI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage Analytics"
-msgstr "Аналитика коришћења"
-
-#. js-lingui-id: 7Kq6TI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics requires ClickHouse. Contact your administrator."
-msgstr "Аналитика коришћења захтева ClickHouse. Контактирајте администратора."
-
-#. js-lingui-id: XglEba
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics will appear here once you start using credits."
-msgstr "Аналитика коришћења ће се појавити овде када почнете да користите кредите."
-
-#. js-lingui-id: hYXHVl
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by App"
-msgstr "Коришћење по апликацији"
-
-#. js-lingui-id: 7vRxpC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by Type"
-msgstr "Коришћење по типу"
-
-#. js-lingui-id: 4C6sMs
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by User"
-msgstr "Коришћење по кориснику"
-
-#. js-lingui-id: CedRjP
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Usage Events"
-msgstr "Догађаји коришћења"
 
 #. js-lingui-id: js4Y6w
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -21735,7 +21013,6 @@ msgstr "Корисно за спојне/везне табеле"
 #: src/modules/settings/accounts/components/SettingsAccountsNewImapSmtpCaldavConnection.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/billing/constants/UsageLimitSpenderTypeLabels.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/accounts/SettingsAccounts.tsx
 #: src/pages/settings/accounts/SettingsAccountsCalendars.tsx
@@ -21756,13 +21033,6 @@ msgstr "Корисник"
 msgid "User Context"
 msgstr "Контекст корисника"
 
-#. js-lingui-id: GjhOGB
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User ID"
-msgstr "Кориснички ИД"
-
 #. js-lingui-id: tNT8wT
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "User Info"
@@ -21780,11 +21050,6 @@ msgstr "Информације о кориснику"
 #: src/modules/settings/security/components/SettingsSecurityEditableProfileFields.tsx
 msgid "User is not logged in"
 msgstr "Корисник није улогован"
-
-#. js-lingui-id: UC8MH6
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User workspace ID"
-msgstr "ID радног простора корисника"
 
 #. js-lingui-id: FYgCVU
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -21872,12 +21137,6 @@ msgstr "Вредност је постављена у окружењу серв�
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
 msgid "Values"
 msgstr "Вредности"
-
-#. js-lingui-id: z1s/GQ
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Values before deletion"
-msgstr "Вредности пре брисања"
 
 #. js-lingui-id: M9lOpp
 #: src/modules/settings/config-variables/components/ConfigVariableEdit.tsx
@@ -22022,11 +21281,6 @@ msgstr "Преглед"
 #: src/modules/workflow/workflow-steps/components/WorkflowStepFooter.tsx
 msgid "View Agent"
 msgstr ""
-
-#. js-lingui-id: noHthC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "View AI usage breakdown"
-msgstr "Прикажи поделу коришћења AI"
 
 #. js-lingui-id: lFgRxz
 #: src/modules/settings/admin-panel/ai/components/SettingsAdminAI.tsx
@@ -22239,7 +21493,6 @@ msgid "Walkthrough"
 msgstr "Водич"
 
 #. js-lingui-id: r6y+jM
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 msgid "Warning"
 msgstr "Упозорење"
@@ -22397,11 +21650,6 @@ msgstr "Вебхук позив"
 msgid "Webhook deleted successfully"
 msgstr "Webhook успешно обрисан"
 
-#. js-lingui-id: 0PSwb2
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Webhook ID"
-msgstr "ID вебхука"
-
 #. js-lingui-id: 8bfORM
 #: src/modules/settings/developers/hooks/useWebhookForm.ts
 msgid "Webhook ID is required for deletion"
@@ -22418,7 +21666,6 @@ msgid "Webhook rate limits"
 msgstr "Ограничења брзине вебхукова"
 
 #. js-lingui-id: v1kQyJ
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/billing/constants/UsageLimitResourceTypeLabels.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22732,7 +21979,6 @@ msgstr "Токови Рада"
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22804,11 +22050,6 @@ msgstr "Детаљи радног простора"
 msgid "Workspace domain"
 msgstr "Домен радног простора"
 
-#. js-lingui-id: J2q6WC
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Workspace Events"
-msgstr "Догађаји радног простора"
-
 #. js-lingui-id: J22jAC
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 msgid "Workspace Info"
@@ -22836,7 +22077,6 @@ msgid "Workspace member"
 msgstr "Члан простора за рад"
 
 #. js-lingui-id: wtxjAY
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/SettingsWorkspaceMembers.tsx
 msgid "Workspace members"
@@ -22976,7 +22216,6 @@ msgstr "Да"
 #. js-lingui-id: y/0uwd
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 msgid "Yesterday"
 msgstr "Јуче"
 

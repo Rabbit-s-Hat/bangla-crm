@@ -99,14 +99,12 @@ msgstr "(নির্বাচিত: {selectedIconKey})"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -166,12 +164,6 @@ msgstr "{0, plural, one {# অবজেক্ট} other {# অবজেক্ট
 #: src/modules/settings/admin-panel/utils/getWorkspacesUpgradeHealthText.ts
 msgid "{0, plural, one {# workspace failed or behind} other {# workspaces failed or behind}}"
 msgstr "{0, plural, one {# ওয়ার্কস্পেস ব্যর্থ বা পেছনে} other {# ওয়ার্কস্পেস ব্যর্থ বা পেছনে}}"
-
-#. js-lingui-id: EBaAnO
-#. placeholder {0}: otherFieldDiffs.length
-#: src/modules/log-console/components/LogConsoleChangesCell.tsx
-msgid "{0, plural, one {and # more} other {and # more}}"
-msgstr "{0, plural, one {এবং # আরও} other {এবং # আরও}}"
 
 #. js-lingui-id: V5p/Lu
 #. placeholder {0}: canceled.canceledMessageCount
@@ -271,13 +263,6 @@ msgstr "{0} লেআউট সংস্করণ"
 #: src/pages/settings/applications/tabs/SettingsApplicationConnectionsSection.tsx
 msgid "{0} OAuth is not yet set up by your server administrator. They need to fill in the OAuth client ID and secret on the application registration before you can add a connection."
 msgstr "{0} OAuth আপনার সার্ভার প্রশাসক দ্বারা এখনও নির্ধারণ করা হয়নি। তিনি অ্যাপ্লিকেশন রেজিস্ট্রেশনে OAuth ক্লায়েন্ট আইডি এবং গোপন পূরণ করতে হবে আগে আপনি একটি সংযোগ যোগ করতে পারবেন।"
-
-#. js-lingui-id: FGOUAP
-#. placeholder {0}: formatNumber(displayedRecords.length)
-#. placeholder {1}: formatNumber(totalCount + liveRecords.length)
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "{0} of {1}"
-msgstr "{0} এর {1}"
 
 #. js-lingui-id: taLu6Q
 #. placeholder {0}: formatNumber(audiencePreview.trackingRefused)
@@ -426,21 +411,6 @@ msgstr "{browser} {operatingSystem}-এ"
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "{callRecordingHours, plural, one {{formattedCallRecordingHours} hour} other {{formattedCallRecordingHours} hours}}"
 msgstr "{callRecordingHours, plural, one {{formattedCallRecordingHours} ঘণ্টা} other {{formattedCallRecordingHours} ঘণ্টা}}"
-
-#. js-lingui-id: chd+3h
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} change} other {{formattedCount} changes}}"
-msgstr "{count, plural, one {{formattedCount} পরিবর্তন} other {{formattedCount} পরিবর্তন}}"
-
-#. js-lingui-id: wtKNU8
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} page view} other {{formattedCount} page views}}"
-msgstr "{count, plural, one {{formattedCount} পেজ ভিউ} other {{formattedCount} পেজ ভিউ}}"
-
-#. js-lingui-id: JBM5me
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} usage event} other {{formattedCount} usage events}}"
-msgstr "{count, plural, one {{formattedCount} ব্যবহার ইভেন্ট} other {{formattedCount} ব্যবহার ইভেন্ট}}"
 
 #. js-lingui-id: M9lDqR
 #: src/modules/settings/data-model/fields/forms/number/components/SettingsDataModelFieldNumberForm.tsx
@@ -699,11 +669,6 @@ msgstr "{queuedCount, plural, one {ক্যাম্পেইন {0} প্র�
 msgid "{queuedMessage}, skipping {skipReasons}"
 msgstr "{queuedMessage}, {skipReasons} উপেক্ষা করা হচ্ছে"
 
-#. js-lingui-id: r4MTJW
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "{retentionInDays, plural, one {# day} other {# days}}"
-msgstr "{retentionInDays, plural, one {# দিন} other {# দিন}}"
-
 #. js-lingui-id: 5d0hY6
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
@@ -769,11 +734,6 @@ msgstr "{selectedCount, plural, one {রিট্রায়ারি {selected
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownSourceSelect.tsx
 msgid "{selectedCount} source types"
 msgstr "{selectedCount} সোর্স টাইপ"
-
-#. js-lingui-id: px4Svg
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-msgid "{selectedOptionCount} options"
-msgstr "{selectedOptionCount} অপশন"
 
 #. js-lingui-id: hvL8np
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
@@ -1192,9 +1152,6 @@ msgid "action"
 msgstr "অ্যাকশন"
 
 #. js-lingui-id: bwRvnp
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/side-panel/components/SidePanelWorkflowStepInfo.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/utils/getActionHeaderTypeOrThrow.ts
 msgid "Action"
@@ -1226,7 +1183,6 @@ msgstr "এই অবজেক্টে ইউজারসমূহ করতে
 #: src/modules/settings/data-model/object-details/components/SettingsObjectFieldDisabledActionDropdown.tsx
 #: src/modules/settings/data-model/objects/components/SettingsObjectInactiveMenuDropDown.tsx
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 #: src/pages/settings/ai/components/SettingsSkillDangerZone.tsx
 #: src/pages/settings/ai/components/SettingsSkillInactiveMenuDropDown.tsx
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
@@ -1259,16 +1215,6 @@ msgstr "এক্টিভ সিঙ্ক"
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Activity visibility"
 msgstr "অ্যাক্টিভিটি ভিজিবিলিটি"
-
-#. js-lingui-id: Fo2bwm
-#: src/modules/log-console/constants/LogConsoleActorFilterField.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeActorColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-msgid "Actor"
-msgstr "অ্যাক্টর"
 
 #. js-lingui-id: m16xKo
 #: src/modules/navigation-menu-item/display/sections/favorites/components/FavoritesSection.tsx
@@ -1990,7 +1936,6 @@ msgstr "সমষ্টি চার্ট"
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/logic-functions/SettingsLogicFunctionDetail.tsx
@@ -2013,11 +1958,6 @@ msgstr "AI চ্যাট"
 msgid "AI chat threads for this workspace"
 msgstr "এই ওয়ার্কস্পেসের AI চ্যাট থ্রেড"
 
-#. js-lingui-id: kkfXGh
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI consumption over time."
-msgstr "সময়ের সাথে AI ব্যবহার।"
-
 #. js-lingui-id: jwOWhc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "AI request prep"
@@ -2035,56 +1975,10 @@ msgstr "AI সেটিংস"
 msgid "AI tool"
 msgstr "AI টুল"
 
-#. js-lingui-id: tzhisR
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage"
-msgstr "AI ব্যবহার"
-
-#. js-lingui-id: 55MeVT
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics is available with an Organization key."
-msgstr "AI ব্যবহার বিশ্লেষণ Organization কী-এর মাধ্যমে উপলব্ধ।"
-
-#. js-lingui-id: U2F/HK
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics requires ClickHouse. Contact your administrator."
-msgstr "AI ব্যবহার বিশ্লেষণের জন্য ClickHouse প্রয়োজন। আপনার অ্যাডমিনিস্ট্রেটরকে যোগাযোগ করুন।"
-
-#. js-lingui-id: KgAAyO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics will appear here once you start using AI features."
-msgstr "AI ফিচার ব্যবহার শুরু করলে AI ব্যবহার বিশ্লেষণ এখানে দেখা যাবে।"
-
-#. js-lingui-id: SknniY
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Model"
-msgstr "মডেল অনুযায়ী AI ব্যবহার"
-
-#. js-lingui-id: ehjYr9
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Type"
-msgstr "ধরন অনুযায়ী AI ব্যবহার"
-
-#. js-lingui-id: X2afmM
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI Usage by User"
-msgstr "ব্যবহারকারী অনুযায়ী AI ব্যবহার"
-
 #. js-lingui-id: JQW6M/
 #: src/modules/ai/components/AiChatUsageLimitReachedBanner.tsx
 msgid "AI usage limit reached. Ask an admin to raise the limit."
 msgstr "AI ব্যবহারের সীমা পূর্ণ হয়েছে। অ্যাডমিনকে সীমা বাড়তে বলুন।"
-
-#. js-lingui-id: KLyZ6L
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI User Usage"
-msgstr "AI ব্যবহারকারীর ব্যবহার"
 
 #. js-lingui-id: Zdun41
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -2185,11 +2079,6 @@ msgstr "শুধু তাঁদের ইমেইল ঠিকানাই �
 msgid "All lines"
 msgstr "সব লাইন"
 
-#. js-lingui-id: c3lkKf
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "All Members"
-msgstr "সব সদস্য"
-
 #. js-lingui-id: dtwyLS
 #: src/modules/settings/components/__stories__/SettingsRadioCards.stories.tsx
 msgid "All messages"
@@ -2207,7 +2096,6 @@ msgstr "সব অবজেক্ট"
 
 #. js-lingui-id: aFE/OW
 #: src/modules/settings/developers/components/WebhookEntitySelect.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/modules/settings/roles/role-permissions/objects-permissions/components/SettingsRolePermissionsObjectsTableHeader.tsx
 msgid "All Objects"
 msgstr "সব অবজেক্ট"
@@ -2618,7 +2506,6 @@ msgid "Apostrophe and dot"
 msgstr "এ্যাপোস্ট্রফি এবং ডট"
 
 #. js-lingui-id: LMUw1U
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
 #: src/modules/settings/data-model/object-details/components/SettingsObjectRelationsTable.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
 #: src/pages/settings/ai/components/SettingsAgentToolsTable.tsx
@@ -2632,16 +2519,6 @@ msgstr "অ্যাপ"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationDangerZone.tsx
 msgid "App deleted successfully"
 msgstr "অ্যাপ সফলভাবে মুছে ফেলা হয়েছে"
-
-#. js-lingui-id: Oh+wHS
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "App logs"
-msgstr "অ্যাপ লগ"
-
-#. js-lingui-id: ZGfGyx
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "App logs are kept {retentionInDays} days."
-msgstr "অ্যাপ লগ {retentionInDays} দিন ধরে রাখা হয়।"
 
 #. js-lingui-id: hIGwzP
 #: src/pages/settings/applications/tabs/SettingsApplicationFunctionDomainSection.tsx
@@ -2696,11 +2573,6 @@ msgstr "অ্যাপ্লিকেশন বিবরণী"
 #: src/modules/marketplace/hooks/useInstallMarketplaceApp.ts
 msgid "Application installed successfully."
 msgstr "অ্যাপ্লিকেশন সফলভাবে ইনস্টল করা হয়েছে।"
-
-#. js-lingui-id: LllWIc
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Application Logs"
-msgstr "অ্যাপ্লিকেশন লগ"
 
 #. js-lingui-id: l/T809
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
@@ -3147,11 +3019,6 @@ msgstr "অংশগ্রহণকর্তারা"
 msgid "Audit Logs"
 msgstr "অডিট লগসমূহ"
 
-#. js-lingui-id: APXe7E
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "Audit logs are kept {retentionInDays} days."
-msgstr "অডিট লগসমূহ {retentionInDays} দিন ধরে রাখা হয়।"
-
 #. js-lingui-id: 6TRVUO
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "Augment Code"
@@ -3508,12 +3375,6 @@ msgstr "ব্রেডক্রাম্ব"
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "Breakdown"
 msgstr "বিশ্লেষণ"
-
-#. js-lingui-id: 1hGdwj
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Breakdown across AI models."
-msgstr "এআই মডেলসমূহের বিস্তারিত বিশ্লেষণ।"
 
 #. js-lingui-id: qDsMss
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowOutputSchemaBuilder.tsx
@@ -4013,13 +3874,6 @@ msgstr "থিম লাইট করুন"
 msgid "Change theme to system"
 msgstr "থিম সিস্টেম করুন"
 
-#. js-lingui-id: a5zD9f
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-msgid "Changes"
-msgstr "পরিবর্তনগুলি"
-
 #. js-lingui-id: lfFsZ4
 #: src/modules/settings/workspace/components/SettingsWorkspaceEmailGroupSection.tsx
 msgid "Channels"
@@ -4258,7 +4112,6 @@ msgid "Claude install links require an HTTPS MCP URL."
 msgstr "Claude ইনস্টল লিংকগুলি HTTPS MCP URL প্রয়োজন।"
 
 #. js-lingui-id: xCJdfg
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/ui/input/components/internal/date/components/DatePicker.tsx
 #: src/modules/ui/input/components/internal/date/components/DateTimePicker.tsx
 msgid "Clear"
@@ -4285,12 +4138,6 @@ msgstr "ফিল্ড বা \"X\" পরিষ্কার করুন য�
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "CLI config"
 msgstr "CLI কনফিগ"
-
-#. js-lingui-id: Gt8ndY
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Click a user to see their daily breakdown."
-msgstr "একজন ব্যবহারকর্তাকে ক্লিক করুন তাদের দৈনন্দিন বিশ্লেষণ দেখতে।"
 
 #. js-lingui-id: uWe4QF
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -4342,12 +4189,6 @@ msgstr "ক্লিক-থ্রু গ্রহণ"
 msgid "ClickHouse is required for audit logs. Contact your administrator."
 msgstr "অডিট লগসের জন্য ClickHouse প্রয়োজন। আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন।"
 
-#. js-lingui-id: CTdw8/
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "ClickHouse Not Configured"
-msgstr "ClickHouse কনফিগার করা হয়নি"
-
 #. js-lingui-id: GhPnTR
 #: src/modules/settings/unsubscribers/components/SettingsUnsubscribersList.tsx
 msgid "Clicks only"
@@ -4381,7 +4222,6 @@ msgstr "ক্লিপবোর্ড HTTPS সংযোগ প্রয়ো�
 #. js-lingui-id: yz7wBu
 #: src/modules/ai/components/AiChatCloseButton.tsx
 #: src/modules/front-components/media-session/components/FrontComponentMediaPermissionModal.tsx
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/object-record/object-sort-dropdown/components/ObjectSortDropdownButton.tsx
 #: src/modules/onboarding/components/OnboardingSkipDialog.tsx
 #: src/modules/settings/applications/components/SettingsApplicationScreenshotLightbox.tsx
@@ -4399,11 +4239,6 @@ msgstr "বন্ধ করুন"
 msgid "Close banner"
 msgstr "ব্যানার বন্ধ করুন"
 
-#. js-lingui-id: n5fb8M
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Close details"
-msgstr "বিবরণী বন্ধ করুন"
-
 #. js-lingui-id: c2EYjZ
 #: src/modules/spreadsheet-import/components/SpreadSheetImportModalCloseButton.tsx
 msgid "Close import"
@@ -4413,11 +4248,6 @@ msgstr "ইম্পোর্ট বন্ধ করুন"
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuDialog.tsx
 msgid "Close keyboard shortcuts"
 msgstr "কীবোর্ড শর্টকাট বন্ধ করুন"
-
-#. js-lingui-id: hAei0W
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Close logs console"
-msgstr "লগ কনসোল বন্ধ করুন"
 
 #. js-lingui-id: vcpc5o
 #: src/modules/blocknote-editor/components/BlockEditor.tsx
@@ -4496,15 +4326,12 @@ msgstr "আপনার ফাংশন কোড করুন"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -5181,18 +5008,12 @@ msgid "Copies a Cloudflare setup prompt for your AI coding tool"
 msgstr "আপনার AI কোডিং টুলের জন্য Cloudflare সেটআপ প্রম্পট কপি করুন।"
 
 #. js-lingui-id: he3ygx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/hooks/useGetSecondaryFieldButton.ts
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 #: src/modules/settings/developers/components/ApiKeyInput.tsx
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Copy"
 msgstr "কপি করুন"
-
-#. js-lingui-id: Qv14oC
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Copy as JSON"
-msgstr "JSON হিসাবে কপি করুন"
 
 #. js-lingui-id: 6gAr5+
 #: src/modules/page-layout/widgets/call-recording-transcript/components/WidgetActionCallRecordingTranscript.tsx
@@ -5758,7 +5579,6 @@ msgid "Create, edit, and delete workspace views"
 msgstr "ওয়ার্কস্পেস ভিউ তৈরি, সম্পাদনা এবং মুছুন"
 
 #. js-lingui-id: d+F6q9
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
@@ -5807,22 +5627,10 @@ msgstr "আপনার <0>ওয়ার্কস্পেস</0> তৈরি
 msgid "Credentials and scopes for OAuth authorization flows"
 msgstr "OAuth অথরization প্রবাহের জন্য ক্রেডেনশিয়ালস এবং স্কোপ"
 
-#. js-lingui-id: 7iwYAn
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit consumption over time."
-msgstr "সময়ের ধরে ক্রেডিট ব্যবহার।"
-
-#. js-lingui-id: 6/q4+J
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit usage breakdown for your workspace."
-msgstr "আপনার ওয়ার্কস্পেসের জন্য ক্রেডিট ব্যবহারের বিশদ তালিকা।"
-
 #. js-lingui-id: lDIOek
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/settings/billing/constants/UsageLimitMeterLabels.ts
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
 msgid "Credits"
 msgstr "ক্রেডিট"
 
@@ -5933,27 +5741,12 @@ msgstr "কাস্টম"
 msgid "Custom"
 msgstr "কাস্টম"
 
-#. js-lingui-id: GAD3Dx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Custom domain"
-msgstr "কাস্টম ডোমেইন"
-
 #. js-lingui-id: XQ681Q
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 msgid "Custom Domain"
 msgstr "কাস্টম ডোমেইন"
-
-#. js-lingui-id: ML4S78
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain activated"
-msgstr "কাস্টম ডোমেইন সক্রিয় করা হয়েছে"
-
-#. js-lingui-id: Kj25t7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain deactivated"
-msgstr "কাস্টম ডোমেইন নিষ্ক্রিয় করা হয়েছে"
 
 #. js-lingui-id: +ub6QN
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -6066,17 +5859,6 @@ msgstr "সায়ান"
 #: src/localization/hooks/useLocaleOptions.ts
 msgid "Czech"
 msgstr "চেক"
-
-#. js-lingui-id: ShUrwO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Daily AI Usage"
-msgstr "দৈন্য AI ব্যবহার"
-
-#. js-lingui-id: KXQkvT
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Daily Usage"
-msgstr "দৈন্য ব্যবহার"
 
 #. js-lingui-id: Zz6Cxn
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectSettings.tsx
@@ -6328,11 +6110,6 @@ msgstr "এই ফিল্ডটি নিষ্ক্রিয় করুন
 #: src/pages/settings/profile/SettingsProfile.tsx
 msgid "Deactivated"
 msgstr "নিষ্ক্রিয়"
-
-#. js-lingui-id: Osn70z
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-msgid "Debug"
-msgstr "ডিবাগ"
 
 #. js-lingui-id: Iotuxe
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
@@ -6753,7 +6530,6 @@ msgstr "আপনার সম্পূর্ণ ওয়ার্কস্প�
 
 #. js-lingui-id: vGjmyl
 #: src/modules/ai/constants/AgentChatThreadFilterStatusLabels.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/object-record/record-group/components/RecordGroupRelationChip.tsx
 #: src/modules/object-record/record-index/hooks/useHandleToggleTrashColumnFilter.ts
 #: src/modules/object-record/record-show/utils/getRecordGroupByValueLabel.ts
@@ -6889,9 +6665,6 @@ msgstr "ওয়ার্কস্পেস অনুযায়ী বিশ�
 
 #. js-lingui-id: URmyfc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationFrontComponentSettingsTab.tsx
@@ -6904,12 +6677,6 @@ msgstr "বিবরণী"
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
 msgid "Detected application version running on this instance"
 msgstr "এই ইনস্ট্যান্সে চালিত অ্যাপ্লিকেশন সংস্করণ শনাক্ত করা হয়েছে"
-
-#. js-lingui-id: rE8ljt
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "developer"
-msgstr "বিকাশকর্তা"
 
 #. js-lingui-id: 7aDnUb
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -7793,7 +7560,6 @@ msgstr "কর্মীগণ"
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventFieldDiff.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 #: src/modules/object-record/record-inline-cell/components/RecordInlineCellDisplayMode.tsx
 #: src/modules/validation-rules/components/SettingsValidationRulePreview.tsx
@@ -7805,14 +7571,12 @@ msgstr "খালি"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7831,14 +7595,12 @@ msgstr "খালি ইনবক্স"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7880,7 +7642,6 @@ msgstr "মডেল-নির্দিষ্ট বৈশিষ্ট্যগ�
 
 #. js-lingui-id: IrI9pg
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "End date"
 msgstr "শেষ তারিখ"
 
@@ -7889,13 +7650,7 @@ msgstr "শেষ তারিখ"
 msgid "End date must be after start date."
 msgstr "শেষ তারিখ শুরু তারিখের পরে হতে হবে।"
 
-#. js-lingui-id: FCKppt
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-msgid "Endpoint"
-msgstr "এন্ডপয়েন্ট"
-
 #. js-lingui-id: T3juzf
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/developers/components/SettingsDevelopersWebhookForm.tsx
 msgid "Endpoint URL"
 msgstr "এন্ডপয়েন্ট URL"
@@ -8197,8 +7952,6 @@ msgid "Erasure of soft-deleted records"
 msgstr "সফট-ডিলিট করা রেকর্ডসমূহ মুছে ফেলা"
 
 #. js-lingui-id: SlfejT
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
 #: src/modules/page-layout/widgets/components/PageLayoutWidgetErrorDisplay.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTableRow.tsx
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -8332,21 +8085,9 @@ msgid "Evaluations"
 msgstr "মূল্যায়নসমূহ"
 
 #. js-lingui-id: 0pC/y6
-#: src/modules/log-console/constants/LogConsoleSecurityEventColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Event"
 msgstr "ইভেন্ট"
-
-#. js-lingui-id: cW8SdW
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Event type"
-msgstr "ইভেন্টের ধরন"
 
 #. js-lingui-id: poC90w
 #: src/modules/settings/accounts/components/SettingsAccountsCalendarChannelDetails.tsx
@@ -8472,17 +8213,6 @@ msgstr "প্রতিটি ওয়ার্কস্পেস সদস্�
 msgid "Executed copies"
 msgstr "নির্বাহিত অনুলিপি"
 
-#. js-lingui-id: t+R8+P
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Execution"
-msgstr "নির্বাহন"
-
-#. js-lingui-id: B0clc7
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Execution ID"
-msgstr "নির্বাহন আইডি"
-
 #. js-lingui-id: M7tutU
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Execution quotas"
@@ -8498,11 +8228,6 @@ msgstr "বিদ্যমান ফিল্ড"
 msgid "Exit"
 msgstr "বের হওয়া"
 
-#. js-lingui-id: IkOhTI
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Exit full screen"
-msgstr "পূর্ণ স্ক্রিন থেকে বের হওয়া"
-
 #. js-lingui-id: XB4onr
 #: src/modules/spreadsheet-import/provider/components/SpreadsheetImport.tsx
 msgid "Exit import flow"
@@ -8513,14 +8238,12 @@ msgstr "ইম্পোর্ট প্রবাহ থেকে বের হ�
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -9340,8 +9063,6 @@ msgid "Fill with sample input from"
 msgstr "নমুনা ইনপুট দিয়ে পূরণ করুন, উৎস:"
 
 #. js-lingui-id: o7J4JM
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowsFilterBar.tsx
 #: src/modules/object-core/workflows/hooks/useOpenCoreWorkflowFiltersSidePanel.ts
 #: src/modules/object-record/record-table/record-table-header/components/RecordTableColumnHeadDropdownMenu.tsx
@@ -9355,20 +9076,10 @@ msgstr "নমুনা ইনপুট দিয়ে পূরণ করু�
 msgid "Filter"
 msgstr "ফিল্টার"
 
-#. js-lingui-id: LjNPDA
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by event"
-msgstr "ইভেন্ট অনুযায়ী ফিল্টার করুন"
-
 #. js-lingui-id: yZOiaW
 #: src/modules/side-panel/components/SidePanelObjectFilterDropdown.tsx
 msgid "Filter by object type"
 msgstr "অবজেক্টের ধরন অনুযায়ী ফিল্টার করুন"
-
-#. js-lingui-id: gVEHcL
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by record ID"
-msgstr "রেকর্ড আইডি অনুযায়ী ফিল্টার করুন"
 
 #. js-lingui-id: /+U0Y/
 #: src/modules/ai/components/AiChatThreadFilterDropdown.tsx
@@ -9748,11 +9459,6 @@ msgstr "পূর্ণ নাম"
 msgid "Full page"
 msgstr "পূর্ণ পৃষ্ঠা"
 
-#. js-lingui-id: OwIqiD
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Full screen"
-msgstr "পূর্ণ স্ক্রিন"
-
 #. js-lingui-id: CU/Sq6
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "full server access"
@@ -9764,9 +9470,6 @@ msgid "Full-height Widget"
 msgstr "পূর্ণ-উচ্চতার উইজেট"
 
 #. js-lingui-id: YMZBxa
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Function"
 msgstr "ফাংশন"
@@ -10583,37 +10286,16 @@ msgid "impersonation"
 msgstr "ব্যবহারকারী হিসেবে লগ ইন"
 
 #. js-lingui-id: gFoGWm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
 #: src/modules/settings/profile/devices/components/SettingsDeviceSessionRowRightComponent.tsx
 msgid "Impersonation"
 msgstr "ব্যবহারকারী হিসেবে লগ ইন"
 
-#. js-lingui-id: 2Ay+wL
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation ended"
-msgstr "ব্যবহারকারী হিসেবে লগ ইন শেষ হয়েছে"
-
-#. js-lingui-id: 6C6HwH
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation failed"
-msgstr "ব্যবহারকারী হিসেবে লগ ইন ব্যর্থ হয়েছে"
-
 #. js-lingui-id: yImXof
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "Impersonation is disabled for this workspace"
 msgstr "এই ওয়ার্কস্পেসে ব্যবহারকারী হিসেবে লগ ইন বন্ধ আছে"
-
-#. js-lingui-id: Qzg4zX
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation requested"
-msgstr "ব্যবহারকারী হিসেবে লগ ইনের অনুরোধ করা হয়েছে"
-
-#. js-lingui-id: 5LAZwq
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation started"
-msgstr "ব্যবহারকারী হিসেবে লগ ইন শুরু হয়েছে"
 
 #. js-lingui-id: l3s5ri
 #: src/modules/settings/accounts/components/SettingsAccountsMessageChannelDetails.tsx
@@ -10748,7 +10430,6 @@ msgid "Inferred version"
 msgstr "অনুমিত ভার্সন"
 
 #. js-lingui-id: CE+M2e
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 msgid "Info"
@@ -10768,11 +10449,6 @@ msgstr "বর্তমান ব্যবহারকারীর তথ্য 
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Infos"
 msgstr "তথ্য"
-
-#. js-lingui-id: XP/nZ1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Initial values"
-msgstr "প্রাথমিক মান"
 
 #. js-lingui-id: XU5AOg
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
@@ -11447,7 +11123,6 @@ msgid "Last"
 msgstr "সর্বশেষ"
 
 #. js-lingui-id: DU27lO
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 1 hour"
 msgstr "গত ১ ঘণ্টা"
@@ -11477,29 +11152,12 @@ msgstr "গত ১২ ঘণ্টা"
 msgid "Last 12 Hours (oldest → newest)"
 msgstr "গত ১২ ঘণ্টা (পুরোনো → নতুন)"
 
-#. js-lingui-id: evdQsU
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 15 minutes"
-msgstr "গত ১৫ মিনিট"
-
-#. js-lingui-id: aK4uBd
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 24 hours"
-msgstr "গত ২৪ ঘণ্টা"
-
 #. js-lingui-id: j5nqnO
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 24 Hours (oldest → newest)"
 msgstr "গত ২৪ ঘণ্টা (পুরোনো → নতুন)"
 
-#. js-lingui-id: uq2BmQ
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 30 days"
-msgstr "গত ৩০ দিন"
-
 #. js-lingui-id: gdAJ4I
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 4 hours"
 msgstr "গত ৪ ঘণ্টা"
@@ -11509,22 +11167,10 @@ msgstr "গত ৪ ঘণ্টা"
 msgid "Last 4 Hours (oldest → newest)"
 msgstr "গত ৪ ঘণ্টা (পুরনো → নতুন)"
 
-#. js-lingui-id: ct2SYD
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 7 days"
-msgstr "গত ৭ দিন"
-
 #. js-lingui-id: GQgBSj
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 7 Days (oldest → newest)"
 msgstr "গত ৭ দিন (পুরনো → নতুন)"
-
-#. js-lingui-id: XgOuA7
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 90 days"
-msgstr "গত ৯০ দিন"
 
 #. js-lingui-id: ZdXEWi
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -11801,14 +11447,6 @@ msgstr "প্রত্যেক সদস্য নিজে সিদ্ধা
 #: src/modules/advanced-text-editor/constants/getAdvancedTextEditorTypographySettings.ts
 msgid "Letter spacing"
 msgstr "অক্ষর ব্যবধান"
-
-#. js-lingui-id: oCHfGC
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Level"
-msgstr "স্তর"
 
 #. js-lingui-id: BCFc3b
 #. placeholder {0}: index + 1
@@ -12091,7 +11729,6 @@ msgstr "মেট্রিক্স ডেটা লোড হচ্ছে..."
 #. js-lingui-id: tVSmFT
 #: src/modules/activities/components/CustomResolverFetchMoreLoader.tsx
 #: src/modules/object-record/record-picker/multiple-record-picker/components/MultipleRecordPickerFetchMoreLoader.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
 #: src/modules/ui/input/components/IconPicker.tsx
 msgid "Loading more..."
 msgstr "আরও লোড হচ্ছে..."
@@ -12160,11 +11797,6 @@ msgstr "ডায়াগ্রাম লক করুন"
 msgid "Log a new deal (company, amount, stage, expected close). Details: "
 msgstr "একটি নতুন ডিল লগ করুন (প্রতিষ্ঠান, পরিমাণ, ধাপ, প্রত্যাশিত সমাপ্তি)। বিস্তারিত: "
 
-#. js-lingui-id: RV6CK8
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Log copied as JSON"
-msgstr "লগ JSON হিসেবে কপি হয়েছে"
-
 #. js-lingui-id: FgAxTj
 #: src/modules/auth/sign-in-up/components/WorkspaceSelectionFooter.tsx
 #: src/modules/onboarding/components/upgrade-free-trial/ChooseYourPlanErrorState.tsx
@@ -12183,20 +11815,10 @@ msgstr "অন্য সব ডিভাইস থেকে লগ আউট ক
 msgid "Log retention"
 msgstr "লগ সংরক্ষণকাল"
 
-#. js-lingui-id: ZQMmpY
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Log sources"
-msgstr "লগের উৎস"
-
 #. js-lingui-id: hykMbH
 #: src/modules/information-banner/components/impersonate/InformationBannerIsImpersonating.tsx
 msgid "Logged in as {impersonatedUser}"
 msgstr "{impersonatedUser} হিসেবে লগ ইন করা আছে"
-
-#. js-lingui-id: mxY4xF
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Logged out"
-msgstr "লগ আউট হয়েছে"
 
 #. js-lingui-id: ILNASD
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -12257,7 +11879,6 @@ msgstr "লগ"
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/side-panel/pages/workflow/step/view-run/components/SidePanelWorkflowRunViewStepContent.tsx
 #: src/pages/settings/ai/components/SettingsAgentFormContent.tsx
-#: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Logs"
 msgstr "লগ"
 
@@ -12265,17 +11886,6 @@ msgstr "লগ"
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Logs console"
 msgstr "লগ কনসোল"
-
-#. js-lingui-id: fHuZPA
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Logs console hidden. Press {toggleHotkeyLabel} to open it again."
-msgstr "লগ কনসোল লুকানো আছে। আবার খুলতে {toggleHotkeyLabel} চাপুন।"
-
-#. js-lingui-id: MspNoT
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Logs require ClickHouse to be configured. Please contact your administrator."
-msgstr "লগের জন্য ClickHouse কনফিগার করা থাকতে হবে। অনুগ্রহ করে আপনার অ্যাডমিনিস্ট্রেটরের সাথে যোগাযোগ করুন।"
 
 #. js-lingui-id: FJBbw5
 #: src/modules/object-metadata/hooks/useSortSubFieldChoicesForField.ts
@@ -12574,13 +12184,6 @@ msgstr "মাঝারি"
 msgid "Medium section heading"
 msgstr "মাঝারি অনুচ্ছেদ শিরোনাম"
 
-#. js-lingui-id: OvoEq7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Member"
-msgstr "সদস্য"
-
 #. js-lingui-id: lXyaAg
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Member details"
@@ -12660,9 +12263,6 @@ msgid "Merging..."
 msgstr "মার্জ হচ্ছে..."
 
 #. js-lingui-id: xDAtGP
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleForm.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/send-chat-message-action/components/WorkflowEditActionSendChatMessage.tsx
 msgid "Message"
@@ -12888,7 +12488,6 @@ msgstr "আরও কার্যক্রম"
 #. js-lingui-id: 3Siwmw
 #: src/modules/activities/files/components/AttachmentDropdown.tsx
 #: src/modules/command-menu-item/edit/components/SidePanelCommandMenuItemEditPage.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderNavigationDrawerItemDropdown.tsx
 #: src/modules/object-record/record-board/record-board-column/components/RecordBoardColumnHeader.tsx
 #: src/modules/object-record/record-field-list/record-detail-section/relation/components/RecordDetailRelationRecordsListItem.tsx
@@ -12977,11 +12576,6 @@ msgstr "উপরে সরান"
 msgid "Move work forward across teams and agents"
 msgstr "টিম ও এজেন্টদের মধ্যে কাজ এগিয়ে নিন"
 
-#. js-lingui-id: Qf/mt6
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Moved to trash"
-msgstr "ট্র্যাশে সরানো হয়েছে"
-
 #. js-lingui-id: XXzjfC
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 msgid "Msgs"
@@ -13066,7 +12660,6 @@ msgstr "প্রযোজ্য নয়"
 #: src/modules/settings/roles/role-permissions/object-level-permissions/field-permissions/components/SettingsRolePermissionsObjectLevelObjectFieldPermissionTable.tsx
 #: src/modules/settings/roles/role-permissions/object-level-permissions/object-form/components/SettingsRolePermissionsObjectLevelObjectFormObjectLevelTableHeader.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
 #: src/modules/settings/workspace/components/NameField.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -13166,8 +12759,6 @@ msgid "Needs a Select field"
 msgstr "একটি সিলেক্ট ফিল্ড প্রয়োজন"
 
 #. js-lingui-id: wW3b68
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
 msgid "Network error"
 msgstr "নেটওয়ার্ক ত্রুটি"
@@ -13514,11 +13105,6 @@ msgstr "কোনো এজেন্ট উপলব্ধ নেই"
 msgid "No agents match your search"
 msgstr "কোনো এজেন্ট আপনার অনুসন্ধানের সাথে মেলেনি"
 
-#. js-lingui-id: nPalt1
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No AI consumption recorded for this user."
-msgstr "এই ব্যবহারকারীর জন্য কোনো AI ব্যবহার রেকর্ড করা হয়নি।"
-
 #. js-lingui-id: iH1iv+
 #: src/modules/ai/components/AiChatEditorSection.tsx
 #: src/modules/ai/hooks/useAgentChat.ts
@@ -13732,12 +13318,6 @@ msgstr "এখনো কোনো মূল্যায়ন ইনপুট �
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 msgid "No evaluations yet for this turn"
 msgstr "এই টার্নের জন্য এখনো কোনো মূল্যায়ন নেই"
-
-#. js-lingui-id: SIR5Ix
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
-msgid "No event logs found"
-msgstr "কোনো ইভেন্ট লগ পাওয়া যায়নি"
 
 #. js-lingui-id: l7y8S8
 #: src/modules/activities/calendar/components/CalendarEventsCardContent.tsx
@@ -14002,8 +13582,6 @@ msgstr "কোনো রেসপন্স বডি নেই"
 
 #. js-lingui-id: Ev2r9A
 #: src/modules/activities/emails/recipients/components/EmailRecipientSuggestionsDropdownContent.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCountrySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCurrencySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownOptionSelect.tsx
@@ -14141,17 +13719,6 @@ msgstr "কোনো ট্রিগার চালু নেই। এই ফ�
 msgid "No unsubscribers found"
 msgstr "কোনো আনসাবস্ক্রাইবার পাওয়া যায়নি"
 
-#. js-lingui-id: WwlPOG
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No usage data"
-msgstr "কোনো ব্যবহারের ডেটা নেই"
-
-#. js-lingui-id: TayaS7
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "No usage data yet"
-msgstr "এখনো কোনো ব্যবহারের ডেটা নেই"
-
 #. js-lingui-id: ywC9IM
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsFilterDropdown.tsx
 msgid "No user reply"
@@ -14174,11 +13741,6 @@ msgstr "কোনো মান নেই"
 #: src/modules/views/utils/mapViewGroupsToRecordGroupDefinitions.ts
 msgid "No Value"
 msgstr "কোনো মান নেই"
-
-#. js-lingui-id: P9sVTw
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "No values kept"
-msgstr "কোনো মান রাখা হয়নি"
 
 #. js-lingui-id: 4jhave
 #: src/modules/workflow/workflow-variables/components/WorkflowVariablesDropdown.tsx
@@ -14517,9 +14079,6 @@ msgstr "অবজেক্ট"
 
 #. js-lingui-id: W0i24j
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -14551,16 +14110,6 @@ msgstr "অবজেক্ট মুছে ফেলা হয়েছে"
 msgid "Object destination"
 msgstr "অবজেক্ট গন্তব্য"
 
-#. js-lingui-id: /clmEa
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Object Events"
-msgstr "অবজেক্ট ইভেন্ট"
-
-#. js-lingui-id: 79D4Az
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Object ID"
-msgstr "অবজেক্ট ID"
-
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
 msgid "Object not shared"
@@ -14580,11 +14129,6 @@ msgstr "অবজেক্টের অনুমতির অপশন"
 #: src/pages/settings/data-model/SettingsObjectDetailPage.tsx
 msgid "Object settings"
 msgstr "অবজেক্ট সেটিংস"
-
-#. js-lingui-id: gaqIMK
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Object type"
-msgstr "অবজেক্টের ধরন"
 
 #. js-lingui-id: rDycBw
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionUpsertRecord.tsx
@@ -14737,11 +14281,6 @@ msgstr "শুধু অনবোর্ডিং"
 msgid "One or more filters reference deactivated or deleted fields and will be automatically removed on save."
 msgstr "এক বা একাধিক ফিল্টার নিষ্ক্রিয় বা মুছে ফেলা ফিল্ডের উল্লেখ করছে এবং সংরক্ষণের সময় স্বয়ংক্রিয়ভাবে সরিয়ে দেওয়া হবে।"
 
-#. js-lingui-id: JEtonz
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Only application logs are available on your current plan. Other log types require an Organization subscription."
-msgstr "আপনার বর্তমান প্ল্যানে শুধু অ্যাপ্লিকেশন লগ পাওয়া যায়। অন্যান্য লগের ধরনের জন্য Organization সাবস্ক্রিপশন প্রয়োজন।"
-
 #. js-lingui-id: JzXn58
 #: src/pages/settings/applications/utils/getClaimErrorContent.ts
 msgid "Only applications published to npm can be claimed this way."
@@ -14817,7 +14356,6 @@ msgid "Only you will be able to see your emails and events"
 msgstr "শুধু আপনিই আপনার ইমেইল ও ইভেন্ট দেখতে পারবেন"
 
 #. js-lingui-id: 1TNIig
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectAboutForm.tsx
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
@@ -14901,18 +14439,12 @@ msgstr "সাইড প্যানেলে খুলুন"
 msgid "Open link"
 msgstr "লিংক খুলুন"
 
-#. js-lingui-id: uNObrK
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Open logs console"
-msgstr "লগ কনসোল খুলুন"
-
 #. js-lingui-id: xGd6Ih
 #: src/modules/auth/sign-in-up/components/EmailVerificationSent.tsx
 msgid "Open Outlook"
 msgstr "Outlook খুলুন"
 
 #. js-lingui-id: VL5vJy
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-list/components/RecordListRow.tsx
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellEditButton.tsx
 msgid "Open record"
@@ -14955,27 +14487,16 @@ msgstr "সাইড প্যানেল খুলুন"
 msgid "Open Twenty's official ChatGPT integration for your workspace."
 msgstr "আপনার ওয়ার্কস্পেসের জন্য Twenty-র অফিসিয়াল ChatGPT ইন্টিগ্রেশন খুলুন।"
 
-#. js-lingui-id: tirDue
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Open webhook settings"
-msgstr "ওয়েবহুক সেটিংস খুলুন"
-
 #. js-lingui-id: OV5wZZ
 #: src/modules/navigation-menu-item/display/sections/components/NavigationDrawerOpenedSection.tsx
 msgid "Opened"
 msgstr "খোলা হয়েছে"
 
 #. js-lingui-id: Fzfj4N
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownInnerSelectOperandDropdown.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
 msgid "Operand"
 msgstr "অপারেন্ড"
-
-#. js-lingui-id: FZg3wM
-#: src/modules/log-console/constants/LogConsoleUsageOperationColumn.tsx
-msgid "Operation"
-msgstr "অপারেশন"
 
 #. js-lingui-id: 8m1COB
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthStatusRightContainer.tsx
@@ -15071,7 +14592,6 @@ msgstr "Organization"
 
 #. js-lingui-id: 0Ogq/s
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 msgid "Organization feature"
 msgstr "Organization ফিচার"
 
@@ -15237,7 +14757,6 @@ msgid "Padding"
 msgstr "প্যাডিং"
 
 #. js-lingui-id: 6WdDG7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -15280,11 +14799,6 @@ msgstr "পৃষ্ঠার লেআউট উইজেট"
 msgid "Page layouts"
 msgstr "পৃষ্ঠার লেআউটসমূহ"
 
-#. js-lingui-id: zQF6Kb
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Page name"
-msgstr "পৃষ্ঠার নাম"
-
 #. js-lingui-id: Lt0KB1
 #: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | {PRODUCT_NAME}"
@@ -15296,16 +14810,6 @@ msgstr "পৃষ্ঠা পাওয়া যায়নি | {PRODUCT_NAME
 #: src/modules/side-panel/pages/email-block-settings/components/EmailPageStyleSection.tsx
 msgid "Page style"
 msgstr "পৃষ্ঠার স্টাইল"
-
-#. js-lingui-id: QbrUIo
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Page views"
-msgstr "পৃষ্ঠা ভিউ"
-
-#. js-lingui-id: sF+Xp9
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Page Views"
-msgstr "পৃষ্ঠা ভিউ"
 
 #. js-lingui-id: wRR604
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
@@ -15378,9 +14882,7 @@ msgid "Path"
 msgstr "পাথ"
 
 #. js-lingui-id: IgrLD/
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/page-layout/widgets/call-recording-transcript/components/CallRecordingAudioPlayer.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 msgid "Pause"
 msgstr "বিরতি দিন"
 
@@ -15411,11 +14913,6 @@ msgstr "যাদের আমি ইমেইল পাঠিয়েছি।
 msgid "Per"
 msgstr "প্রতি"
 
-#. js-lingui-id: qMTN0w
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Per-day AI consumption."
-msgstr "দৈনিক AI ব্যবহার।"
-
 #. js-lingui-id: SrVzRe
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownContent.tsx
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownMenuContent.tsx
@@ -15445,25 +14942,10 @@ msgstr "শতকরা হার"
 msgid "Perform administrative actions or permanently delete this user"
 msgstr "প্রশাসনিক কাজ করুন বা এই ব্যবহারকারীকে স্থায়ীভাবে মুছে ফেলুন"
 
-#. js-lingui-id: NtQvjo
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Period"
-msgstr "মেয়াদ"
-
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
 msgid "Permanent deletion. Enter the number of days."
 msgstr "স্থায়ীভাবে মুছে ফেলা। দিনের সংখ্যা লিখুন।"
-
-#. js-lingui-id: e7kLp1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Permanently deleted"
-msgstr "স্থায়ীভাবে মুছে ফেলা হয়েছে"
-
-#. js-lingui-id: Qun2bc
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
-msgid "Permanently deleted records keep no values."
-msgstr "স্থায়ীভাবে মুছে ফেলা রেকর্ডে কোনো মান থাকে না।"
 
 #. js-lingui-id: EPkrPQ
 #: src/modules/command-menu-item/engine-command/record/components/DestroyRecordsCommand.tsx
@@ -15944,11 +15426,6 @@ msgstr "প্রোফাইল ছবি"
 msgid "Prompt"
 msgstr "প্রম্পট"
 
-#. js-lingui-id: l/UFPv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Properties"
-msgstr "প্রপার্টি"
-
 #. js-lingui-id: 8B+pY5
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
@@ -16008,12 +15485,6 @@ msgstr "বেগুনি"
 #: src/modules/ai/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "Python কোড এক্সিকিউশন"
-
-#. js-lingui-id: VbWX2u
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Quantity"
-msgstr "পরিমাণ"
 
 #. js-lingui-id: 2vudsu
 #: src/modules/side-panel/pages/page-layout/utils/getDateGranularityLabel.ts
@@ -16093,11 +15564,6 @@ msgstr "রেটিং"
 #: src/modules/side-panel/pages/page-layout/hooks/useChartSettingsValues.ts
 msgid "Ratio"
 msgstr "অনুপাত"
-
-#. js-lingui-id: 05e9XO
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Raw event"
-msgstr "র ইভেন্ট"
 
 #. js-lingui-id: wdlYqX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -16272,7 +15738,6 @@ msgid "record"
 msgstr "রেকর্ড"
 
 #. js-lingui-id: w80YWM
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
@@ -16296,11 +15761,6 @@ msgstr "রেকর্ড (ID)"
 msgid "Record {displayedRecordNumber} of {recordCount}"
 msgstr "{recordCount}-এর মধ্যে রেকর্ড {displayedRecordNumber}"
 
-#. js-lingui-id: VW8X7n
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Record changes"
-msgstr "রেকর্ডের পরিবর্তন"
-
 #. js-lingui-id: zod7Md
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Record creation form"
@@ -16315,13 +15775,6 @@ msgstr "রেকর্ড তৈরি বন্ধ হয়েছে। {form
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterRecordFilterOptionsDropdown.tsx
 msgid "Record filter rule options"
 msgstr "রেকর্ড ফিল্টার নিয়মের বিকল্প"
-
-#. js-lingui-id: xSAYIn
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Record ID"
-msgstr "রেকর্ড ID"
 
 #. js-lingui-id: mj1fkT
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectIdentifiersForm.tsx
@@ -16422,11 +15875,6 @@ msgstr "রিডাইরেক্ট URI"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationOAuthTab.tsx
 msgid "Redirect URIs updated"
 msgstr "রিডাইরেক্ট URI হালনাগাদ হয়েছে"
-
-#. js-lingui-id: lCF0wC
-#: src/modules/log-console/components/LogConsoleResults.tsx
-msgid "Refresh"
-msgstr "রিফ্রেশ"
 
 #. js-lingui-id: pTGa/J
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
@@ -16871,11 +16319,6 @@ msgstr "লগের আকার পরিবর্তন করুন"
 msgid "Resize output"
 msgstr "আউটপুটের আকার পরিবর্তন করুন"
 
-#. js-lingui-id: esl+Tv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Resource Type"
-msgstr "রিসোর্সের ধরন"
-
 #. js-lingui-id: s+MGs7
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Resources"
@@ -16930,16 +16373,6 @@ msgstr "{objectLabel} পুনরুদ্ধার করুন"
 msgid "Restore the activity type settings defined by the application"
 msgstr "অ্যাপ্লিকেশন দ্বারা নির্ধারিত কার্যকলাপের ধরনের সেটিংস পুনরুদ্ধার করুন"
 
-#. js-lingui-id: o8va6N
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored"
-msgstr "পুনরুদ্ধার হয়েছে"
-
-#. js-lingui-id: fkvsIG
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored from trash"
-msgstr "ট্র্যাশ থেকে পুনরুদ্ধার হয়েছে"
-
 #. js-lingui-id: RD6AE9
 #: src/modules/workflow/workflow-steps/workflow-actions/code-action/components/WorkflowEditActionCode.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/logic-function-action/components/WorkflowEditActionLogicFunction.tsx
@@ -16952,16 +16385,9 @@ msgid "Results"
 msgstr "ফলাফলসমূহ"
 
 #. js-lingui-id: v39wLo
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/delay-actions/components/WorkflowEditActionDelay.tsx
 msgid "Resume"
 msgstr "পুনরায় শুরু করুন"
-
-#. js-lingui-id: nBz1I/
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "Retention"
-msgstr "ধারণ"
 
 #. js-lingui-id: 6gRgw8
 #: src/modules/ai/components/AiChatErrorMessage.tsx
@@ -17569,7 +16995,6 @@ msgid "search field metadata"
 msgstr "ফিল্ড মেটাডেটা খুঁজুন"
 
 #. js-lingui-id: 7taA9j
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarFieldsContent.tsx
@@ -17596,11 +17021,6 @@ msgstr "ফিল্ড খুঁজুন..."
 #: src/modules/settings/accounts/components/message-folders/SettingsAccountsMessageFoldersCard.tsx
 msgid "Search folders..."
 msgstr "ফোল্ডার খুঁজুন..."
-
-#. js-lingui-id: uHAV+O
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-msgid "Search for a user..."
-msgstr "একজন ব্যবহারকারী খুঁজুন..."
 
 #. js-lingui-id: ofuw3g
 #: src/pages/settings/data-model/SettingsObjectTable.tsx
@@ -17750,7 +17170,6 @@ msgid "Section"
 msgstr "সেকশন"
 
 #. js-lingui-id: a3LDKx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
 #: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Security"
@@ -18252,12 +17671,6 @@ msgstr "সার্বিয়ান (ল্যাটিন)"
 msgid "Server access"
 msgstr "সার্ভার অ্যাক্সেস"
 
-#. js-lingui-id: OtiC0G
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Server administrator access updated"
-msgstr "সার্ভার অ্যাডমিনিস্ট্রেটরের অ্যাক্সেস হালনাগাদ হয়েছে"
-
 #. js-lingui-id: 4Fpy78
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "Server administrator access updated."
@@ -18272,26 +17685,6 @@ msgstr "সার্ভার ভেরিয়েবল"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationConfigTab.tsx
 msgid "Server variables are applied to all workspace installations."
 msgstr "সার্ভার ভেরিয়েবল সব ওয়ার্কস্পেস ইনস্টলেশনে প্রযোজ্য হয়।"
-
-#. js-lingui-id: CqO9qC
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-msgid "Session"
-msgstr "সেশন"
-
-#. js-lingui-id: jvivc3
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Session ID"
-msgstr "সেশন ID"
-
-#. js-lingui-id: uRGnZ7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Session revoked"
-msgstr "সেশন প্রত্যাহার করা হয়েছে"
-
-#. js-lingui-id: 4cEClj
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Sessions"
-msgstr "সেশনসমূহ"
 
 #. js-lingui-id: 4FANIj
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellDisplayContainer.tsx
@@ -18640,17 +18033,6 @@ msgstr "স্বাক্ষরিত কপি"
 msgid "Signed DPA generated and downloaded"
 msgstr "স্বাক্ষরিত DPA তৈরি ও ডাউনলোড হয়েছে"
 
-#. js-lingui-id: q2v4sG
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed in"
-msgstr "সাইন ইন হয়েছে"
-
-#. js-lingui-id: t8SqKm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed up"
-msgstr "সাইন আপ হয়েছে"
-
 #. js-lingui-id: X1zsRT
 #: src/modules/settings/admin-panel/signing-keys/hooks/useRevokeSigningKey.ts
 msgid "Signing key revoked"
@@ -18859,12 +18241,6 @@ msgstr "আপনার ওয়ার্কস্পেস তৈরির স
 msgid "Something went wrong while fetching this record's conversations."
 msgstr "এই রেকর্ডের কথোপকথন আনার সময় কিছু ভুল হয়েছে।"
 
-#. js-lingui-id: teokEm
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Something went wrong while loading logs. Please try again."
-msgstr "লগ লোড করার সময় কিছু ভুল হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।"
-
 #. js-lingui-id: YaUOHN
 #: src/modules/side-panel/routing/components/SidePanelRoutedPage.tsx
 msgid "Something went wrong while loading this page."
@@ -18966,12 +18342,6 @@ msgstr "গতি"
 msgid "Speed up reads on the fields you filter or sort by most. Each index also slows down writes and uses disk space, so add them with intent."
 msgstr "আপনি যেসব ফিল্ডে সবচেয়ে বেশি ফিল্টার বা সাজান, সেগুলোর পড়ার গতি বাড়ান। প্রতিটি ইনডেক্স লেখার গতিও কমায় এবং ডিস্কের জায়গা নেয়, তাই সচেতনভাবে যোগ করুন।"
 
-#. js-lingui-id: wwdak+
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Spender"
-msgstr "ব্যয়কারী"
-
 #. js-lingui-id: gsifzp
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
@@ -19026,7 +18396,6 @@ msgstr "স্ট্যান্ডার্ড উইজেট"
 
 #. js-lingui-id: WAjFYI
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Start date"
 msgstr "শুরুর তারিখ"
 
@@ -19080,8 +18449,6 @@ msgstr "সব রেকর্ড পৃষ্ঠায় শেয়ার �
 #. js-lingui-id: uAQUqI
 #: src/modules/ai/components/AiChatThreadFilterDropdownRootMenu.tsx
 #: src/modules/ai/components/AiChatThreadFilterDropdownStatusMenu.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/settings/accounts/components/SettingsConnectedAccountsTableHeader.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
@@ -19361,11 +18728,6 @@ msgstr "রবিবার"
 msgid "Support"
 msgstr "সাপোর্ট"
 
-#. js-lingui-id: y1H7Uc
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Support team"
-msgstr "সাপোর্ট টিম"
-
 #. js-lingui-id: yYneQW
 #: src/modules/settings/accounts/components/SettingsAccountsNewEmailGroupChannel.tsx
 msgid "Support Team"
@@ -19452,7 +18814,6 @@ msgid "Syncing will stop and this account's credentials will be removed. Your em
 msgstr "সিঙ্ক বন্ধ হয়ে যাবে এবং এই অ্যাকাউন্টের ক্রেডেনশিয়াল মুছে ফেলা হবে। আপনার ইমেইল ও ইভেন্ট সংরক্ষিত থাকবে এবং আবার সংযোগ করার পর পাওয়া যাবে।"
 
 #. js-lingui-id: D+NlUC
-#: src/modules/log-console/utils/getLogConsoleRecordChangeActor.ts
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderSubItem.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/ui/navigation/navigation-drawer/components/MultiWorkspaceDropdown/internal/MultiWorkspaceDropdownThemesComponents.tsx
@@ -19516,7 +18877,6 @@ msgstr "ট্যাব সেটিংস"
 #. js-lingui-id: 4hJhzz
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuOpenContent.tsx
 #: src/modules/page-layout/widgets/record-table/types/RecordTableWidgetLayoutViewType.ts
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
 #: src/modules/side-panel/pages/page-layout/components/record-page/SidePanelRecordPageFieldSettings.tsx
 #: src/modules/views/types/ViewType.ts
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
@@ -20382,12 +19742,6 @@ msgstr "ওয়ার্কফ্লো গুছিয়ে নিন"
 msgid "Tim"
 msgstr "Tim"
 
-#. js-lingui-id: LhMjLm
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleTimeColumn.tsx
-msgid "Time"
-msgstr "সময়"
-
 #. js-lingui-id: n9nSNJ
 #: src/modules/settings/experience/components/DateTimeSettingsTimeFormatSelect.tsx
 msgid "Time format"
@@ -20395,8 +19749,6 @@ msgstr "সময়ের ফরম্যাট"
 
 #. js-lingui-id: Mz2JN2
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/settings/experience/components/DateTimeSettingsTimeZoneSelect.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Time zone"
@@ -20431,7 +19783,6 @@ msgstr "টাইমআউট"
 
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Timestamp"
 msgstr "টাইমস্ট্যাম্প"
 
@@ -20478,7 +19829,6 @@ msgstr "প্রাপক"
 #. js-lingui-id: ecUA8p
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/object-record/record-calendar/components/RecordCalendarTopBar.tsx
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 #: src/utils/date-utils.ts
@@ -20639,13 +19989,6 @@ msgstr "মোট জব"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "Total time"
 msgstr "মোট সময়"
-
-#. js-lingui-id: BxecEJ
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Track AI consumption across your workspace."
-msgstr "আপনার ওয়ার্কস্পেস জুড়ে AI ব্যবহার ট্র্যাক করুন।"
 
 #. js-lingui-id: tdtdiH
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
@@ -21178,11 +20521,6 @@ msgstr "অজানা বক্তা"
 msgid "Unknown topic"
 msgstr "অজানা বিষয়"
 
-#. js-lingui-id: 63niL6
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Unknown user"
-msgstr "অজানা ব্যবহারকারী"
-
 #. js-lingui-id: m/o1+r
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesByHealthAccordion.tsx
 msgid "Unknown workspace"
@@ -21283,9 +20621,6 @@ msgstr "অসমর্থিত ছবির ফরম্যাট"
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/internal/AgentChatFilePreview.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/components/LogConsoleMemberChip.tsx
-#: src/modules/log-console/components/LogConsoleRecordCell.tsx
 #: src/modules/mention/components/MentionRecordChip.tsx
 #: src/modules/object-core/components/cells/CoreObjectNameCell.tsx
 #: src/modules/object-record/components/RecordChip.tsx
@@ -21410,7 +20745,6 @@ msgid "updated"
 msgstr "আপডেট হয়েছে"
 
 #. js-lingui-id: +b7T3G
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
@@ -21435,11 +20769,6 @@ msgstr "{objectLabel} আপডেট হয়েছে"
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Updating {objectLabel}"
 msgstr "{objectLabel} আপডেট হচ্ছে"
-
-#. js-lingui-id: kwkhPe
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade"
-msgstr "আপগ্রেড"
 
 #. js-lingui-id: IEtN5Y
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesStatusSummaryCard.tsx
@@ -21474,11 +20803,6 @@ msgstr "আপগ্রেডের অবস্থা রিফ্রেশ ক
 #: src/pages/settings/applications/tabs/SettingsApplicationDetailGeneralTab.tsx
 msgid "Upgrade to {0}"
 msgstr "{0}-এ আপগ্রেড করুন"
-
-#. js-lingui-id: bihQKI
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade to access audit logs"
-msgstr "অডিট লগ অ্যাক্সেসের জন্য আপগ্রেড করুন"
 
 #. js-lingui-id: q10MiT
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -21547,11 +20871,6 @@ msgstr "আপলোড করা কনটেন্ট অত্যন্ত �
 msgid "Uploading..."
 msgstr "আপলোড হচ্ছে..."
 
-#. js-lingui-id: +Ueo4g
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Upserted"
-msgstr "আপসার্ট হয়েছে"
-
 #. js-lingui-id: PZd7QF
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Upserted {objectLabel}"
@@ -21593,11 +20912,6 @@ msgstr "এমবেড করার URL"
 
 #. js-lingui-id: 7FaY4u
 #: src/modules/ai/components/internal/AiChatContextUsageButton.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-#: src/pages/settings/ai/SettingsAI.tsx
 msgid "Usage"
 msgstr "ব্যবহার"
 
@@ -21605,42 +20919,6 @@ msgstr "ব্যবহার"
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralStats.tsx
 msgid "Usage across all non-deleted workspaces on this server"
 msgstr "এই সার্ভারের সব অমুছে-ফেলা ওয়ার্কস্পেস জুড়ে ব্যবহার"
-
-#. js-lingui-id: 21hsGI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage Analytics"
-msgstr "ব্যবহার বিশ্লেষণ"
-
-#. js-lingui-id: 7Kq6TI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics requires ClickHouse. Contact your administrator."
-msgstr "ব্যবহার বিশ্লেষণের জন্য ClickHouse প্রয়োজন। আপনার প্রশাসকের সঙ্গে যোগাযোগ করুন।"
-
-#. js-lingui-id: XglEba
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics will appear here once you start using credits."
-msgstr "আপনি ক্রেডিট ব্যবহার শুরু করলে ব্যবহার বিশ্লেষণ এখানে দেখা যাবে।"
-
-#. js-lingui-id: hYXHVl
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by App"
-msgstr "অ্যাপ অনুযায়ী ব্যবহার"
-
-#. js-lingui-id: 7vRxpC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by Type"
-msgstr "ধরন অনুযায়ী ব্যবহার"
-
-#. js-lingui-id: 4C6sMs
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by User"
-msgstr "ব্যবহারকারী অনুযায়ী ব্যবহার"
-
-#. js-lingui-id: CedRjP
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Usage Events"
-msgstr "ব্যবহারের ইভেন্ট"
 
 #. js-lingui-id: js4Y6w
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -21732,7 +21010,6 @@ msgstr "পিভট/জাংশন টেবিলের জন্য উপ�
 #: src/modules/settings/accounts/components/SettingsAccountsNewImapSmtpCaldavConnection.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/billing/constants/UsageLimitSpenderTypeLabels.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/accounts/SettingsAccounts.tsx
 #: src/pages/settings/accounts/SettingsAccountsCalendars.tsx
@@ -21753,13 +21030,6 @@ msgstr "ব্যবহারকারী"
 msgid "User Context"
 msgstr "ব্যবহারকারীর প্রসঙ্গ"
 
-#. js-lingui-id: GjhOGB
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User ID"
-msgstr "ব্যবহারকারী আইডি"
-
 #. js-lingui-id: tNT8wT
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "User Info"
@@ -21777,11 +21047,6 @@ msgstr "ব্যবহারকারীর তথ্য"
 #: src/modules/settings/security/components/SettingsSecurityEditableProfileFields.tsx
 msgid "User is not logged in"
 msgstr "ব্যবহারকারী লগ ইন করেননি"
-
-#. js-lingui-id: UC8MH6
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User workspace ID"
-msgstr "ব্যবহারকারীর ওয়ার্কস্পেস আইডি"
 
 #. js-lingui-id: FYgCVU
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -21869,12 +21134,6 @@ msgstr "মানটি সার্ভার এনভায়রনমেন�
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
 msgid "Values"
 msgstr "মানসমূহ"
-
-#. js-lingui-id: z1s/GQ
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Values before deletion"
-msgstr "মুছে ফেলার আগের মানসমূহ"
 
 #. js-lingui-id: M9lOpp
 #: src/modules/settings/config-variables/components/ConfigVariableEdit.tsx
@@ -22019,11 +21278,6 @@ msgstr "ভিউ"
 #: src/modules/workflow/workflow-steps/components/WorkflowStepFooter.tsx
 msgid "View Agent"
 msgstr "এজেন্ট দেখুন"
-
-#. js-lingui-id: noHthC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "View AI usage breakdown"
-msgstr "AI ব্যবহারের বিভাজন দেখুন"
 
 #. js-lingui-id: lFgRxz
 #: src/modules/settings/admin-panel/ai/components/SettingsAdminAI.tsx
@@ -22236,7 +21490,6 @@ msgid "Walkthrough"
 msgstr "ওয়াকথ্রু"
 
 #. js-lingui-id: r6y+jM
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 msgid "Warning"
 msgstr "সতর্কতা"
@@ -22394,11 +21647,6 @@ msgstr "ওয়েবহুক কল"
 msgid "Webhook deleted successfully"
 msgstr "ওয়েবহুক সফলভাবে মুছে ফেলা হয়েছে"
 
-#. js-lingui-id: 0PSwb2
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Webhook ID"
-msgstr "ওয়েবহুক আইডি"
-
 #. js-lingui-id: 8bfORM
 #: src/modules/settings/developers/hooks/useWebhookForm.ts
 msgid "Webhook ID is required for deletion"
@@ -22415,7 +21663,6 @@ msgid "Webhook rate limits"
 msgstr "ওয়েবহুকের রেট লিমিট"
 
 #. js-lingui-id: v1kQyJ
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/billing/constants/UsageLimitResourceTypeLabels.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22729,7 +21976,6 @@ msgstr "ওয়ার্কফ্লো"
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22801,11 +22047,6 @@ msgstr "ওয়ার্কস্পেসের বিবরণ"
 msgid "Workspace domain"
 msgstr "ওয়ার্কস্পেস ডোমেইন"
 
-#. js-lingui-id: J2q6WC
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Workspace Events"
-msgstr "ওয়ার্কস্পেস ইভেন্ট"
-
 #. js-lingui-id: J22jAC
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 msgid "Workspace Info"
@@ -22833,7 +22074,6 @@ msgid "Workspace member"
 msgstr "ওয়ার্কস্পেস সদস্য"
 
 #. js-lingui-id: wtxjAY
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/SettingsWorkspaceMembers.tsx
 msgid "Workspace members"
@@ -22973,7 +22213,6 @@ msgstr "হ্যাঁ"
 #. js-lingui-id: y/0uwd
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 msgid "Yesterday"
 msgstr "গতকাল"
 

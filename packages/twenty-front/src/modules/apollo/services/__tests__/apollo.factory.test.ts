@@ -25,7 +25,7 @@ const UNAUTHENTICATED_RESPONSE = JSON.stringify({
 });
 
 const PERMISSION_DENIED_RESPONSE = JSON.stringify({
-  data: { trackAnalytics: null },
+  data: { testMutation: null },
   errors: [
     {
       message: 'Entity performing the request does not have permission',
@@ -111,18 +111,8 @@ const makeRequestWithContext = async (context?: Record<string, unknown>) => {
   await client.mutate({
     context,
     mutation: gql`
-      mutation TrackAnalytics(
-        $type: AnalyticsType!
-        $event: String
-        $name: String
-        $properties: JSON
-      ) {
-        trackAnalytics(
-          type: $type
-          event: $event
-          name: $name
-          properties: $properties
-        ) {
+      mutation TestMutation {
+        testMutation {
           success
         }
       }

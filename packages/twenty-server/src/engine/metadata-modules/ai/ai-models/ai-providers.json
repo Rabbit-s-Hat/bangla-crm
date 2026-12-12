@@ -2515,7 +2515,6 @@
   },
   "openrouter": {
     "npm": "@ai-sdk/openai-compatible",
-    "name": "openrouter",
     "label": "OpenRouter",
     "apiKey": "{{OPENROUTER_API_KEY}}",
     "baseUrl": "https://openrouter.ai/api/v1",

@@ -8,14 +8,13 @@
  */
 
 export type { AppLocale } from './constants/AppLocales';
-export { APP_LOCALES, DEFAULT_APP_LOCALE } from './constants/AppLocales';
-export {
-  PRODUCT_NAME,
-  COMPANY_NAME,
-  PRODUCT_WEBSITE_URL,
-  PRODUCT_TERMS_URL,
-  PRODUCT_PRIVACY_URL,
-} from './constants/ProductName';
+export { APP_LOCALES } from './constants/AppLocales';
+export { COMPANY_NAME } from './constants/CompanyName';
+export { DEFAULT_APP_LOCALE } from './constants/DefaultAppLocale';
+export { PRODUCT_NAME } from './constants/ProductName';
+export { PRODUCT_PRIVACY_URL } from './constants/ProductPrivacyUrl';
+export { PRODUCT_TERMS_URL } from './constants/ProductTermsUrl';
+export { PRODUCT_WEBSITE_URL } from './constants/ProductWebsiteUrl';
 export { SOURCE_LOCALE } from './constants/SourceLocale';
 export type { TextDirection } from './types/TextDirection';
 export { getLocaleTextDirection } from './utils/getLocaleTextDirection';

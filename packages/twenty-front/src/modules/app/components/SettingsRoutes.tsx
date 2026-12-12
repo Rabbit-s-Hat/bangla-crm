@@ -247,12 +247,6 @@ const SettingsAI = lazy(() =>
   })),
 );
 
-const SettingsAiUsageUserDetail = lazy(() =>
-  import('~/pages/settings/ai/SettingsAiUsageUserDetail').then((module) => ({
-    default: module.SettingsAiUsageUserDetail,
-  })),
-);
-
 const SettingsToolDetail = lazy(() =>
   import('~/pages/settings/ai/SettingsToolDetail').then((module) => ({
     default: module.SettingsToolDetail,
@@ -782,10 +776,6 @@ const createSettingsRouteElements = ({
       <Route
         path={SettingsPath.AiSkillDetail}
         element={<SettingsSkillForm mode="edit" />}
-      />
-      <Route
-        path={SettingsPath.AiUsageUserDetail}
-        element={<SettingsAiUsageUserDetail />}
       />
       <Route
         path={SettingsPath.AiToolDetail}

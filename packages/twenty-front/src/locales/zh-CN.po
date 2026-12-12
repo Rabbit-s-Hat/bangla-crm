@@ -104,14 +104,12 @@ msgstr "(已选择: {selectedIconKey})"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -171,12 +169,6 @@ msgstr "{0, plural, other {# 个对象}}"
 #: src/modules/settings/admin-panel/utils/getWorkspacesUpgradeHealthText.ts
 msgid "{0, plural, one {# workspace failed or behind} other {# workspaces failed or behind}}"
 msgstr "{0, plural, one {# 个工作区失败或落后} other {# 个工作区失败或落后}}"
-
-#. js-lingui-id: EBaAnO
-#. placeholder {0}: otherFieldDiffs.length
-#: src/modules/log-console/components/LogConsoleChangesCell.tsx
-msgid "{0, plural, one {and # more} other {and # more}}"
-msgstr "{0, plural, other {以及另外 # 项}}"
 
 #. js-lingui-id: V5p/Lu
 #. placeholder {0}: canceled.canceledMessageCount
@@ -276,13 +268,6 @@ msgstr "{0} 布局编辑"
 #: src/pages/settings/applications/tabs/SettingsApplicationConnectionsSection.tsx
 msgid "{0} OAuth is not yet set up by your server administrator. They need to fill in the OAuth client ID and secret on the application registration before you can add a connection."
 msgstr "{0} OAuth 尚未由您的服务器管理员设置。在您添加连接之前，他们需要在应用注册中填写 OAuth 客户端 ID 和密钥。"
-
-#. js-lingui-id: FGOUAP
-#. placeholder {0}: formatNumber(displayedRecords.length)
-#. placeholder {1}: formatNumber(totalCount + liveRecords.length)
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "{0} of {1}"
-msgstr "{0}/{1}"
 
 #. js-lingui-id: taLu6Q
 #. placeholder {0}: formatNumber(audiencePreview.trackingRefused)
@@ -430,21 +415,6 @@ msgstr "{operatingSystem} 上的 {browser}"
 #. js-lingui-id: p8aaxP
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "{callRecordingHours, plural, one {{formattedCallRecordingHours} hour} other {{formattedCallRecordingHours} hours}}"
-msgstr ""
-
-#. js-lingui-id: chd+3h
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} change} other {{formattedCount} changes}}"
-msgstr "{count, plural, other {{formattedCount} 项更改}}"
-
-#. js-lingui-id: wtKNU8
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} page view} other {{formattedCount} page views}}"
-msgstr "{count, plural, other {{formattedCount} 次页面浏览}}"
-
-#. js-lingui-id: JBM5me
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "{count, plural, one {{formattedCount} usage event} other {{formattedCount} usage events}}"
 msgstr ""
 
 #. js-lingui-id: M9lDqR
@@ -704,11 +674,6 @@ msgstr "{queuedCount, plural, other {营销活动已加入队列，将发送给 
 msgid "{queuedMessage}, skipping {skipReasons}"
 msgstr "{queuedMessage}，跳过 {skipReasons}"
 
-#. js-lingui-id: r4MTJW
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "{retentionInDays, plural, one {# day} other {# days}}"
-msgstr "{retentionInDays, plural, other {# 天}}"
-
 #. js-lingui-id: 5d0hY6
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
 #: src/modules/settings/admin-panel/health-status/hooks/useRetryJobs.ts
@@ -774,11 +739,6 @@ msgstr ""
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownSourceSelect.tsx
 msgid "{selectedCount} source types"
 msgstr "{selectedCount} 种来源类型"
-
-#. js-lingui-id: px4Svg
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-msgid "{selectedOptionCount} options"
-msgstr "{selectedOptionCount} 个选项"
 
 #. js-lingui-id: hvL8np
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
@@ -1197,9 +1157,6 @@ msgid "action"
 msgstr "操作"
 
 #. js-lingui-id: bwRvnp
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/side-panel/components/SidePanelWorkflowStepInfo.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/utils/getActionHeaderTypeOrThrow.ts
 msgid "Action"
@@ -1231,7 +1188,6 @@ msgstr "用户可以在此对象上执行的操作"
 #: src/modules/settings/data-model/object-details/components/SettingsObjectFieldDisabledActionDropdown.tsx
 #: src/modules/settings/data-model/objects/components/SettingsObjectInactiveMenuDropDown.tsx
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 #: src/pages/settings/ai/components/SettingsSkillDangerZone.tsx
 #: src/pages/settings/ai/components/SettingsSkillInactiveMenuDropDown.tsx
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
@@ -1264,16 +1220,6 @@ msgstr "活动同步"
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Activity visibility"
 msgstr "活动可见性"
-
-#. js-lingui-id: Fo2bwm
-#: src/modules/log-console/constants/LogConsoleActorFilterField.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeActorColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-msgid "Actor"
-msgstr "操作者"
 
 #. js-lingui-id: m16xKo
 #: src/modules/navigation-menu-item/display/sections/favorites/components/FavoritesSection.tsx
@@ -1995,7 +1941,6 @@ msgstr ""
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/logic-functions/SettingsLogicFunctionDetail.tsx
@@ -2018,11 +1963,6 @@ msgstr "AI 聊天"
 msgid "AI chat threads for this workspace"
 msgstr "此工作区的 AI 聊天线程"
 
-#. js-lingui-id: kkfXGh
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI consumption over time."
-msgstr "随时间变化的 AI 消耗。"
-
 #. js-lingui-id: jwOWhc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "AI request prep"
@@ -2040,56 +1980,10 @@ msgstr "AI 设置"
 msgid "AI tool"
 msgstr "AI 工具"
 
-#. js-lingui-id: tzhisR
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage"
-msgstr "AI 用量"
-
-#. js-lingui-id: 55MeVT
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics is available with an Organization key."
-msgstr "AI 用量分析需使用组织密钥。"
-
-#. js-lingui-id: U2F/HK
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics requires ClickHouse. Contact your administrator."
-msgstr "AI 用量分析需要 ClickHouse。请联系您的管理员。"
-
-#. js-lingui-id: KgAAyO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI usage analytics will appear here once you start using AI features."
-msgstr "在您开始使用 AI 功能后，这里将显示 AI 使用分析。"
-
-#. js-lingui-id: SknniY
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Model"
-msgstr "按模型的 AI 用量"
-
-#. js-lingui-id: ehjYr9
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI Usage by Type"
-msgstr "按类型的 AI 用量"
-
-#. js-lingui-id: X2afmM
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "AI Usage by User"
-msgstr "按用户的 AI 用量"
-
 #. js-lingui-id: JQW6M/
 #: src/modules/ai/components/AiChatUsageLimitReachedBanner.tsx
 msgid "AI usage limit reached. Ask an admin to raise the limit."
 msgstr "AI 使用限额已达上限。请让管理员提高限额。"
-
-#. js-lingui-id: KLyZ6L
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "AI User Usage"
-msgstr "用户 AI 用量"
 
 #. js-lingui-id: Zdun41
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -2190,11 +2084,6 @@ msgstr ""
 msgid "All lines"
 msgstr "所有行"
 
-#. js-lingui-id: c3lkKf
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "All Members"
-msgstr "所有成员"
-
 #. js-lingui-id: dtwyLS
 #: src/modules/settings/components/__stories__/SettingsRadioCards.stories.tsx
 msgid "All messages"
@@ -2212,7 +2101,6 @@ msgstr "所有对象"
 
 #. js-lingui-id: aFE/OW
 #: src/modules/settings/developers/components/WebhookEntitySelect.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/modules/settings/roles/role-permissions/objects-permissions/components/SettingsRolePermissionsObjectsTableHeader.tsx
 msgid "All Objects"
 msgstr "所有对象"
@@ -2623,7 +2511,6 @@ msgid "Apostrophe and dot"
 msgstr "撇号和点"
 
 #. js-lingui-id: LMUw1U
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
 #: src/modules/settings/data-model/object-details/components/SettingsObjectRelationsTable.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
 #: src/pages/settings/ai/components/SettingsAgentToolsTable.tsx
@@ -2637,16 +2524,6 @@ msgstr "应用"
 #: src/pages/settings/admin-panel/SettingsAdminApplicationRegistrationDangerZone.tsx
 msgid "App deleted successfully"
 msgstr "应用删除成功"
-
-#. js-lingui-id: Oh+wHS
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "App logs"
-msgstr "应用日志"
-
-#. js-lingui-id: ZGfGyx
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "App logs are kept {retentionInDays} days."
-msgstr "应用日志保留 {retentionInDays} 天。"
 
 #. js-lingui-id: hIGwzP
 #: src/pages/settings/applications/tabs/SettingsApplicationFunctionDomainSection.tsx
@@ -2701,11 +2578,6 @@ msgstr "应用程序详情"
 #: src/modules/marketplace/hooks/useInstallMarketplaceApp.ts
 msgid "Application installed successfully."
 msgstr "应用程序安装成功。"
-
-#. js-lingui-id: LllWIc
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Application Logs"
-msgstr "应用程序日志"
 
 #. js-lingui-id: l/T809
 #: src/pages/settings/applications/SettingsAvailableApplicationDetails.tsx
@@ -3152,11 +3024,6 @@ msgstr "参与者"
 msgid "Audit Logs"
 msgstr "审计日志"
 
-#. js-lingui-id: APXe7E
-#: src/modules/log-console/hooks/useLogConsoleRetention.ts
-msgid "Audit logs are kept {retentionInDays} days."
-msgstr "审计日志保留 {retentionInDays} 天。"
-
 #. js-lingui-id: 6TRVUO
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "Augment Code"
@@ -3513,12 +3380,6 @@ msgstr ""
 #: src/modules/onboarding/components/free-credits/OnboardingFreeCreditsPopoverContent.tsx
 msgid "Breakdown"
 msgstr ""
-
-#. js-lingui-id: 1hGdwj
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Breakdown across AI models."
-msgstr "按 AI 模型的明细。"
 
 #. js-lingui-id: qDsMss
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowOutputSchemaBuilder.tsx
@@ -4018,13 +3879,6 @@ msgstr "将主题更改为浅色"
 msgid "Change theme to system"
 msgstr "将主题更改为系统"
 
-#. js-lingui-id: a5zD9f
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-msgid "Changes"
-msgstr "更改"
-
 #. js-lingui-id: lfFsZ4
 #: src/modules/settings/workspace/components/SettingsWorkspaceEmailGroupSection.tsx
 msgid "Channels"
@@ -4263,7 +4117,6 @@ msgid "Claude install links require an HTTPS MCP URL."
 msgstr "Claude 安装链接需要 HTTPS MCP URL。"
 
 #. js-lingui-id: xCJdfg
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/ui/input/components/internal/date/components/DatePicker.tsx
 #: src/modules/ui/input/components/internal/date/components/DateTimePicker.tsx
 msgid "Clear"
@@ -4290,12 +4143,6 @@ msgstr "清除字段或按 “X” 键以恢复到环境/默认值。"
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 msgid "CLI config"
 msgstr "CLI 配置"
-
-#. js-lingui-id: Gt8ndY
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Click a user to see their daily breakdown."
-msgstr "点击某个用户以查看其每日明细。"
 
 #. js-lingui-id: uWe4QF
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -4347,12 +4194,6 @@ msgstr "点击同意"
 msgid "ClickHouse is required for audit logs. Contact your administrator."
 msgstr "审计日志需要 ClickHouse。请联系您的管理员。"
 
-#. js-lingui-id: CTdw8/
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "ClickHouse Not Configured"
-msgstr "未配置 ClickHouse"
-
 #. js-lingui-id: GhPnTR
 #: src/modules/settings/unsubscribers/components/SettingsUnsubscribersList.tsx
 msgid "Clicks only"
@@ -4386,7 +4227,6 @@ msgstr "剪贴板功能需要安全连接 (HTTPS)。请通过 HTTPS 访问此应
 #. js-lingui-id: yz7wBu
 #: src/modules/ai/components/AiChatCloseButton.tsx
 #: src/modules/front-components/media-session/components/FrontComponentMediaPermissionModal.tsx
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/object-record/object-sort-dropdown/components/ObjectSortDropdownButton.tsx
 #: src/modules/onboarding/components/OnboardingSkipDialog.tsx
 #: src/modules/settings/applications/components/SettingsApplicationScreenshotLightbox.tsx
@@ -4404,11 +4244,6 @@ msgstr "关闭"
 msgid "Close banner"
 msgstr "关闭横幅"
 
-#. js-lingui-id: n5fb8M
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Close details"
-msgstr "关闭详细信息"
-
 #. js-lingui-id: c2EYjZ
 #: src/modules/spreadsheet-import/components/SpreadSheetImportModalCloseButton.tsx
 msgid "Close import"
@@ -4418,11 +4253,6 @@ msgstr "关闭导入"
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuDialog.tsx
 msgid "Close keyboard shortcuts"
 msgstr "关闭键盘快捷键"
-
-#. js-lingui-id: hAei0W
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Close logs console"
-msgstr "关闭日志控制台"
 
 #. js-lingui-id: vcpc5o
 #: src/modules/blocknote-editor/components/BlockEditor.tsx
@@ -4501,15 +4331,12 @@ msgstr "编写您的功能"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -5186,18 +5013,12 @@ msgid "Copies a Cloudflare setup prompt for your AI coding tool"
 msgstr "为您的 AI 编码工具复制 Cloudflare 设置提示"
 
 #. js-lingui-id: he3ygx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/hooks/useGetSecondaryFieldButton.ts
 #: src/modules/object-record/record-field/ui/meta-types/input/components/MultiItemFieldMenuItem.tsx
 #: src/modules/settings/developers/components/ApiKeyInput.tsx
 #: src/pages/settings/communications/SettingsWorkspaceCommunicationGroupChannelDetail.tsx
 msgid "Copy"
 msgstr "复制"
-
-#. js-lingui-id: Qv14oC
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Copy as JSON"
-msgstr "复制为 JSON"
 
 #. js-lingui-id: 6gAr5+
 #: src/modules/page-layout/widgets/call-recording-transcript/components/WidgetActionCallRecordingTranscript.tsx
@@ -5763,7 +5584,6 @@ msgid "Create, edit, and delete workspace views"
 msgstr "创建、编辑和删除工作空间视图"
 
 #. js-lingui-id: d+F6q9
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
@@ -5812,22 +5632,10 @@ msgstr "正在创建您的<0>工作区</0>..."
 msgid "Credentials and scopes for OAuth authorization flows"
 msgstr "用于 OAuth 授权流程的凭据和权限范围"
 
-#. js-lingui-id: 7iwYAn
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit consumption over time."
-msgstr "随时间变化的积分消耗。"
-
-#. js-lingui-id: 6/q4+J
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Credit usage breakdown for your workspace."
-msgstr "工作区的积分使用明细。"
-
 #. js-lingui-id: lDIOek
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/ai/components/internal/AiChatContextUsageDetails.tsx
 #: src/modules/settings/billing/constants/UsageLimitMeterLabels.ts
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
 msgid "Credits"
 msgstr "额度"
 
@@ -5938,27 +5746,12 @@ msgstr "自定义"
 msgid "Custom"
 msgstr "自定义"
 
-#. js-lingui-id: GAD3Dx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Custom domain"
-msgstr "自定义域名"
-
 #. js-lingui-id: XQ681Q
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
 msgid "Custom Domain"
 msgstr "自定义域名"
-
-#. js-lingui-id: ML4S78
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain activated"
-msgstr "自定义域名已启用"
-
-#. js-lingui-id: Kj25t7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Custom domain deactivated"
-msgstr "自定义域名已停用"
 
 #. js-lingui-id: +ub6QN
 #: src/modules/settings/domains/components/SettingPublicDomain.tsx
@@ -6071,17 +5864,6 @@ msgstr "青色"
 #: src/localization/hooks/useLocaleOptions.ts
 msgid "Czech"
 msgstr "捷克语"
-
-#. js-lingui-id: ShUrwO
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Daily AI Usage"
-msgstr "每日 AI 用量"
-
-#. js-lingui-id: KXQkvT
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Daily Usage"
-msgstr "每日用量"
 
 #. js-lingui-id: Zz6Cxn
 #: src/modules/settings/data-model/object-details/components/tabs/ObjectSettings.tsx
@@ -6333,11 +6115,6 @@ msgstr "停用该字段"
 #: src/pages/settings/profile/SettingsProfile.tsx
 msgid "Deactivated"
 msgstr "已停用"
-
-#. js-lingui-id: Osn70z
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-msgid "Debug"
-msgstr "调试"
 
 #. js-lingui-id: Iotuxe
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
@@ -6758,7 +6535,6 @@ msgstr "删除整个工作区"
 
 #. js-lingui-id: vGjmyl
 #: src/modules/ai/constants/AgentChatThreadFilterStatusLabels.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/object-record/record-group/components/RecordGroupRelationChip.tsx
 #: src/modules/object-record/record-index/hooks/useHandleToggleTrashColumnFilter.ts
 #: src/modules/object-record/record-show/utils/getRecordGroupByValueLabel.ts
@@ -6894,9 +6670,6 @@ msgstr "每个工作区的详细信息"
 
 #. js-lingui-id: URmyfc
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationFrontComponentSettingsTab.tsx
@@ -6909,12 +6682,6 @@ msgstr "详情"
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
 msgid "Detected application version running on this instance"
 msgstr "检测到此实例上正在运行的应用版本"
-
-#. js-lingui-id: rE8ljt
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "developer"
-msgstr "开发者"
 
 #. js-lingui-id: 7aDnUb
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -7798,7 +7565,6 @@ msgstr "员工"
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventFieldDiff.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
 #: src/modules/activities/timeline-activities/rows/main-object/components/EventRelationFieldDiffValues.tsx
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-board/record-board-column/utils/getAggregateOperationShortLabel.ts
 #: src/modules/object-record/record-inline-cell/components/RecordInlineCellDisplayMode.tsx
 #: src/modules/validation-rules/components/SettingsValidationRulePreview.tsx
@@ -7810,14 +7576,12 @@ msgstr "空"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7836,14 +7600,12 @@ msgstr "清空收件箱"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -7885,7 +7647,6 @@ msgstr "启用特定模型功能"
 
 #. js-lingui-id: IrI9pg
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "End date"
 msgstr "结束日期"
 
@@ -7894,13 +7655,7 @@ msgstr "结束日期"
 msgid "End date must be after start date."
 msgstr "结束日期必须晚于开始日期。"
 
-#. js-lingui-id: FCKppt
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-msgid "Endpoint"
-msgstr "端点"
-
 #. js-lingui-id: T3juzf
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/developers/components/SettingsDevelopersWebhookForm.tsx
 msgid "Endpoint URL"
 msgstr "端点 URL"
@@ -8202,8 +7957,6 @@ msgid "Erasure of soft-deleted records"
 msgstr "软删除记录的擦除"
 
 #. js-lingui-id: SlfejT
-#: src/modules/log-console/constants/LogConsoleLevels.ts
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
 #: src/modules/page-layout/widgets/components/PageLayoutWidgetErrorDisplay.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTableRow.tsx
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
@@ -8337,21 +8090,9 @@ msgid "Evaluations"
 msgstr ""
 
 #. js-lingui-id: 0pC/y6
-#: src/modules/log-console/constants/LogConsoleSecurityEventColumn.tsx
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookColumns.tsx
-#: src/modules/log-console/utils/__tests__/getLogConsoleFieldFilters.test.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationTimelineActivityTypeSettingsTab.tsx
 msgid "Event"
 msgstr "事件"
-
-#. js-lingui-id: cW8SdW
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Event type"
-msgstr "事件类型"
 
 #. js-lingui-id: poC90w
 #: src/modules/settings/accounts/components/SettingsAccountsCalendarChannelDetails.tsx
@@ -8477,17 +8218,6 @@ msgstr "从每位工作区成员的电子邮件和日历同步中排除以下人
 msgid "Executed copies"
 msgstr "已执行副本"
 
-#. js-lingui-id: t+R8+P
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Execution"
-msgstr "执行"
-
-#. js-lingui-id: B0clc7
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Execution ID"
-msgstr "执行 ID"
-
 #. js-lingui-id: M7tutU
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Execution quotas"
@@ -8503,11 +8233,6 @@ msgstr "现有字段"
 msgid "Exit"
 msgstr "退出"
 
-#. js-lingui-id: IkOhTI
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Exit full screen"
-msgstr "退出全屏"
-
 #. js-lingui-id: XB4onr
 #: src/modules/spreadsheet-import/provider/components/SpreadsheetImport.tsx
 msgid "Exit import flow"
@@ -8518,14 +8243,12 @@ msgstr "退出导入流程"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
 #: src/modules/ai/components/ToolStepRenderer.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
 #: src/modules/object-record/record-field/ui/meta-types/display/components/JsonFieldDisplay.tsx
 #: src/modules/object-record/record-field/ui/meta-types/input/components/RawJsonFieldInput.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminChatToolCallPart.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJsonDataIndicatorHealthStatus.tsx
-#: src/modules/settings/event-logs/components/EventLogJsonCell.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepInputDetail.tsx
 #: src/modules/workflow/workflow-steps/components/WorkflowRunStepOutputDetail.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/ai-agent-action/components/WorkflowRunStepLogsToolCallRow.tsx
@@ -9345,8 +9068,6 @@ msgid "Fill with sample input from"
 msgstr "从中填充示例输入"
 
 #. js-lingui-id: o7J4JM
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-core/workflows/components/CoreWorkflowsFilterBar.tsx
 #: src/modules/object-core/workflows/hooks/useOpenCoreWorkflowFiltersSidePanel.ts
 #: src/modules/object-record/record-table/record-table-header/components/RecordTableColumnHeadDropdownMenu.tsx
@@ -9360,20 +9081,10 @@ msgstr "从中填充示例输入"
 msgid "Filter"
 msgstr "过滤"
 
-#. js-lingui-id: LjNPDA
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by event"
-msgstr "按事件筛选"
-
 #. js-lingui-id: yZOiaW
 #: src/modules/side-panel/components/SidePanelObjectFilterDropdown.tsx
 msgid "Filter by object type"
 msgstr "按对象类型筛选"
-
-#. js-lingui-id: gVEHcL
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Filter by record ID"
-msgstr "按记录 ID 筛选"
 
 #. js-lingui-id: /+U0Y/
 #: src/modules/ai/components/AiChatThreadFilterDropdown.tsx
@@ -9753,11 +9464,6 @@ msgstr "全名"
 msgid "Full page"
 msgstr "整页"
 
-#. js-lingui-id: OwIqiD
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Full screen"
-msgstr "全屏"
-
 #. js-lingui-id: CU/Sq6
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "full server access"
@@ -9769,9 +9475,6 @@ msgid "Full-height Widget"
 msgstr "全高度小组件"
 
 #. js-lingui-id: YMZBxa
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleHelperDetails.tsx
 msgid "Function"
 msgstr "函数"
@@ -10565,37 +10268,16 @@ msgid "impersonation"
 msgstr "模拟登录"
 
 #. js-lingui-id: gFoGWm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdmins.tsx
 #: src/modules/settings/profile/devices/components/SettingsDeviceSessionRowRightComponent.tsx
 msgid "Impersonation"
 msgstr "模拟登录"
 
-#. js-lingui-id: 2Ay+wL
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation ended"
-msgstr "模拟登录已结束"
-
-#. js-lingui-id: 6C6HwH
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation failed"
-msgstr "模拟登录失败"
-
 #. js-lingui-id: yImXof
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "Impersonation is disabled for this workspace"
 msgstr "工作区不支持代理功能"
-
-#. js-lingui-id: Qzg4zX
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation requested"
-msgstr "已请求模拟登录"
-
-#. js-lingui-id: 5LAZwq
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Impersonation started"
-msgstr "模拟登录已开始"
 
 #. js-lingui-id: l3s5ri
 #: src/modules/settings/accounts/components/SettingsAccountsMessageChannelDetails.tsx
@@ -10730,7 +10412,6 @@ msgid "Inferred version"
 msgstr "推断版本"
 
 #. js-lingui-id: CE+M2e
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 msgid "Info"
@@ -10750,11 +10431,6 @@ msgstr "关于当前用户的信息 (自动生成并包含在每个请求中)"
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Infos"
 msgstr "信息"
-
-#. js-lingui-id: XP/nZ1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Initial values"
-msgstr "初始值"
 
 #. js-lingui-id: XU5AOg
 #: src/modules/ai/components/ThinkingStepsDisplay.tsx
@@ -11429,7 +11105,6 @@ msgid "Last"
 msgstr "上次使用"
 
 #. js-lingui-id: DU27lO
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 1 hour"
 msgstr "最近1小时"
@@ -11459,29 +11134,12 @@ msgstr "最近12小时"
 msgid "Last 12 Hours (oldest → newest)"
 msgstr "最近12小时（最旧 → 最新）"
 
-#. js-lingui-id: evdQsU
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 15 minutes"
-msgstr "最近 15 分钟"
-
-#. js-lingui-id: aK4uBd
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-msgid "Last 24 hours"
-msgstr "最近24小时"
-
 #. js-lingui-id: j5nqnO
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 24 Hours (oldest → newest)"
 msgstr "最近24小时（最旧 → 最新）"
 
-#. js-lingui-id: uq2BmQ
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 30 days"
-msgstr "最近30天"
-
 #. js-lingui-id: gdAJ4I
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 msgid "Last 4 hours"
 msgstr "最近4小时"
@@ -11491,22 +11149,10 @@ msgstr "最近4小时"
 msgid "Last 4 Hours (oldest → newest)"
 msgstr "最近4小时（最旧 → 最新）"
 
-#. js-lingui-id: ct2SYD
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 7 days"
-msgstr "最近7天"
-
 #. js-lingui-id: GQgBSj
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkerMetricsGraph.tsx
 msgid "Last 7 Days (oldest → newest)"
 msgstr "最近7天（最旧 → 最新）"
-
-#. js-lingui-id: XgOuA7
-#: src/modules/log-console/constants/LogConsoleTimeRangePresets.ts
-#: src/modules/settings/usage/utils/getPeriodOptions.ts
-msgid "Last 90 days"
-msgstr "最近90天"
 
 #. js-lingui-id: ZdXEWi
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -11783,14 +11429,6 @@ msgstr "让每位成员自行决定"
 #: src/modules/advanced-text-editor/constants/getAdvancedTextEditorTypographySettings.ts
 msgid "Letter spacing"
 msgstr "字间距"
-
-#. js-lingui-id: oCHfGC
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Level"
-msgstr "级别"
 
 #. js-lingui-id: BCFc3b
 #. placeholder {0}: index + 1
@@ -12073,7 +11711,6 @@ msgstr "正在加载指标数据……"
 #. js-lingui-id: tVSmFT
 #: src/modules/activities/components/CustomResolverFetchMoreLoader.tsx
 #: src/modules/object-record/record-picker/multiple-record-picker/components/MultipleRecordPickerFetchMoreLoader.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
 #: src/modules/ui/input/components/IconPicker.tsx
 msgid "Loading more..."
 msgstr "正在加载更多…"
@@ -12142,11 +11779,6 @@ msgstr "锁定图表"
 msgid "Log a new deal (company, amount, stage, expected close). Details: "
 msgstr "记录一笔新交易 (公司、金额、阶段、预计成交日期)。详细信息： "
 
-#. js-lingui-id: RV6CK8
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Log copied as JSON"
-msgstr "日志已复制为 JSON"
-
 #. js-lingui-id: FgAxTj
 #: src/modules/auth/sign-in-up/components/WorkspaceSelectionFooter.tsx
 #: src/modules/onboarding/components/upgrade-free-trial/ChooseYourPlanErrorState.tsx
@@ -12165,20 +11797,10 @@ msgstr "注销所有其他设备"
 msgid "Log retention"
 msgstr "日志保留期"
 
-#. js-lingui-id: ZQMmpY
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Log sources"
-msgstr "日志来源"
-
 #. js-lingui-id: hykMbH
 #: src/modules/information-banner/components/impersonate/InformationBannerIsImpersonating.tsx
 msgid "Logged in as {impersonatedUser}"
 msgstr "以 {impersonatedUser} 身份登录"
-
-#. js-lingui-id: mxY4xF
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Logged out"
-msgstr "已退出登录"
 
 #. js-lingui-id: ILNASD
 #: src/modules/settings/profile/devices/components/SettingsProfileDevicesSection.tsx
@@ -12239,7 +11861,6 @@ msgstr "日志"
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminJobDetailsExpandable.tsx
 #: src/modules/side-panel/pages/workflow/step/view-run/components/SidePanelWorkflowRunViewStepContent.tsx
 #: src/pages/settings/ai/components/SettingsAgentFormContent.tsx
-#: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Logs"
 msgstr "日志"
 
@@ -12247,17 +11868,6 @@ msgstr "日志"
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Logs console"
 msgstr "日志控制台"
-
-#. js-lingui-id: fHuZPA
-#: src/modules/log-console/components/LogConsole.tsx
-msgid "Logs console hidden. Press {toggleHotkeyLabel} to open it again."
-msgstr "日志控制台已隐藏。按 {toggleHotkeyLabel} 再次打开。"
-
-#. js-lingui-id: MspNoT
-#: src/modules/log-console/components/LogConsole.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Logs require ClickHouse to be configured. Please contact your administrator."
-msgstr "日志需要配置 ClickHouse。请联系你的管理员以设置 ClickHouse。"
 
 #. js-lingui-id: FJBbw5
 #: src/modules/object-metadata/hooks/useSortSubFieldChoicesForField.ts
@@ -12556,13 +12166,6 @@ msgstr "中"
 msgid "Medium section heading"
 msgstr ""
 
-#. js-lingui-id: OvoEq7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Member"
-msgstr "成员"
-
 #. js-lingui-id: lXyaAg
 #: src/pages/settings/members/SettingsWorkspaceMember.tsx
 msgid "Member details"
@@ -12642,9 +12245,6 @@ msgid "Merging..."
 msgstr "正在合并…"
 
 #. js-lingui-id: xDAtGP
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/constants/LogConsoleApplicationLogColumns.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/validation-rules/components/SettingsValidationRuleForm.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/send-chat-message-action/components/WorkflowEditActionSendChatMessage.tsx
 msgid "Message"
@@ -12870,7 +12470,6 @@ msgstr "更多操作"
 #. js-lingui-id: 3Siwmw
 #: src/modules/activities/files/components/AttachmentDropdown.tsx
 #: src/modules/command-menu-item/edit/components/SidePanelCommandMenuItemEditPage.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderNavigationDrawerItemDropdown.tsx
 #: src/modules/object-record/record-board/record-board-column/components/RecordBoardColumnHeader.tsx
 #: src/modules/object-record/record-field-list/record-detail-section/relation/components/RecordDetailRelationRecordsListItem.tsx
@@ -12959,11 +12558,6 @@ msgstr "上移"
 msgid "Move work forward across teams and agents"
 msgstr "跨团队和代理推进工作进展"
 
-#. js-lingui-id: Qf/mt6
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Moved to trash"
-msgstr "已移至回收站"
-
 #. js-lingui-id: XXzjfC
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 msgid "Msgs"
@@ -13048,7 +12642,6 @@ msgstr "不适用"
 #: src/modules/settings/roles/role-permissions/object-level-permissions/field-permissions/components/SettingsRolePermissionsObjectLevelObjectFieldPermissionTable.tsx
 #: src/modules/settings/roles/role-permissions/object-level-permissions/object-form/components/SettingsRolePermissionsObjectLevelObjectFormObjectLevelTableHeader.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/components/SettingsRolePermissionsSettingsTableHeader.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
 #: src/modules/settings/workspace/components/NameField.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/classify-action/components/WorkflowEditActionClassify.tsx
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -13148,8 +12741,6 @@ msgid "Needs a Select field"
 msgstr "需要一个 Select 字段"
 
 #. js-lingui-id: wW3b68
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/http-request-action/components/WorkflowRunStepLogsHttpRequestDetail.tsx
 msgid "Network error"
 msgstr "网络错误"
@@ -13496,11 +13087,6 @@ msgstr "没有可用的代理"
 msgid "No agents match your search"
 msgstr "没有与您的搜索匹配的代理"
 
-#. js-lingui-id: nPalt1
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No AI consumption recorded for this user."
-msgstr "未记录到该用户的 AI 消耗。"
-
 #. js-lingui-id: iH1iv+
 #: src/modules/ai/components/AiChatEditorSection.tsx
 #: src/modules/ai/hooks/useAgentChat.ts
@@ -13714,12 +13300,6 @@ msgstr ""
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 msgid "No evaluations yet for this turn"
 msgstr ""
-
-#. js-lingui-id: SIR5Ix
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/EventLogResultsTable.tsx
-msgid "No event logs found"
-msgstr "未找到事件日志"
 
 #. js-lingui-id: l7y8S8
 #: src/modules/activities/calendar/components/CalendarEventsCardContent.tsx
@@ -13984,8 +13564,6 @@ msgstr "没有响应正文"
 
 #. js-lingui-id: Ev2r9A
 #: src/modules/activities/emails/recipients/components/EmailRecipientSuggestionsDropdownContent.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCountrySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownCurrencySelect.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownOptionSelect.tsx
@@ -14123,17 +13701,6 @@ msgstr "未启用任何触发器。切换上方的选项之一以选择此函数
 msgid "No unsubscribers found"
 msgstr "未找到退订用户"
 
-#. js-lingui-id: WwlPOG
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "No usage data"
-msgstr "无使用数据"
-
-#. js-lingui-id: TayaS7
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "No usage data yet"
-msgstr "暂无使用数据"
-
 #. js-lingui-id: ywC9IM
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsFilterDropdown.tsx
 msgid "No user reply"
@@ -14156,11 +13723,6 @@ msgstr "无值"
 #: src/modules/views/utils/mapViewGroupsToRecordGroupDefinitions.ts
 msgid "No Value"
 msgstr "无值"
-
-#. js-lingui-id: P9sVTw
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "No values kept"
-msgstr "未保留值"
 
 #. js-lingui-id: 4jhave
 #: src/modules/workflow/workflow-variables/components/WorkflowVariablesDropdown.tsx
@@ -14499,9 +14061,6 @@ msgstr "对象"
 
 #. js-lingui-id: W0i24j
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
-#: src/modules/log-console/constants/LogConsoleRecordChangeFilterFields.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -14533,16 +14092,6 @@ msgstr "对象已删除"
 msgid "Object destination"
 msgstr "对象目的地"
 
-#. js-lingui-id: /clmEa
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Object Events"
-msgstr "对象事件"
-
-#. js-lingui-id: 79D4Az
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Object ID"
-msgstr "对象 ID"
-
 #. js-lingui-id: PezPrT
 #: src/modules/object-record/record-index/components/RecordIndexEmptyStateNotShared.tsx
 msgid "Object not shared"
@@ -14562,11 +14111,6 @@ msgstr "对象权限选项"
 #: src/pages/settings/data-model/SettingsObjectDetailPage.tsx
 msgid "Object settings"
 msgstr "对象设置"
-
-#. js-lingui-id: gaqIMK
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Object type"
-msgstr "对象类型"
 
 #. js-lingui-id: rDycBw
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionUpsertRecord.tsx
@@ -14719,11 +14263,6 @@ msgstr "仅限入门"
 msgid "One or more filters reference deactivated or deleted fields and will be automatically removed on save."
 msgstr "一个或多个筛选器引用了已停用或已删除的字段，保存时将自动移除。"
 
-#. js-lingui-id: JEtonz
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Only application logs are available on your current plan. Other log types require an Organization subscription."
-msgstr "在你当前的方案中，仅可使用应用日志。其他日志类型需要组织订阅。"
-
 #. js-lingui-id: JzXn58
 #: src/pages/settings/applications/utils/getClaimErrorContent.ts
 msgid "Only applications published to npm can be claimed this way."
@@ -14799,7 +14338,6 @@ msgid "Only you will be able to see your emails and events"
 msgstr "只有你可以看到自己的电子邮件和事件"
 
 #. js-lingui-id: 1TNIig
-#: src/modules/log-console/components/LogConsole.tsx
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectAboutForm.tsx
 #: src/modules/settings/mcp-and-apis/utils/buildMcpSetupCategories.tsx
 #: src/pages/settings/members/tabs/SettingsWorkspaceMembersTeamTab.tsx
@@ -14883,18 +14421,12 @@ msgstr "在侧边栏中打开"
 msgid "Open link"
 msgstr "打开链接"
 
-#. js-lingui-id: uNObrK
-#: src/modules/command-menu-item/display/hooks/useCommandMenuAppActions.ts
-msgid "Open logs console"
-msgstr "打开日志控制台"
-
 #. js-lingui-id: xGd6Ih
 #: src/modules/auth/sign-in-up/components/EmailVerificationSent.tsx
 msgid "Open Outlook"
 msgstr "打开Outlook"
 
 #. js-lingui-id: VL5vJy
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
 #: src/modules/object-record/record-list/components/RecordListRow.tsx
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellEditButton.tsx
 msgid "Open record"
@@ -14937,27 +14469,16 @@ msgstr "打开侧边栏"
 msgid "Open Twenty's official ChatGPT integration for your workspace."
 msgstr "打开适用于你工作区的 Twenty 官方 ChatGPT 集成。"
 
-#. js-lingui-id: tirDue
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Open webhook settings"
-msgstr "打开 Webhook 设置"
-
 #. js-lingui-id: OV5wZZ
 #: src/modules/navigation-menu-item/display/sections/components/NavigationDrawerOpenedSection.tsx
 msgid "Opened"
 msgstr "已打开"
 
 #. js-lingui-id: Fzfj4N
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/object-filter-dropdown/components/ObjectFilterDropdownInnerSelectOperandDropdown.tsx
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
 msgid "Operand"
 msgstr "操作数"
-
-#. js-lingui-id: FZg3wM
-#: src/modules/log-console/constants/LogConsoleUsageOperationColumn.tsx
-msgid "Operation"
-msgstr "操作"
 
 #. js-lingui-id: 8m1COB
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminHealthStatusRightContainer.tsx
@@ -15053,7 +14574,6 @@ msgstr "组织"
 
 #. js-lingui-id: 0Ogq/s
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
 msgid "Organization feature"
 msgstr "Organization 功能"
 
@@ -15219,7 +14739,6 @@ msgid "Padding"
 msgstr "内边距"
 
 #. js-lingui-id: 6WdDG7
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
 #: src/modules/navigation-menu-item/edit/hooks/useNavigationMenuItemAddOptions.tsx
@@ -15262,11 +14781,6 @@ msgstr "页面布局小部件"
 msgid "Page layouts"
 msgstr "页面布局"
 
-#. js-lingui-id: zQF6Kb
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Page name"
-msgstr "页面名称"
-
 #. js-lingui-id: Lt0KB1
 #: src/pages/not-found/NotFound.tsx
 msgid "Page Not Found | {PRODUCT_NAME}"
@@ -15278,16 +14792,6 @@ msgstr ""
 #: src/modules/side-panel/pages/email-block-settings/components/EmailPageStyleSection.tsx
 msgid "Page style"
 msgstr "页面样式"
-
-#. js-lingui-id: QbrUIo
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Page views"
-msgstr "页面浏览量"
-
-#. js-lingui-id: sF+Xp9
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Page Views"
-msgstr "页面浏览量"
 
 #. js-lingui-id: wRR604
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
@@ -15360,9 +14864,7 @@ msgid "Path"
 msgstr "路径"
 
 #. js-lingui-id: IgrLD/
-#: src/modules/log-console/components/LogConsoleResults.tsx
 #: src/modules/page-layout/widgets/call-recording-transcript/components/CallRecordingAudioPlayer.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 msgid "Pause"
 msgstr "暂停"
 
@@ -15393,11 +14895,6 @@ msgstr "我曾发送过电子邮件的人。"
 msgid "Per"
 msgstr "每"
 
-#. js-lingui-id: qMTN0w
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
-msgid "Per-day AI consumption."
-msgstr "按天的 AI 消耗。"
-
 #. js-lingui-id: SrVzRe
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownContent.tsx
 #: src/modules/object-record/record-group/components/RecordGroupAggregateDropdownMenuContent.tsx
@@ -15427,25 +14924,10 @@ msgstr "百分比"
 msgid "Perform administrative actions or permanently delete this user"
 msgstr ""
 
-#. js-lingui-id: NtQvjo
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-msgid "Period"
-msgstr "周期"
-
 #. js-lingui-id: wSpwGR
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
 msgid "Permanent deletion. Enter the number of days."
 msgstr "永久删除。 输入天数。"
-
-#. js-lingui-id: e7kLp1
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Permanently deleted"
-msgstr "已永久删除"
-
-#. js-lingui-id: Qun2bc
-#: src/modules/log-console/components/LogConsoleRecordChangeDetail.tsx
-msgid "Permanently deleted records keep no values."
-msgstr "永久删除的记录不保留任何值。"
 
 #. js-lingui-id: EPkrPQ
 #: src/modules/command-menu-item/engine-command/record/components/DestroyRecordsCommand.tsx
@@ -15926,11 +15408,6 @@ msgstr ""
 msgid "Prompt"
 msgstr ""
 
-#. js-lingui-id: l/UFPv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Properties"
-msgstr "属性"
-
 #. js-lingui-id: 8B+pY5
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
 #: src/pages/settings/applications/tabs/SettingsApplicationCommandMenuItemSettingsTab.tsx
@@ -15990,12 +15467,6 @@ msgstr "紫色"
 #: src/modules/ai/components/CodeExecutionDisplay.tsx
 msgid "Python Code Execution"
 msgstr "Python 代码执行"
-
-#. js-lingui-id: VbWX2u
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Quantity"
-msgstr "数量"
 
 #. js-lingui-id: 2vudsu
 #: src/modules/side-panel/pages/page-layout/utils/getDateGranularityLabel.ts
@@ -16075,11 +15546,6 @@ msgstr "评分"
 #: src/modules/side-panel/pages/page-layout/hooks/useChartSettingsValues.ts
 msgid "Ratio"
 msgstr "比例"
-
-#. js-lingui-id: 05e9XO
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-msgid "Raw event"
-msgstr "原始事件"
 
 #. js-lingui-id: wdlYqX
 #: src/modules/advanced-text-editor/constants/AdvancedTextEditorBlockCatalog.ts
@@ -16254,7 +15720,6 @@ msgid "record"
 msgstr "记录"
 
 #. js-lingui-id: w80YWM
-#: src/modules/log-console/constants/LogConsoleRecordChangeColumns.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemAddDropdownContent.tsx
 #: src/modules/navigation-menu-item/edit/components/NavigationMenuItemTypeTooltip.tsx
@@ -16278,11 +15743,6 @@ msgstr "记录（ID）"
 msgid "Record {displayedRecordNumber} of {recordCount}"
 msgstr ""
 
-#. js-lingui-id: VW8X7n
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Record changes"
-msgstr "记录更改"
-
 #. js-lingui-id: zod7Md
 #: src/modules/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata.ts
 msgid "Record creation form"
@@ -16297,13 +15757,6 @@ msgstr "记录创建已停止。 {formattedCreatedRecordsCount}  条记录已创
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterRecordFilterOptionsDropdown.tsx
 msgid "Record filter rule options"
 msgstr "记录筛选规则选项"
-
-#. js-lingui-id: xSAYIn
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Record ID"
-msgstr "记录 ID"
 
 #. js-lingui-id: mj1fkT
 #: src/modules/settings/data-model/objects/forms/components/SettingsDataModelObjectIdentifiersForm.tsx
@@ -16404,11 +15857,6 @@ msgstr "重定向 URI"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationOAuthTab.tsx
 msgid "Redirect URIs updated"
 msgstr "重定向 URI 已更新"
-
-#. js-lingui-id: lCF0wC
-#: src/modules/log-console/components/LogConsoleResults.tsx
-msgid "Refresh"
-msgstr "刷新"
 
 #. js-lingui-id: pTGa/J
 #: src/pages/settings/admin-panel/SettingsAdminInferredVersion.tsx
@@ -16853,11 +16301,6 @@ msgstr "调整日志大小"
 msgid "Resize output"
 msgstr "调整输出大小"
 
-#. js-lingui-id: esl+Tv
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
-msgid "Resource Type"
-msgstr "资源类型"
-
 #. js-lingui-id: s+MGs7
 #: src/modules/settings/applications/components/SettingsApplicationAboutSidebar.tsx
 msgid "Resources"
@@ -16912,16 +16355,6 @@ msgstr "恢复 {objectLabel}"
 msgid "Restore the activity type settings defined by the application"
 msgstr "恢复由应用程序定义的活动类型设置"
 
-#. js-lingui-id: o8va6N
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored"
-msgstr "已恢复"
-
-#. js-lingui-id: fkvsIG
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Restored from trash"
-msgstr "已从回收站恢复"
-
 #. js-lingui-id: RD6AE9
 #: src/modules/workflow/workflow-steps/workflow-actions/code-action/components/WorkflowEditActionCode.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/logic-function-action/components/WorkflowEditActionLogicFunction.tsx
@@ -16934,16 +16367,9 @@ msgid "Results"
 msgstr "结果"
 
 #. js-lingui-id: v39wLo
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/delay-actions/components/WorkflowEditActionDelay.tsx
 msgid "Resume"
 msgstr "恢复"
-
-#. js-lingui-id: nBz1I/
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-msgid "Retention"
-msgstr "保留期"
 
 #. js-lingui-id: 6gRgw8
 #: src/modules/ai/components/AiChatErrorMessage.tsx
@@ -17551,7 +16977,6 @@ msgid "search field metadata"
 msgstr "搜索字段元数据"
 
 #. js-lingui-id: 7taA9j
-#: src/modules/log-console/components/LogConsoleToolbar.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/advanced-filter/components/AdvancedFilterFieldSelectMenu.tsx
 #: src/modules/object-record/object-options-dropdown/components/ObjectOptionsDropdownCalendarFieldsContent.tsx
@@ -17578,11 +17003,6 @@ msgstr "搜索字段..."
 #: src/modules/settings/accounts/components/message-folders/SettingsAccountsMessageFoldersCard.tsx
 msgid "Search folders..."
 msgstr "搜索文件夹..."
-
-#. js-lingui-id: uHAV+O
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-msgid "Search for a user..."
-msgstr "搜索用户..."
 
 #. js-lingui-id: ofuw3g
 #: src/pages/settings/data-model/SettingsObjectTable.tsx
@@ -17732,7 +17152,6 @@ msgid "Section"
 msgstr "区段"
 
 #. js-lingui-id: a3LDKx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/roles/role-permissions/permission-flags/hooks/useSettingsRolePermissionFlagConfig.ts
 #: src/pages/settings/general/SettingsGeneral.tsx
 msgid "Security"
@@ -18234,12 +17653,6 @@ msgstr "塞尔维亚语（拉丁文）"
 msgid "Server access"
 msgstr "服务器访问"
 
-#. js-lingui-id: OtiC0G
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Server administrator access updated"
-msgstr "服务器管理员访问权限已更新"
-
 #. js-lingui-id: 4Fpy78
 #: src/modules/settings/admin-panel/components/SettingsAdminServerAdminAccess.tsx
 msgid "Server administrator access updated."
@@ -18254,26 +17667,6 @@ msgstr "服务器变量"
 #: src/pages/settings/applications/tabs/SettingsApplicationRegistrationConfigTab.tsx
 msgid "Server variables are applied to all workspace installations."
 msgstr "服务器变量将应用于所有工作区的安装。"
-
-#. js-lingui-id: CqO9qC
-#: src/modules/log-console/constants/LogConsolePageViewColumns.tsx
-msgid "Session"
-msgstr "会话"
-
-#. js-lingui-id: jvivc3
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Session ID"
-msgstr "会话 ID"
-
-#. js-lingui-id: uRGnZ7
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Session revoked"
-msgstr "会话已撤销"
-
-#. js-lingui-id: 4cEClj
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-msgid "Sessions"
-msgstr "会话"
 
 #. js-lingui-id: 4FANIj
 #: src/modules/object-record/record-table/record-table-cell/components/RecordTableCellDisplayContainer.tsx
@@ -18622,17 +18015,6 @@ msgstr "已签署副本"
 msgid "Signed DPA generated and downloaded"
 msgstr "已生成并下载签署的 DPA"
 
-#. js-lingui-id: q2v4sG
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed in"
-msgstr "已登录"
-
-#. js-lingui-id: t8SqKm
-#: src/modules/log-console/constants/LogConsoleSecurityFilterFields.tsx
-#: src/modules/log-console/utils/getLogConsoleSecurityEvent.ts
-msgid "Signed up"
-msgstr "已注册"
-
 #. js-lingui-id: X1zsRT
 #: src/modules/settings/admin-panel/signing-keys/hooks/useRevokeSigningKey.ts
 msgid "Signing key revoked"
@@ -18841,12 +18223,6 @@ msgstr "创建工作区时出现问题。请重试。"
 msgid "Something went wrong while fetching this record's conversations."
 msgstr ""
 
-#. js-lingui-id: teokEm
-#: src/modules/log-console/components/LogConsoleResults.tsx
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Something went wrong while loading logs. Please try again."
-msgstr "加载日志时出现问题。请重试。"
-
 #. js-lingui-id: YaUOHN
 #: src/modules/side-panel/routing/components/SidePanelRoutedPage.tsx
 msgid "Something went wrong while loading this page."
@@ -18948,12 +18324,6 @@ msgstr "速度"
 msgid "Speed up reads on the fields you filter or sort by most. Each index also slows down writes and uses disk space, so add them with intent."
 msgstr "加快对您最常用于筛选或排序的字段的读取速度。每个索引也会减慢写入并占用磁盘空间，因此请有目的地添加索引。"
 
-#. js-lingui-id: wwdak+
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-msgid "Spender"
-msgstr "消费方"
-
 #. js-lingui-id: gsifzp
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
 #: src/modules/side-panel/pages/page-layout/constants/settings/ChartConfigurationSettingLabels.ts
@@ -19008,7 +18378,6 @@ msgstr "标准小部件"
 
 #. js-lingui-id: WAjFYI
 #: src/modules/settings/admin-panel/health-status/maintenance-mode/components/SettingsAdminMaintenanceMode.tsx
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 msgid "Start date"
 msgstr "开始日期"
 
@@ -19062,8 +18431,6 @@ msgstr "在所有记录页面之间共享的静态文本"
 #. js-lingui-id: uAQUqI
 #: src/modules/ai/components/AiChatThreadFilterDropdownRootMenu.tsx
 #: src/modules/ai/components/AiChatThreadFilterDropdownStatusMenu.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleWebhookStatusColumn.tsx
 #: src/modules/settings/accounts/components/SettingsConnectedAccountsTableHeader.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
@@ -19343,11 +18710,6 @@ msgstr "星期日"
 msgid "Support"
 msgstr "支持"
 
-#. js-lingui-id: y1H7Uc
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Support team"
-msgstr "支持团队"
-
 #. js-lingui-id: yYneQW
 #: src/modules/settings/accounts/components/SettingsAccountsNewEmailGroupChannel.tsx
 msgid "Support Team"
@@ -19434,7 +18796,6 @@ msgid "Syncing will stop and this account's credentials will be removed. Your em
 msgstr "同步将停止，此账户的凭据将被移除。重新连接后，您的电子邮件和事件将被保留且仍可使用。"
 
 #. js-lingui-id: D+NlUC
-#: src/modules/log-console/utils/getLogConsoleRecordChangeActor.ts
 #: src/modules/navigation-menu-item/display/folder/components/NavigationMenuItemFolderSubItem.tsx
 #: src/modules/navigation-menu-item/display/object/components/NavigationDrawerItemForObjectMetadataItem.tsx
 #: src/modules/ui/navigation/navigation-drawer/components/MultiWorkspaceDropdown/internal/MultiWorkspaceDropdownThemesComponents.tsx
@@ -19498,7 +18859,6 @@ msgstr "标签设置"
 #. js-lingui-id: 4hJhzz
 #: src/modules/keyboard-shortcut-menu/components/KeyboardShortcutMenuOpenContent.tsx
 #: src/modules/page-layout/widgets/record-table/types/RecordTableWidgetLayoutViewType.ts
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
 #: src/modules/side-panel/pages/page-layout/components/record-page/SidePanelRecordPageFieldSettings.tsx
 #: src/modules/views/types/ViewType.ts
 #: src/pages/settings/layout/SettingsLayoutViewDetail.tsx
@@ -20332,12 +19692,6 @@ msgstr "整理工作流"
 msgid "Tim"
 msgstr "Tim"
 
-#. js-lingui-id: LhMjLm
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleTimeColumn.tsx
-msgid "Time"
-msgstr "时间"
-
 #. js-lingui-id: n9nSNJ
 #: src/modules/settings/experience/components/DateTimeSettingsTimeFormatSelect.tsx
 msgid "Time format"
@@ -20345,8 +19699,6 @@ msgstr "时间格式"
 
 #. js-lingui-id: Mz2JN2
 #: src/modules/activities/calendar/components/CalendarEventComposerFields.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/settings/experience/components/DateTimeSettingsTimeZoneSelect.tsx
 #: src/modules/workflow/workflow-steps/workflow-actions/components/WorkflowEditActionCreateCalendarEvent.tsx
 msgid "Time zone"
@@ -20381,7 +19733,6 @@ msgstr "超时"
 
 #. js-lingui-id: 8TMaZI
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminQueueJobsTable.tsx
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 msgid "Timestamp"
 msgstr "时间戳"
 
@@ -20428,7 +19779,6 @@ msgstr "收件人"
 #. js-lingui-id: ecUA8p
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 #: src/modules/object-record/record-calendar/components/RecordCalendarTopBar.tsx
 #: src/modules/settings/admin-panel/health-status/constants/WorkerQueueMetricsSelectOptions.ts
 #: src/utils/date-utils.ts
@@ -20589,13 +19939,6 @@ msgstr "总任务"
 #: src/modules/ai/components/RoutingDebugDisplay.tsx
 msgid "Total time"
 msgstr "总耗时"
-
-#. js-lingui-id: BxecEJ
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-#: src/pages/settings/ai/components/SettingsAiUsageTab.tsx
-msgid "Track AI consumption across your workspace."
-msgstr "在您的工作区中跟踪 AI 消耗。"
 
 #. js-lingui-id: tdtdiH
 #: src/modules/settings/workspace/components/ClickTrackingSwitch.tsx
@@ -21128,11 +20471,6 @@ msgstr "未知发言者"
 msgid "Unknown topic"
 msgstr "未知主题"
 
-#. js-lingui-id: 63niL6
-#: src/modules/log-console/hooks/useLogConsoleMember.ts
-msgid "Unknown user"
-msgstr "未知用户"
-
 #. js-lingui-id: m/o1+r
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesByHealthAccordion.tsx
 msgid "Unknown workspace"
@@ -21233,9 +20571,6 @@ msgstr "不支持的图片格式"
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/ChatReferenceChip.tsx
 #: src/modules/ai/components/internal/AgentChatFilePreview.tsx
-#: src/modules/log-console/components/LogConsoleDetailPanel.tsx
-#: src/modules/log-console/components/LogConsoleMemberChip.tsx
-#: src/modules/log-console/components/LogConsoleRecordCell.tsx
 #: src/modules/mention/components/MentionRecordChip.tsx
 #: src/modules/object-core/components/cells/CoreObjectNameCell.tsx
 #: src/modules/object-record/components/RecordChip.tsx
@@ -21360,7 +20695,6 @@ msgid "updated"
 msgstr "已更新"
 
 #. js-lingui-id: +b7T3G
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
 #: src/modules/settings/components/SettingsDatabaseEventsForm.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/applications/SettingsApplicationConnectionDetail.tsx
@@ -21385,11 +20719,6 @@ msgstr "已更新 {objectLabel}"
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Updating {objectLabel}"
 msgstr "正在更新 {objectLabel}"
-
-#. js-lingui-id: kwkhPe
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade"
-msgstr "升级"
 
 #. js-lingui-id: IEtN5Y
 #: src/modules/settings/admin-panel/health-status/components/SettingsAdminWorkspacesStatusSummaryCard.tsx
@@ -21424,11 +20753,6 @@ msgstr "升级状态已刷新"
 #: src/pages/settings/applications/tabs/SettingsApplicationDetailGeneralTab.tsx
 msgid "Upgrade to {0}"
 msgstr "升级到 {0}"
-
-#. js-lingui-id: bihQKI
-#: src/modules/settings/event-logs/components/SettingsLogs.tsx
-msgid "Upgrade to access audit logs"
-msgstr "升级以访问审计日志"
 
 #. js-lingui-id: q10MiT
 #: src/modules/settings/security/components/SettingsSecuritySettings.tsx
@@ -21497,11 +20821,6 @@ msgstr "上传的内容过大。"
 msgid "Uploading..."
 msgstr "正在上传..."
 
-#. js-lingui-id: +Ueo4g
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Upserted"
-msgstr "已更新或插入"
-
 #. js-lingui-id: PZd7QF
 #: src/modules/ai/constants/crud-tool-operation-verbs.constant.ts
 msgid "Upserted {objectLabel}"
@@ -21543,11 +20862,6 @@ msgstr "嵌入的网址"
 
 #. js-lingui-id: 7FaY4u
 #: src/modules/ai/components/internal/AiChatContextUsageButton.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleUsageEventColumns.tsx
-#: src/modules/settings/usage/components/UsageByUserTableSection.tsx
-#: src/pages/settings/ai/SettingsAI.tsx
 msgid "Usage"
 msgstr "用量"
 
@@ -21555,42 +20869,6 @@ msgstr "用量"
 #: src/pages/settings/applications/components/SettingsApplicationRegistrationGeneralStats.tsx
 msgid "Usage across all non-deleted workspaces on this server"
 msgstr "此服务器上所有未删除工作区的使用情况"
-
-#. js-lingui-id: 21hsGI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage Analytics"
-msgstr "使用分析"
-
-#. js-lingui-id: 7Kq6TI
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics requires ClickHouse. Contact your administrator."
-msgstr "用量分析需要 ClickHouse。请联系您的管理员。"
-
-#. js-lingui-id: XglEba
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage analytics will appear here once you start using credits."
-msgstr "在您开始消耗额度后，这里将显示使用分析。"
-
-#. js-lingui-id: hYXHVl
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by App"
-msgstr "按应用使用情况"
-
-#. js-lingui-id: 7vRxpC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by Type"
-msgstr "按类型使用情况"
-
-#. js-lingui-id: 4C6sMs
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "Usage by User"
-msgstr "按用户使用情况"
-
-#. js-lingui-id: CedRjP
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Usage Events"
-msgstr "使用事件"
 
 #. js-lingui-id: js4Y6w
 #: src/modules/command-menu-item/display/components/SidePanelCommandMenuItemDisplayPage.tsx
@@ -21682,7 +20960,6 @@ msgstr "适用于中间/连接表"
 #: src/modules/settings/accounts/components/SettingsAccountsNewImapSmtpCaldavConnection.tsx
 #: src/modules/settings/admin-panel/chats/components/SettingsAdminChatsTable.tsx
 #: src/modules/settings/billing/constants/UsageLimitSpenderTypeLabels.ts
-#: src/modules/settings/event-logs/utils/getColumnsForEventLogTable.tsx
 #: src/modules/settings/hooks/useSettingsNavigationItems.tsx
 #: src/pages/settings/accounts/SettingsAccounts.tsx
 #: src/pages/settings/accounts/SettingsAccountsCalendars.tsx
@@ -21703,13 +20980,6 @@ msgstr "用户"
 msgid "User Context"
 msgstr "用户上下文"
 
-#. js-lingui-id: GjhOGB
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User ID"
-msgstr "用户 ID"
-
 #. js-lingui-id: tNT8wT
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
 msgid "User Info"
@@ -21727,11 +20997,6 @@ msgstr "用户信息"
 #: src/modules/settings/security/components/SettingsSecurityEditableProfileFields.tsx
 msgid "User is not logged in"
 msgstr "用户未登录"
-
-#. js-lingui-id: UC8MH6
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "User workspace ID"
-msgstr "用户工作区 ID"
 
 #. js-lingui-id: FYgCVU
 #: src/pages/settings/admin-panel/SettingsAdminUserDetail.tsx
@@ -21819,12 +21084,6 @@ msgstr "值设置在服务器环境中，在工作者中可能是不同的值。
 #: src/pages/settings/data-model/SettingsObjectFieldEdit.tsx
 msgid "Values"
 msgstr "值"
-
-#. js-lingui-id: z1s/GQ
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-#: src/modules/log-console/constants/LogConsoleRecordActions.ts
-msgid "Values before deletion"
-msgstr "删除前的值"
 
 #. js-lingui-id: M9lOpp
 #: src/modules/settings/config-variables/components/ConfigVariableEdit.tsx
@@ -21969,11 +21228,6 @@ msgstr "视图"
 #: src/modules/workflow/workflow-steps/components/WorkflowStepFooter.tsx
 msgid "View Agent"
 msgstr ""
-
-#. js-lingui-id: noHthC
-#: src/modules/settings/usage/components/SettingsUsageAnalyticsSection.tsx
-msgid "View AI usage breakdown"
-msgstr "查看 AI 用量明细"
 
 #. js-lingui-id: lFgRxz
 #: src/modules/settings/admin-panel/ai/components/SettingsAdminAI.tsx
@@ -22186,7 +21440,6 @@ msgid "Walkthrough"
 msgstr "演练"
 
 #. js-lingui-id: r6y+jM
-#: src/modules/log-console/constants/LogConsoleLevels.ts
 #: src/modules/ui/feedback/toast/utils/getLocalizedToastProps.ts
 msgid "Warning"
 msgstr "警告"
@@ -22344,11 +21597,6 @@ msgstr "Webhook 调用"
 msgid "Webhook deleted successfully"
 msgstr "Webhook 删除成功"
 
-#. js-lingui-id: 0PSwb2
-#: src/modules/log-console/constants/LogConsoleSources.tsx
-msgid "Webhook ID"
-msgstr "Webhook ID"
-
 #. js-lingui-id: 8bfORM
 #: src/modules/settings/developers/hooks/useWebhookForm.ts
 msgid "Webhook ID is required for deletion"
@@ -22365,7 +21613,6 @@ msgid "Webhook rate limits"
 msgstr "Webhook 速率限制"
 
 #. js-lingui-id: v1kQyJ
-#: src/modules/log-console/constants/LogConsoleSources.tsx
 #: src/modules/settings/billing/constants/UsageLimitResourceTypeLabels.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22679,7 +21926,6 @@ msgstr "工作流"
 #: src/pages/settings/ai/SettingsAgentTurnDetail.tsx
 #: src/pages/settings/ai/SettingsAI.tsx
 #: src/pages/settings/ai/SettingsAiPrompts.tsx
-#: src/pages/settings/ai/SettingsAiUsageUserDetail.tsx
 #: src/pages/settings/ai/SettingsToolDetail.tsx
 #: src/pages/settings/ai/utils/getSettingsAiBreadcrumbLinks.ts
 #: src/pages/settings/api-webhooks/SettingsApiWebhooks.tsx
@@ -22751,11 +21997,6 @@ msgstr "工作区详情"
 msgid "Workspace domain"
 msgstr "工作区域名"
 
-#. js-lingui-id: J2q6WC
-#: src/modules/settings/event-logs/components/EventLogTableSelector.tsx
-msgid "Workspace Events"
-msgstr "工作区事件"
-
 #. js-lingui-id: J22jAC
 #: src/modules/settings/admin-panel/components/SettingsAdminWorkspaceContent.tsx
 msgid "Workspace Info"
@@ -22783,7 +22024,6 @@ msgid "Workspace member"
 msgstr "工作区成员"
 
 #. js-lingui-id: wtxjAY
-#: src/modules/settings/event-logs/components/EventLogFilters.tsx
 #: src/pages/settings/admin-panel/SettingsAdminWorkspaceDetail.tsx
 #: src/pages/settings/members/SettingsWorkspaceMembers.tsx
 msgid "Workspace members"
@@ -22923,7 +22163,6 @@ msgstr "是"
 #. js-lingui-id: y/0uwd
 #: src/modules/ai/utils/groupThreadsByDate.ts
 #: src/modules/localization/utils/formatDateISOStringToRelativeDate.ts
-#: src/modules/log-console/components/LogConsoleTimeRangeDropdown.tsx
 msgid "Yesterday"
 msgstr "昨天"
 

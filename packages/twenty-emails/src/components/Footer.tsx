@@ -37,7 +37,9 @@ export const Footer = ({ i18n }: FooterProps) => {
             <Link
               href={TWENTY_URL}
               value={i18n._('Built on Twenty')}
-              aria-label={i18n._('Visit the website of Twenty, the open-source CRM this product is built on')}
+              aria-label={i18n._(
+                'Visit the website of Twenty, the open-source CRM this product is built on',
+              )}
             />
           </ShadowText>
         </Column>

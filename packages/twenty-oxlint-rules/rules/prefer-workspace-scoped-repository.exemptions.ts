@@ -14,10 +14,6 @@ export const STRUCTURAL_EXEMPTIONS = [
   'ApplicationRegistrationEntity',
 
   'ApplicationRegistrationVariableEntity',
-  'BillingMeterEntity',
-  'BillingPriceEntity',
-  'BillingProductEntity',
-  'BillingSubscriptionItemEntity',
   'SigningKeyEntity',
   'UserEntity',
 ] as const;
@@ -37,5 +33,4 @@ export const WORKSPACE_SCOPED_EXEMPTIONS = [
   'MessageChannelEntity',
   'UserWorkspaceEntity',
   'ConnectedAccountEntity',
-  'WorkspaceSsoIdentityProviderEntity',
 ] as const;
