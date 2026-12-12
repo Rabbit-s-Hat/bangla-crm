@@ -31,7 +31,6 @@ export class CustomDomainManagerService {
   ) {}
 
   async setCustomDomain(workspace: WorkspaceEntity, customDomain: string) {
-
     const existingWorkspace = await this.workspaceRepository.findOne({
       where: { customDomain },
     });

@@ -134,10 +134,7 @@ export class AppModule {
 
     for (const method of MIGRATED_REST_METHODS) {
       consumer
-        .apply(
-          RestCoreMiddleware,
-          WorkspaceAuthContextMiddleware,
-        )
+        .apply(RestCoreMiddleware, WorkspaceAuthContextMiddleware)
         .forRoutes({ path: `${ApiPath.Rest}/*path`, method });
     }
   }

@@ -284,7 +284,6 @@ describe('CallDatabaseEventTriggerJobsJob', () => {
     expect(messageQueueService.bulkAdd).not.toHaveBeenCalled();
   });
 
-
   it('should omit the fields the application role cannot read', async () => {
     cacheData.rolesPermissions = buildRolesPermissions({
       restrictedFields: {
@@ -319,5 +318,4 @@ describe('CallDatabaseEventTriggerJobsJob', () => {
 
     expect(messageQueueService.bulkAdd).not.toHaveBeenCalled();
   });
-
 });

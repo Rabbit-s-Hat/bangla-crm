@@ -7,7 +7,10 @@ import { type RecordUsageInput } from 'src/engine/core-modules/usage/types/recor
 // not ship, so this AGPL recorder that records nothing behaves the same for BanglaCRM customers.
 @Injectable()
 export class UsageRecorderService {
-  async record(_workspaceId: string, _inputs: RecordUsageInput[]): Promise<void> {
+  async record(
+    _workspaceId: string,
+    _inputs: RecordUsageInput[],
+  ): Promise<void> {
     return;
   }
 

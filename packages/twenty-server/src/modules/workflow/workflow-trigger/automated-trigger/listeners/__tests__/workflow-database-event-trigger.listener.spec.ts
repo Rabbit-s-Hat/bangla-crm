@@ -406,7 +406,6 @@ describe('WorkflowDatabaseEventTriggerListener', () => {
       );
     });
 
-
     it('should not trigger workflow for a system object and no resolved role', async () => {
       const systemPayload: WorkspaceEventBatch<ObjectRecordUpdateEvent> = {
         ...mockPayload,

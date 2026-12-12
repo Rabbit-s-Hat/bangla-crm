@@ -28,10 +28,11 @@ export class UpdateRowLevelPermissionPredicateActionHandlerService extends Works
   ): Promise<FlatUpdateRowLevelPermissionPredicateAction> {
     const { action, allFlatEntityMaps } = context;
 
-    const flatRowLevelPermissionPredicate = findFlatEntityByUniversalIdentifierOrThrow({
-      flatEntityMaps: allFlatEntityMaps.flatRowLevelPermissionPredicateMaps,
-      universalIdentifier: action.universalIdentifier,
-    });
+    const flatRowLevelPermissionPredicate =
+      findFlatEntityByUniversalIdentifierOrThrow({
+        flatEntityMaps: allFlatEntityMaps.flatRowLevelPermissionPredicateMaps,
+        universalIdentifier: action.universalIdentifier,
+      });
 
     const update = resolveUniversalUpdateRelationIdentifiersToIds({
       metadataName: 'rowLevelPermissionPredicate',
@@ -53,9 +54,10 @@ export class UpdateRowLevelPermissionPredicateActionHandlerService extends Works
     const { flatAction, queryRunner, workspaceId } = context;
     const { entityId, update } = flatAction;
 
-    const repository = queryRunner.manager.getRepository<RowLevelPermissionPredicateEntity>(
-      RowLevelPermissionPredicateEntity,
-    );
+    const repository =
+      queryRunner.manager.getRepository<RowLevelPermissionPredicateEntity>(
+        RowLevelPermissionPredicateEntity,
+      );
 
     await repository.update({ id: entityId, workspaceId }, update);
   }

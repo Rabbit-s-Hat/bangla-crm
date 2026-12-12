@@ -42,10 +42,13 @@ export class CustomAiProviderAllowanceService {
         .where('userWorkspace.deletedAt IS NULL')
         .getRawOne<{ count: string }>();
 
-      this.isAllowed = Number(result?.count ?? 0) <= CUSTOM_AI_PROVIDER_MAX_USERS;
+      this.isAllowed =
+        Number(result?.count ?? 0) <= CUSTOM_AI_PROVIDER_MAX_USERS;
     } catch (error) {
       // A failed count never disables AI: the previous answer stands.
-      this.logger.warn(`Could not count users for the custom AI provider allowance: ${error}`);
+      this.logger.warn(
+        `Could not count users for the custom AI provider allowance: ${error}`,
+      );
     }
   }
 }

@@ -144,8 +144,7 @@ export const SettingsSecuritySettings = () => {
     <>
       <SettingsRolesQueryEffect />
       <StyledMainContent>
-        <StyledSectionContainer>
-        </StyledSectionContainer>
+        <StyledSectionContainer></StyledSectionContainer>
 
         <Section.Root>
           <StyledContainer>

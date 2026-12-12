@@ -760,7 +760,6 @@ describe('record export lifecycle (integration)', () => {
     await download(recordExport).expect(403);
   });
 
-
   it.each(['export'])(
     'stops generation when %s permission changes between pages',
     async (permission) => {
@@ -805,7 +804,6 @@ describe('record export lifecycle (integration)', () => {
       }
     },
   );
-
 
   it('removes a partial file when generation fails', async () => {
     let partialFilePath: string | undefined;
@@ -861,7 +859,6 @@ describe('record export lifecycle (integration)', () => {
     await waitUntil(async () => !(await fileRowExists(stored)));
     await expect(getExport(stored.id)).rejects.toThrow('Export not found');
   });
-
 
   it.each([false, true])(
     'requires the originating cookie session, revoked: %s',

@@ -744,7 +744,9 @@ export class OnboardingService {
   }
 
   // BanglaCRM has no credits: onboarding rewards are not granted.
-  async creditInstallAppsReward(_params: { workspaceId: string }): Promise<void> {}
+  async creditInstallAppsReward(_params: {
+    workspaceId: string;
+  }): Promise<void> {}
 
   // BanglaCRM has no credits: onboarding rewards are not granted.
   async creditInviteTeamReward(_params: {

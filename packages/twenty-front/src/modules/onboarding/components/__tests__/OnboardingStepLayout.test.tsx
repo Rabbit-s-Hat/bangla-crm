@@ -25,7 +25,6 @@ import {
   mockedUserData,
 } from '~/testing/mock-data/users';
 
-
 jest.mock('@/onboarding/components/OnboardingTransitionOutlet', () => ({
   OnboardingTransitionOutlet: () => null,
 }));

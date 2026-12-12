@@ -32,9 +32,10 @@ export class DeleteRowLevelPermissionPredicateGroupActionHandlerService extends 
   ): Promise<void> {
     const { flatAction, queryRunner, workspaceId } = context;
 
-    const repository = queryRunner.manager.getRepository<RowLevelPermissionPredicateGroupEntity>(
-      RowLevelPermissionPredicateGroupEntity,
-    );
+    const repository =
+      queryRunner.manager.getRepository<RowLevelPermissionPredicateGroupEntity>(
+        RowLevelPermissionPredicateGroupEntity,
+      );
 
     await repository.delete({
       id: flatAction.entityId,

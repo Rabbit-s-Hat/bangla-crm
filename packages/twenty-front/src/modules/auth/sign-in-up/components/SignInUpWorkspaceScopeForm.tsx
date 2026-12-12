@@ -49,7 +49,6 @@ export const SignInUpWorkspaceScopeForm = () => {
           <SignInUpWithMicrosoft action="join-workspace" />
         )}
 
-
         {(providers.google ||
           providers.microsoft ||
           providers.sso.length > 0) &&

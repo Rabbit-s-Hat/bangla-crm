@@ -308,10 +308,7 @@ export class ApprovedAccessDomainService {
     domain: string,
   ) {
     return this.approvedAccessDomainRepositoryUnscoped.find({
-      relations: [
-        'workspace',
-        'workspace.approvedAccessDomains',
-      ],
+      relations: ['workspace', 'workspace.approvedAccessDomains'],
       where: {
         domain,
         isValidated: true,

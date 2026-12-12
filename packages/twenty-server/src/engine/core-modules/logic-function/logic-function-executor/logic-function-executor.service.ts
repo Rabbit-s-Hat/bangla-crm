@@ -156,7 +156,6 @@ export class LogicFunctionExecutorService {
 
     await this.throttleExecution(workspaceId);
 
-
     const envVariables = await this.getExecutionEnvVariables({
       workspaceId,
       flatApplication,

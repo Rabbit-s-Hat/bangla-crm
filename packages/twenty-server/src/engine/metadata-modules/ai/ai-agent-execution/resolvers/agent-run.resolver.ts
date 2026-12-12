@@ -34,10 +34,7 @@ import { AuthGraphqlApiExceptionFilter } from 'src/engine/core-modules/auth/filt
   SettingsPermissionGuard(PermissionFlagType.AI),
 )
 @UseInterceptors(AiGraphqlApiExceptionInterceptor)
-@UseFilters(
-  UsageLimitGraphqlApiExceptionFilter,
-  AuthGraphqlApiExceptionFilter,
-)
+@UseFilters(UsageLimitGraphqlApiExceptionFilter, AuthGraphqlApiExceptionFilter)
 // TODO(@abdulrahmancodes): install ResolverValidationPipe here; without it every
 // class-validator decorator on RunAgentInputDTO is inert. Enabling it rejects the
 // empty assistant turns the Slack app replays, so those callers go first.

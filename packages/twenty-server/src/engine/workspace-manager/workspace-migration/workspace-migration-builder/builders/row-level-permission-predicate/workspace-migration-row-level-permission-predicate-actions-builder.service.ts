@@ -28,7 +28,9 @@ export class WorkspaceMigrationRowLevelPermissionPredicateActionsBuilderService 
     'create'
   > {
     const validationResult =
-      this.flatRowLevelPermissionPredicateValidatorService.validateFlatRowLevelPermissionPredicateCreation(args);
+      this.flatRowLevelPermissionPredicateValidatorService.validateFlatRowLevelPermissionPredicateCreation(
+        args,
+      );
 
     if (validationResult.errors.length > 0) {
       return {
@@ -56,7 +58,9 @@ export class WorkspaceMigrationRowLevelPermissionPredicateActionsBuilderService 
     'delete'
   > {
     const validationResult =
-      this.flatRowLevelPermissionPredicateValidatorService.validateFlatRowLevelPermissionPredicateDeletion(args);
+      this.flatRowLevelPermissionPredicateValidatorService.validateFlatRowLevelPermissionPredicateDeletion(
+        args,
+      );
 
     if (validationResult.errors.length > 0) {
       return {
@@ -84,7 +88,9 @@ export class WorkspaceMigrationRowLevelPermissionPredicateActionsBuilderService 
     'update'
   > {
     const validationResult =
-      this.flatRowLevelPermissionPredicateValidatorService.validateFlatRowLevelPermissionPredicateUpdate(args);
+      this.flatRowLevelPermissionPredicateValidatorService.validateFlatRowLevelPermissionPredicateUpdate(
+        args,
+      );
 
     if (validationResult.errors.length > 0) {
       return {
@@ -95,12 +101,13 @@ export class WorkspaceMigrationRowLevelPermissionPredicateActionsBuilderService 
 
     const { universalIdentifier, flatEntityUpdate } = args;
 
-    const updateRowLevelPermissionPredicateAction: UniversalUpdateRowLevelPermissionPredicateAction = {
-      type: 'update',
-      metadataName: 'rowLevelPermissionPredicate',
-      universalIdentifier,
-      update: flatEntityUpdate,
-    };
+    const updateRowLevelPermissionPredicateAction: UniversalUpdateRowLevelPermissionPredicateAction =
+      {
+        type: 'update',
+        metadataName: 'rowLevelPermissionPredicate',
+        universalIdentifier,
+        update: flatEntityUpdate,
+      };
 
     return {
       status: 'success',

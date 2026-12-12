@@ -5,7 +5,9 @@ import { type FlatObjectMetadata } from 'src/engine/metadata-modules/flat-object
 import { type WorkspaceInternalContext } from 'src/engine/twenty-orm/interfaces/workspace-internal-context.interface';
 
 // No row-level permission rules exist, so written records never need checking
-export const validateRLSPredicatesForRecords = <T extends ObjectLiteral>(_args: {
+export const validateRLSPredicatesForRecords = <
+  T extends ObjectLiteral,
+>(_args: {
   records: T[];
   objectMetadata: FlatObjectMetadata;
   internalContext: WorkspaceInternalContext;

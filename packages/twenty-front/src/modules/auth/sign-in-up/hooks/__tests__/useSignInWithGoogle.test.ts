@@ -23,9 +23,7 @@ describe('useSignInWithGoogle', () => {
     const signInWithGoogleMock = jest.fn();
     const mockUseParams = { workspaceInviteHash: 'testHash' };
 
-    const mockSearchParams = new URLSearchParams(
-      'inviteToken=testToken',
-    );
+    const mockSearchParams = new URLSearchParams('inviteToken=testToken');
 
     (useParams as jest.Mock).mockReturnValue(mockUseParams);
     (useSearchParams as jest.Mock).mockReturnValue([mockSearchParams]);

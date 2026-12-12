@@ -281,7 +281,6 @@ describe('Restricted fields', () => {
         });
     });
 
-
     it('should allow create when user has no restricted update permissions', async () => {
       await upsertFieldPermissions({
         roleId: memberRoleId,
@@ -354,7 +353,6 @@ describe('Restricted fields', () => {
           );
         });
     });
-
 
     it('should allow createMany when user has no restricted update permissions', async () => {
       await upsertFieldPermissions({

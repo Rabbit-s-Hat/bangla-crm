@@ -90,9 +90,7 @@ export const SelectFieldInput = () => {
       defaultOption={selectedOption}
       onFilterChange={setFilteredOptions}
       onClear={
-        fieldDefinition.metadata.isNullable
-          ? handleClearField
-          : undefined
+        fieldDefinition.metadata.isNullable ? handleClearField : undefined
       }
       clearLabel={fieldDefinition.label}
       onAddSelectOption={canAddSelectOption ? addSelectOption : undefined}

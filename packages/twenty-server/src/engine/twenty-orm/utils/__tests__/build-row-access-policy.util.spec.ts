@@ -85,13 +85,15 @@ describe('buildRowAccessPolicy (BanglaCRM readability)', () => {
     expect(build(buildObject('internal', MetadataReadability.SYSTEM))).toEqual({
       kind: 'denied',
     });
-    expect(build(buildObject('app', MetadataReadability.APPLICATION))).toEqual(
-      { kind: 'denied' },
-    );
+    expect(build(buildObject('app', MetadataReadability.APPLICATION))).toEqual({
+      kind: 'denied',
+    });
   });
 
   it('limits PRIVATE objects to records the member created', () => {
-    const policy = build(buildObject('workflowRun', MetadataReadability.PRIVATE));
+    const policy = build(
+      buildObject('workflowRun', MetadataReadability.PRIVATE),
+    );
 
     expect(policy).toEqual({
       kind: 'gated',

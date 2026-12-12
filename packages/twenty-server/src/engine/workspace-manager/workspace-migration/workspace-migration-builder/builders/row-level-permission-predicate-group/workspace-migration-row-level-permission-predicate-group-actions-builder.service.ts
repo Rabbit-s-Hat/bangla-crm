@@ -28,7 +28,9 @@ export class WorkspaceMigrationRowLevelPermissionPredicateGroupActionsBuilderSer
     'create'
   > {
     const validationResult =
-      this.flatRowLevelPermissionPredicateGroupValidatorService.validateFlatRowLevelPermissionPredicateGroupCreation(args);
+      this.flatRowLevelPermissionPredicateGroupValidatorService.validateFlatRowLevelPermissionPredicateGroupCreation(
+        args,
+      );
 
     if (validationResult.errors.length > 0) {
       return {
@@ -56,7 +58,9 @@ export class WorkspaceMigrationRowLevelPermissionPredicateGroupActionsBuilderSer
     'delete'
   > {
     const validationResult =
-      this.flatRowLevelPermissionPredicateGroupValidatorService.validateFlatRowLevelPermissionPredicateGroupDeletion(args);
+      this.flatRowLevelPermissionPredicateGroupValidatorService.validateFlatRowLevelPermissionPredicateGroupDeletion(
+        args,
+      );
 
     if (validationResult.errors.length > 0) {
       return {
@@ -84,7 +88,9 @@ export class WorkspaceMigrationRowLevelPermissionPredicateGroupActionsBuilderSer
     'update'
   > {
     const validationResult =
-      this.flatRowLevelPermissionPredicateGroupValidatorService.validateFlatRowLevelPermissionPredicateGroupUpdate(args);
+      this.flatRowLevelPermissionPredicateGroupValidatorService.validateFlatRowLevelPermissionPredicateGroupUpdate(
+        args,
+      );
 
     if (validationResult.errors.length > 0) {
       return {
@@ -95,12 +101,13 @@ export class WorkspaceMigrationRowLevelPermissionPredicateGroupActionsBuilderSer
 
     const { universalIdentifier, flatEntityUpdate } = args;
 
-    const updateRowLevelPermissionPredicateGroupAction: UniversalUpdateRowLevelPermissionPredicateGroupAction = {
-      type: 'update',
-      metadataName: 'rowLevelPermissionPredicateGroup',
-      universalIdentifier,
-      update: flatEntityUpdate,
-    };
+    const updateRowLevelPermissionPredicateGroupAction: UniversalUpdateRowLevelPermissionPredicateGroupAction =
+      {
+        type: 'update',
+        metadataName: 'rowLevelPermissionPredicateGroup',
+        universalIdentifier,
+        update: flatEntityUpdate,
+      };
 
     return {
       status: 'success',

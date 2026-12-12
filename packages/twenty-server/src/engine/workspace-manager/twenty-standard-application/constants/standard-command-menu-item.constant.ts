@@ -932,7 +932,7 @@ export const STANDARD_COMMAND_MENU_ITEMS = {
       msg({ message: `Share`, context: 'commandMenuItem.shortLabel' }),
     ),
     availabilityType: CommandMenuItemAvailabilityType.RECORD_SELECTION,
-      // BanglaCRM: record sharing is removed (Enterprise-licensed upstream); kept for its universal identifier, never shown
+    // BanglaCRM: record sharing is removed (Enterprise-licensed upstream); kept for its universal identifier, never shown
     conditionalAvailabilityExpression: 'false',
     availabilityObjectMetadataUniversalIdentifier:
       STANDARD_OBJECTS.agentChatThread.universalIdentifier,
@@ -956,7 +956,7 @@ export const STANDARD_COMMAND_MENU_ITEMS = {
       msg({ message: `Share`, context: 'commandMenuItem.shortLabel' }),
     ),
     availabilityType: CommandMenuItemAvailabilityType.RECORD_SELECTION,
-      // BanglaCRM: record sharing is removed (Enterprise-licensed upstream); kept for its universal identifier, never shown
+    // BanglaCRM: record sharing is removed (Enterprise-licensed upstream); kept for its universal identifier, never shown
     conditionalAvailabilityExpression: 'false',
     availabilityObjectMetadataUniversalIdentifier: null,
     frontComponentUniversalIdentifier: null,

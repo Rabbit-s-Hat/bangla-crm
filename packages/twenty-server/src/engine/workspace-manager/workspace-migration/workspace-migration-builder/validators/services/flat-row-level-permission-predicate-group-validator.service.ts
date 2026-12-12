@@ -62,7 +62,8 @@ export class FlatRowLevelPermissionPredicateGroupValidatorService {
   validateFlatRowLevelPermissionPredicateGroupDeletion({
     flatEntityToValidate,
     optimisticFlatEntityMapsAndRelatedFlatEntityMaps: {
-      flatRowLevelPermissionPredicateGroupMaps: optimisticFlatRowLevelPermissionPredicateGroupMaps,
+      flatRowLevelPermissionPredicateGroupMaps:
+        optimisticFlatRowLevelPermissionPredicateGroupMaps,
     },
   }: UniversalFlatEntityValidationArgs<
     typeof ALL_METADATA_NAME.rowLevelPermissionPredicateGroup

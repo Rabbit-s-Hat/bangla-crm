@@ -180,9 +180,7 @@ describe('isRecordMatchingQueryFilter', () => {
       false,
     );
     expect(match({ deletedAt: { is: 'NOT_NULL' } }, deletedRecord)).toBe(true);
-    expect(match({ name: { eq: 'Big Deal' } }, deletedRecord, true)).toBe(
-      true,
-    );
+    expect(match({ name: { eq: 'Big Deal' } }, deletedRecord, true)).toBe(true);
   });
 
   it('matches relation filters on the join column', () => {

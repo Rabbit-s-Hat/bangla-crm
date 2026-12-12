@@ -42,7 +42,6 @@ jest.mock(
   }),
 );
 
-
 const {
   buildRowLevelPermissionRecordFilter,
 } = require('src/engine/twenty-orm/utils/build-row-level-permission-record-filter.util');
@@ -440,7 +439,6 @@ describe('ObjectRecordEventPublisher', () => {
       ).not.toHaveBeenCalled();
     });
 
-
     it('should not publish events when query object name does not match event', async () => {
       const streamDataWithDifferentObject: EventStreamData = {
         ...mockStreamData,
@@ -550,7 +548,6 @@ describe('ObjectRecordEventPublisher', () => {
       });
     });
 
-
     it('publishes a batch without consulting the sharing rollout flag', async () => {
       mockEventStreamService.getStreamsData.mockResolvedValue(
         new Map([
@@ -573,7 +570,6 @@ describe('ObjectRecordEventPublisher', () => {
     });
 
     it('should not publish events when record does not match RLS filter', async () => {
-
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
         queries: {
@@ -608,7 +604,6 @@ describe('ObjectRecordEventPublisher', () => {
     });
 
     it('should publish update events when only the BEFORE state matches the filter (record leaving the view)', async () => {
-
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
         queries: {
@@ -659,9 +654,7 @@ describe('ObjectRecordEventPublisher', () => {
       ).toEqual(['query-1']);
     });
 
-
     it('should not publish update events when neither state matches the filter', async () => {
-
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
         queries: {
@@ -1088,7 +1081,6 @@ describe('ObjectRecordEventPublisher', () => {
         ).not.toHaveBeenCalled();
       });
 
-
       it('should not publish when the application no longer exists', async () => {
         mockApplicationStream({
           flatApplicationMaps: { byId: {}, idByUniversalIdentifier: {} },
@@ -1127,7 +1119,6 @@ describe('ObjectRecordEventPublisher', () => {
         ).not.toHaveBeenCalled();
       });
     });
-
 
     it('should handle multiple events in a batch', async () => {
       const eventBatch: WorkspaceEventBatch<MockObjectRecordEvent> = {
@@ -1329,7 +1320,6 @@ describe('ObjectRecordEventPublisher', () => {
         ).not.toHaveBeenCalled();
       });
     });
-
 
     describe('nested relations enrichment', () => {
       it('should enrich events with nested relations when publishing', async () => {
