@@ -64,9 +64,11 @@ const isAvailable = (
   });
 
 describe('buildChatShareRecordAvailabilityUpdates', () => {
-  it('matches the standard application item', () => {
+  // BanglaCRM hides the Share command (record sharing is Enterprise code, removed), so the
+  // standard item ships with an expression that is never true and the upgrade leaves it alone.
+  it('matches the standard application item, which BanglaCRM hides', () => {
     expect(standardShareRecord).toMatchObject({
-      conditionalAvailabilityExpression: CHAT_OR_RECORD_SHARING_FLAG_EXPRESSION,
+      conditionalAvailabilityExpression: 'false',
       isPinned: true,
     });
     expect(standardShareRecord.availabilityObjectMetadataId).not.toBeNull();
@@ -102,10 +104,10 @@ describe('buildChatShareRecordAvailabilityUpdates', () => {
     const chat = { nameSingular: 'agentChatThread', isSystem: true };
     const recordSharing = { IS_RECORD_LEVEL_SHARING_ENABLED: true };
 
-    it('offers the unpinned item on regular objects once record sharing is enabled', () => {
+    it('never offers the unpinned item, even with the record sharing flag (BanglaCRM)', () => {
       expect(
         isAvailable(shareAnyRecordExpression, recordSharing, company),
-      ).toBe(true);
+      ).toBe(false);
       expect(isAvailable(shareAnyRecordExpression, {}, company)).toBe(false);
     });
 

@@ -26,7 +26,6 @@ import {
 } from 'src/engine/core-modules/app-token/app-token.entity';
 import { ApplicationService } from 'src/engine/core-modules/application/application.service';
 import { FileStorageService } from 'src/engine/core-modules/file-storage/services/file-storage.service';
-import { BillingService } from 'src/engine/core-modules/billing/services/billing.service';
 import {
   AuthException,
   AuthExceptionCode,
@@ -99,7 +98,6 @@ export class SignInUpService {
     private readonly exceptionHandlerService: ExceptionHandlerService,
     private readonly enterprisePlanService: EnterprisePlanService,
     private readonly eventLogEmitterService: EventLogEmitterService,
-    private readonly billingService: BillingService,
     @InjectDataSource()
     private readonly dataSource: DataSource,
   ) {}
@@ -840,14 +838,6 @@ export class SignInUpService {
       void this.eventLogEmitterService
         .createContext({ workspaceId })
         .insertWorkspaceEvent(WORKSPACE_CREATED_EVENT, {});
-
-      if (this.billingService.isBillingEnabled()) {
-        await this.billingService.ensureBillingCustomer({
-          userEmail: email,
-          workspaceId: workspace.id,
-          workspaceDisplayName: workspace.displayName,
-        });
-      }
 
       return { user, workspace };
     } catch (error) {

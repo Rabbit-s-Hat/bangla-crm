@@ -1,4 +1,3 @@
-import { checkoutSession } from 'test/integration/graphql/suites/user-session/utils/checkout-session.util';
 import { currentUserApplicationAuthorizations } from 'test/integration/graphql/suites/user-session/utils/current-user-application-authorizations.util';
 import { generateAppleAdminApplicationTokenPair } from 'test/integration/utils/generate-apple-admin-application-token-pair.util';
 import { currentUserSessions } from 'test/integration/graphql/suites/user-session/utils/current-user-sessions.util';
@@ -22,8 +21,6 @@ import {
 } from 'test/integration/metadata/suites/application/utils/setup-application-with-variable.util';
 import { SystemPermissionFlag } from 'twenty-shared/constants';
 
-import { SubscriptionInterval } from 'src/engine/core-modules/billing/enums/billing-subscription-interval.enum';
-import { AUTH_PRINCIPAL_REFUSED_MESSAGE } from 'src/engine/guards/constants/auth-principal-refused-message.constant';
 import { SEED_APPLE_WORKSPACE_ID } from 'src/engine/workspace-manager/dev-seeder/core/constants/seeder-workspaces.constant';
 import { USER_DATA_SEED_IDS } from 'src/engine/workspace-manager/dev-seeder/core/utils/seed-users.util';
 import { TWO_FACTOR_AUTHENTICATION_METHOD_DATA_SEED_IDS } from 'src/engine/workspace-manager/dev-seeder/core/utils/seed-two-factor-authentication-methods.util';
@@ -369,21 +366,6 @@ describe('User session operations and application access that must keep working'
       } finally {
         await deleteWorkspaceInvitationsByEmail({ email });
       }
-    });
-
-    // Billing is off in the integration environment, so the mutation cannot
-    // complete; what this asserts is that AuthPrincipalGuard is not what
-    // stopped it, leaving checkoutSession on its permission path.
-    it('should reach the checkout session permission path', async () => {
-      const { errors } = await checkoutSession({
-        input: { recurringInterval: SubscriptionInterval.Month },
-        token: workspaceMembersApplicationToken,
-        expectToFail: null,
-      });
-
-      expect((errors ?? []).map(({ message }) => message)).not.toContain(
-        AUTH_PRINCIPAL_REFUSED_MESSAGE,
-      );
     });
   });
 });

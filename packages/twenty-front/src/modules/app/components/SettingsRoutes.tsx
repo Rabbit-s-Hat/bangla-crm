@@ -233,14 +233,6 @@ const SettingsSubdomainPage = lazy(() =>
   })),
 );
 
-const SettingsCustomDomainPage = lazy(() =>
-  import('~/pages/settings/domains/SettingsCustomDomainPage').then(
-    (module) => ({
-      default: module.SettingsCustomDomainPage,
-    }),
-  ),
-);
-
 const SettingsApiWebhooks = lazy(() =>
   import('~/pages/settings/api-webhooks/SettingsApiWebhooks').then(
     (module) => ({
@@ -252,12 +244,6 @@ const SettingsApiWebhooks = lazy(() =>
 const SettingsAI = lazy(() =>
   import('~/pages/settings/ai/SettingsAI').then((module) => ({
     default: module.SettingsAI,
-  })),
-);
-
-const SettingsAiUsageUserDetail = lazy(() =>
-  import('~/pages/settings/ai/SettingsAiUsageUserDetail').then((module) => ({
-    default: module.SettingsAiUsageUserDetail,
   })),
 );
 
@@ -439,50 +425,6 @@ const SettingsAccountsCalendars = lazy(() =>
   ),
 );
 
-const SettingsBilling = lazy(() =>
-  import('~/pages/settings/billing/SettingsBilling').then((module) => ({
-    default: module.SettingsBilling,
-  })),
-);
-
-const SettingsBillingPlans = lazy(() =>
-  import('~/pages/settings/billing/SettingsBillingPlans').then((module) => ({
-    default: module.SettingsBillingPlans,
-  })),
-);
-
-const SettingsUsage = lazy(() =>
-  import('~/pages/settings/billing/SettingsUsage').then((module) => ({
-    default: module.SettingsUsage,
-  })),
-);
-
-const SettingsBillingLimits = lazy(() =>
-  import('~/pages/settings/billing/SettingsBillingLimits').then((module) => ({
-    default: module.SettingsBillingLimits,
-  })),
-);
-
-const SettingsBillingNewLimit = lazy(() =>
-  import('~/pages/settings/billing/SettingsBillingNewLimit').then((module) => ({
-    default: module.SettingsBillingNewLimit,
-  })),
-);
-
-const SettingsBillingLimitEdit = lazy(() =>
-  import('~/pages/settings/billing/SettingsBillingLimitEdit').then(
-    (module) => ({
-      default: module.SettingsBillingLimitEdit,
-    }),
-  ),
-);
-
-const SettingsUsageUserDetail = lazy(() =>
-  import('~/pages/settings/billing/SettingsUsageUserDetail').then((module) => ({
-    default: module.SettingsUsageUserDetail,
-  })),
-);
-
 const SettingsObjects = lazy(() =>
   import('~/pages/settings/data-model/SettingsObjects').then((module) => ({
     default: module.SettingsObjects,
@@ -561,14 +503,6 @@ const SettingsObjectTranslations = lazy(() =>
   ),
 );
 
-const SettingsSecuritySsoIdentifyProvider = lazy(() =>
-  import('~/pages/settings/security/SettingsSecuritySsoIdentifyProvider').then(
-    (module) => ({
-      default: module.SettingsSecuritySsoIdentifyProvider,
-    }),
-  ),
-);
-
 const SettingsSecurityApprovedAccessDomain = lazy(() =>
   import('~/pages/settings/security/SettingsSecurityApprovedAccessDomain').then(
     (module) => ({
@@ -627,30 +561,6 @@ const SettingsAdminConfigVariableDetails = lazy(() =>
   import('~/pages/settings/admin-panel/SettingsAdminConfigVariableDetails').then(
     (module) => ({
       default: module.SettingsAdminConfigVariableDetails,
-    }),
-  ),
-);
-
-const SettingsAdminNewAiProvider = lazy(() =>
-  import('~/pages/settings/admin-panel/SettingsAdminNewAiProvider').then(
-    (module) => ({
-      default: module.SettingsAdminNewAiProvider,
-    }),
-  ),
-);
-
-const SettingsAdminAiProviderDetail = lazy(() =>
-  import('~/pages/settings/admin-panel/SettingsAdminAiProviderDetail').then(
-    (module) => ({
-      default: module.SettingsAdminAiProviderDetail,
-    }),
-  ),
-);
-
-const SettingsAdminNewAiModel = lazy(() =>
-  import('~/pages/settings/admin-panel/SettingsAdminNewAiModel').then(
-    (module) => ({
-      default: module.SettingsAdminNewAiModel,
     }),
   ),
 );
@@ -820,35 +730,9 @@ const createSettingsRouteElements = ({
         path={SettingsPath.Unsubscribe}
         element={<SettingsWorkspaceUnsubscribe />}
       />
-      <Route path={SettingsPath.Billing} element={<SettingsBilling />} />
-      <Route
-        path={SettingsPath.BillingPlans}
-        element={<SettingsBillingPlans />}
-      />
-      <Route path={SettingsPath.Usage} element={<SettingsUsage />} />
-      <Route
-        path={SettingsPath.UsageUserDetail}
-        element={<SettingsUsageUserDetail />}
-      />
-      <Route
-        path={SettingsPath.BillingLimits}
-        element={<SettingsBillingLimits />}
-      />
-      <Route
-        path={SettingsPath.BillingNewLimit}
-        element={<SettingsBillingNewLimit />}
-      />
-      <Route
-        path={SettingsPath.BillingLimitEdit}
-        element={<SettingsBillingLimitEdit />}
-      />
       <Route
         path={SettingsPath.Subdomain}
         element={<SettingsSubdomainPage />}
-      />
-      <Route
-        path={SettingsPath.CustomDomain}
-        element={<SettingsCustomDomainPage />}
       />
       <Route
         path={SettingsPath.ApplicationPublicDomainNew}
@@ -892,10 +776,6 @@ const createSettingsRouteElements = ({
       <Route
         path={SettingsPath.AiSkillDetail}
         element={<SettingsSkillForm mode="edit" />}
-      />
-      <Route
-        path={SettingsPath.AiUsageUserDetail}
-        element={<SettingsAiUsageUserDetail />}
       />
       <Route
         path={SettingsPath.AiToolDetail}
@@ -1161,10 +1041,6 @@ const createSettingsRouteElements = ({
       }
     >
       <Route
-        path={SettingsPath.NewSsoIdentityProvider}
-        element={<SettingsSecuritySsoIdentifyProvider />}
-      />
-      <Route
         path={SettingsPath.NewApprovedAccessDomain}
         element={<SettingsSecurityApprovedAccessDomain />}
       />
@@ -1206,18 +1082,6 @@ const createSettingsRouteElements = ({
         <Route
           path={SettingsPath.AdminPanelConfigVariableDetails}
           element={<SettingsAdminConfigVariableDetails />}
-        />
-        <Route
-          path={SettingsPath.AdminPanelNewAiProvider}
-          element={<SettingsAdminNewAiProvider />}
-        />
-        <Route
-          path={SettingsPath.AdminPanelNewAiModel}
-          element={<SettingsAdminNewAiModel />}
-        />
-        <Route
-          path={SettingsPath.AdminPanelAiProviderDetail}
-          element={<SettingsAdminAiProviderDetail />}
         />
         <Route
           path={SettingsPath.AdminPanelUserDetail}

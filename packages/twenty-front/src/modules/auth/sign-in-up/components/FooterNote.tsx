@@ -77,11 +77,7 @@ export const FooterNote = ({
     return (
       <StyledCopyContainer>
         <Trans>By using {PRODUCT_NAME}, you agree to the</Trans>{' '}
-        <a
-          href={PRODUCT_TERMS_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <a href={PRODUCT_TERMS_URL} target="_blank" rel="noopener noreferrer">
           <Trans>Terms of Service</Trans>
         </a>{' '}
         <Trans>and</Trans>{' '}
@@ -117,19 +113,11 @@ export const FooterNote = ({
           <StyledSeparator>•</StyledSeparator>
         </>
       )}
-      <a
-        href={PRODUCT_PRIVACY_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+      <a href={PRODUCT_PRIVACY_URL} target="_blank" rel="noopener noreferrer">
         <Trans>Privacy Policy</Trans>
       </a>
       <StyledSeparator>•</StyledSeparator>
-      <a
-        href={PRODUCT_TERMS_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+      <a href={PRODUCT_TERMS_URL} target="_blank" rel="noopener noreferrer">
         <Trans>Terms of Service</Trans>
       </a>
     </StyledLinksContainer>

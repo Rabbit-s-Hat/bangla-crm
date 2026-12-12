@@ -2023,6 +2023,16 @@ export class ConfigVariables {
   @ConfigVariablesMetadata({
     group: ConfigVariablesGroup.LLM,
     isSensitive: true,
+    description:
+      'API key for OpenRouter (openrouter.ai): one key gives access to models from many providers',
+    type: ConfigVariableType.STRING,
+  })
+  @IsOptional()
+  OPENROUTER_API_KEY?: string;
+
+  @ConfigVariablesMetadata({
+    group: ConfigVariablesGroup.LLM,
+    isSensitive: true,
     description: 'API key for TypeSafe AI classification models (Jev)',
     type: ConfigVariableType.STRING,
   })

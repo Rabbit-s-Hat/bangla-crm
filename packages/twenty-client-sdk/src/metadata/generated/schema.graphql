@@ -1,10 +1,3 @@
-interface BillingProductDTO {
-  name: String!
-  description: String!
-  images: [String!]
-  metadata: BillingProductMetadata!
-}
-
 type ApiKey {
   id: UUID!
   name: String!
@@ -893,11 +886,7 @@ type Workspace {
   aiAdditionalInstructions: String
   workspaceCustomApplication: Application
   featureFlags: [FeatureFlag!]
-  billingSubscriptions: [BillingSubscription!]!
   installedApplications: [Application!]!
-  currentBillingSubscription: BillingSubscription
-  billingCustomer: BillingCustomer
-  billingEntitlements: [BillingEntitlement!]!
   hasValidSignedEnterpriseKey: Boolean!
   hasValidEnterpriseValidityToken: Boolean!
   workspaceUrls: WorkspaceUrls!
@@ -992,128 +981,6 @@ type ApplicationRegistration {
   isConfigured: Boolean!
   logoUrl: String
   galleryImagesUrls: [String!]!
-}
-
-type BillingSubscriptionSchedulePhaseItem {
-  price: String!
-  quantity: Float
-}
-
-type BillingSubscriptionSchedulePhase {
-  start_date: Float!
-  end_date: Float!
-  items: [BillingSubscriptionSchedulePhaseItem!]!
-}
-
-type BillingProductMetadata {
-  planKey: BillingPlanKey!
-  priceUsageBased: BillingUsageType!
-  productKey: BillingProductKey!
-  isLegacy: String
-}
-
-"""The different billing plans available"""
-enum BillingPlanKey {
-  PRO
-  ENTERPRISE
-}
-
-enum BillingUsageType {
-  METERED
-  LICENSED
-}
-
-"""The different billing products available"""
-enum BillingProductKey {
-  BASE_PRODUCT
-  RESOURCE_CREDIT
-}
-
-type BillingPriceLicensed {
-  recurringInterval: SubscriptionInterval!
-  unitAmount: Float!
-  stripePriceId: String!
-  priceUsageType: BillingUsageType!
-  creditAmount: Float
-  isSellable: Boolean!
-}
-
-enum SubscriptionInterval {
-  Month
-  Year
-}
-
-type BillingPriceTier {
-  upTo: Float
-  flatAmount: Float
-  unitAmount: Float
-}
-
-type BillingPriceMetered {
-  tiers: [BillingPriceTier!]!
-  recurringInterval: SubscriptionInterval!
-  stripePriceId: String!
-  priceUsageType: BillingUsageType!
-}
-
-type BillingProduct {
-  name: String!
-  description: String!
-  images: [String!]
-  metadata: BillingProductMetadata!
-}
-
-type BillingLicensedProduct implements BillingProductDTO {
-  name: String!
-  description: String!
-  images: [String!]
-  metadata: BillingProductMetadata!
-  prices: [BillingPriceLicensed!]
-}
-
-type BillingMeteredProduct implements BillingProductDTO {
-  name: String!
-  description: String!
-  images: [String!]
-  metadata: BillingProductMetadata!
-  prices: [BillingPriceMetered!]
-}
-
-type BillingSubscriptionItem {
-  id: UUID!
-  hasReachedCurrentPeriodCap: Boolean!
-  quantity: Float
-  stripePriceId: String!
-  unitAmount: Float
-  creditAmount: Float
-  billingProduct: BillingProductDTO!
-}
-
-type BillingSubscription {
-  id: UUID!
-  status: SubscriptionStatus!
-  interval: SubscriptionInterval
-  billingSubscriptionItems: [BillingSubscriptionItem!]
-  currentPeriodEnd: DateTime
-  metadata: JSON!
-  phases: [BillingSubscriptionSchedulePhase!]!
-  cancelAt: DateTime
-}
-
-enum SubscriptionStatus {
-  Active
-  Canceled
-  Incomplete
-  IncompleteExpired
-  PastDue
-  Paused
-  Trialing
-  Unpaid
-}
-
-type BillingCustomer {
-  id: UUID!
-  hasPaymentMethod: Boolean
 }
 
 type SdkClientChecksums {
@@ -1612,22 +1479,6 @@ enum LogicFunctionExecutionStatus {
   ERROR
 }
 
-type EnterpriseLicenseInfoDTO {
-  isValid: Boolean!
-  licensee: String
-  expiresAt: DateTime
-  subscriptionId: String
-}
-
-type EnterpriseSubscriptionStatusDTO {
-  status: String!
-  licensee: String
-  expiresAt: DateTime
-  cancelAt: DateTime
-  currentPeriodEnd: DateTime
-  isCancellationScheduled: Boolean!
-}
-
 type UsageQuotaDefinition {
   resourceType: UsageResourceType!
   limitKind: String!
@@ -1892,87 +1743,6 @@ type UserSession {
   lastActiveAt: DateTime!
   expiresAt: DateTime!
   isCurrent: Boolean!
-}
-
-type BillingEndTrialPeriod {
-  """Updated subscription status"""
-  status: SubscriptionStatus
-
-  """Boolean that confirms if a payment method was found"""
-  hasPaymentMethod: Boolean!
-
-  """
-  Billing portal URL for payment method update (returned when no payment method exists)
-  """
-  billingPortalUrl: String
-
-  """Updated current billing subscription"""
-  currentBillingSubscription: BillingSubscription
-
-  """All billing subscriptions"""
-  billingSubscriptions: [BillingSubscription!]
-}
-
-type BillingResourceCreditUsage {
-  productKey: BillingProductKey!
-  periodStart: DateTime!
-  periodEnd: DateTime!
-  usedCredits: Float!
-  grantedCredits: Float!
-  rolloverCredits: Float!
-  totalGrantedCredits: Float!
-  unitPriceCents: Float!
-}
-
-type BillingPlan {
-  planKey: BillingPlanKey!
-  baseProducts: [BillingLicensedProduct!]!
-  resourceCreditProducts: [BillingLicensedProduct!]!
-  meteredProducts: [BillingMeteredProduct!]!
-}
-
-type BillingPaymentIntent {
-  clientSecret: String!
-  paymentIntentType: String!
-}
-
-type BillingSession {
-  url: String
-}
-
-type BillingUpdate {
-  """Current billing subscription"""
-  currentBillingSubscription: BillingSubscription!
-
-  """All billing subscriptions"""
-  billingSubscriptions: [BillingSubscription!]!
-}
-
-type UsageBreakdownItem {
-  key: String!
-  label: String
-  creditsUsed: Float!
-}
-
-type UsageTimeSeries {
-  date: String!
-  creditsUsed: Float!
-}
-
-type UsageUserDaily {
-  userWorkspaceId: String!
-  dailyUsage: [UsageTimeSeries!]!
-}
-
-type UsageAnalytics {
-  usageByUser: [UsageBreakdownItem!]!
-  usageByOperationType: [UsageBreakdownItem!]!
-  usageByApplication: [UsageBreakdownItem!]!
-  usageByModel: [UsageBreakdownItem!]!
-  timeSeries: [UsageTimeSeries!]!
-  periodStart: DateTime!
-  periodEnd: DateTime!
-  userDailyUsage: UsageUserDaily
 }
 
 type ApprovedAccessDomain {
@@ -2387,40 +2157,6 @@ type ResendEmailVerificationToken {
   success: Boolean!
 }
 
-type DeleteSso {
-  identityProviderId: UUID!
-}
-
-type EditSso {
-  id: UUID!
-  type: IdentityProviderType!
-  issuer: String!
-  name: String!
-  status: SSOIdentityProviderStatus!
-}
-
-type WorkspaceNameAndId {
-  displayName: String
-  id: UUID!
-}
-
-type FindAvailableSSOIDP {
-  type: IdentityProviderType!
-  id: UUID!
-  issuer: String!
-  name: String!
-  status: SSOIdentityProviderStatus!
-  workspace: WorkspaceNameAndId!
-}
-
-type SetupSso {
-  id: UUID!
-  type: IdentityProviderType!
-  issuer: String!
-  name: String!
-  status: SSOIdentityProviderStatus!
-}
-
 type SSOConnection {
   type: IdentityProviderType!
   id: UUID!
@@ -2765,20 +2501,6 @@ type SearchField {
   updatedAt: DateTime!
 }
 
-type BillingEntitlement {
-  key: BillingEntitlementKey!
-  value: Boolean!
-}
-
-enum BillingEntitlementKey {
-  SSO
-  CUSTOM_DOMAIN
-  RLS
-  RECORD_SHARING
-  AUDIT_LOGS
-  USAGE_LIMIT
-}
-
 type DomainRecord {
   validationType: String!
   type: String!
@@ -2836,12 +2558,6 @@ type AvailableWorkspacesAndAccessTokens {
 type EmailPasswordResetLink {
   """Boolean that confirms query was dispatched"""
   success: Boolean!
-}
-
-type GetAuthorizationUrlForSSO {
-  authorizationURL: String!
-  type: String!
-  id: UUID!
 }
 
 type InvalidatePassword {
@@ -3526,32 +3242,6 @@ type SendEmailOutput {
   messageThreadId: String
 }
 
-type Analytics {
-  """Boolean that confirms query was dispatched"""
-  success: Boolean!
-}
-
-type EventLogRecord {
-  event: String!
-  timestamp: DateTime!
-  userId: String
-  properties: JSON
-  recordId: String
-  objectMetadataId: String
-  isCustom: Boolean
-}
-
-type EventLogPageInfo {
-  endCursor: String
-  hasNextPage: Boolean!
-}
-
-type EventLogQueryResult {
-  records: [EventLogRecord!]!
-  totalCount: Int!
-  pageInfo: EventLogPageInfo!
-}
-
 type RecordExport {
   id: UUID!
   filename: String!
@@ -3832,9 +3522,6 @@ type Query {
   recordSharing(target: RecordSharingTargetInput!): RecordSharingDTO!
   navigationMenuItems: [NavigationMenuItem!]!
   navigationMenuItem(id: UUID!): NavigationMenuItem
-  enterprisePortalSession(returnUrlPath: String): String
-  enterpriseCheckoutSession(billingInterval: String): String
-  enterpriseSubscriptionStatus: EnterpriseSubscriptionStatusDTO
   applicationSdkClientChecksums(applicationId: UUID!): SdkClientChecksums
   isApplicationStopped(applicationUniversalIdentifier: String!): Boolean!
   usageLimits: [UsageLimit!]!
@@ -3883,10 +3570,6 @@ type Query {
   frontComponent(id: UUID!): FrontComponent
   getInviteSuggestions: [InviteSuggestion!]!
   applicationConnectionProviders(applicationId: UUID!): [ApplicationConnectionProvider!]!
-  getUsageAnalytics(input: UsageAnalyticsInput): UsageAnalytics!
-  billingPortalSession(returnUrlPath: String, forPaymentMethodUpdate: Boolean): BillingSession!
-  listPlans: [BillingPlan!]!
-  getResourceCreditUsage: [BillingResourceCreditUsage!]!
   findWorkspaceInvitations: [WorkspaceInvitation!]!
   getApprovedAccessDomains: [ApprovedAccessDomain!]!
   getRoles: [Role!]!
@@ -3961,6 +3644,9 @@ type Query {
   timelineActivityTypes: [TimelineActivityType!]!
   metadataTranslations(input: MetadataTranslationsInput!): [MetadataTranslation!]!
   recordPermissions(targets: [RecordPermissionsTargetInput!]!): [RecordPermissionsResult!]!
+  pieChartData(input: PieChartDataInput!): PieChartData!
+  lineChartData(input: LineChartDataInput!): LineChartData!
+  barChartData(input: BarChartDataInput!): BarChartData!
   checkUserExists(email: String!, captchaToken: String): CheckUserExist!
   checkWorkspaceInviteHashIsValid(inviteHash: String!): WorkspaceInviteHashValid!
   findWorkspaceFromInviteHash(inviteHash: String!): Workspace!
@@ -3968,11 +3654,6 @@ type Query {
   getWorkspaceCreationDefaults: WorkspaceCreationDefaultsDTO!
   validatePasswordResetToken(passwordResetToken: String!): ValidatePasswordResetToken!
   currentUser: User!
-  getSSOIdentityProviders: [FindAvailableSSOIDP!]!
-  eventLogs(input: EventLogQueryInput!): EventLogQueryResult!
-  pieChartData(input: PieChartDataInput!): PieChartData!
-  lineChartData(input: LineChartDataInput!): LineChartData!
-  barChartData(input: BarChartDataInput!): BarChartData!
   callRecordingIdForCalendarEvent(calendarEventId: UUID!): UUID
   getConnectedImapSmtpCaldavAccount(id: UUID!): ConnectedImapSmtpCaldavAccount!
   getAutoCompleteAddress(address: String!, token: String!, country: String, isFieldCity: Boolean): [AutocompleteResult!]!
@@ -4021,13 +3702,6 @@ input LogicFunctionIdInput {
   id: ID!
 }
 
-input UsageAnalyticsInput {
-  periodStart: DateTime
-  periodEnd: DateTime
-  userWorkspaceId: String
-  operationTypes: [UsageOperationType!]
-}
-
 input GetApiKeyInput {
   id: UUID!
 }
@@ -4066,46 +3740,6 @@ input RecordPermissionsTargetInput {
   recordId: UUID!
 }
 
-input EventLogQueryInput {
-  table: EventLogTable!
-  filters: EventLogFiltersInput
-  first: Int = 100
-  after: String
-}
-
-enum EventLogTable {
-  WORKSPACE_EVENT
-  PAGEVIEW
-  OBJECT_EVENT
-  USAGE_EVENT
-  APPLICATION_LOG
-}
-
-input EventLogFiltersInput {
-  eventType: String
-  userWorkspaceId: String
-  dateRange: EventLogDateRangeInput
-  recordId: String
-  objectMetadataId: String
-  fieldFilters: [EventLogFieldFilterInput!]
-}
-
-input EventLogDateRangeInput {
-  start: DateTime
-  end: DateTime
-}
-
-input EventLogFieldFilterInput {
-  field: String!
-  operand: EventLogFilterOperand!
-  values: [String!]!
-}
-
-enum EventLogFilterOperand {
-  IS
-  IS_NOT
-}
-
 input PieChartDataInput {
   objectMetadataId: UUID!
   configuration: JSON!
@@ -4133,9 +3767,6 @@ type Mutation {
   deleteNavigationMenuItem(id: UUID!): NavigationMenuItem!
   createFileUpload(filename: String!, size: Float!, fileFolder: FileFolder!, fieldMetadataId: String, fieldMetadataUniversalIdentifier: String): FileUploadTarget!
   completeFileUpload(fileId: String!): FileWithSignedUrl!
-  refreshEnterpriseValidityToken: Boolean!
-  releaseEnterpriseServerBinding: EnterpriseLicenseInfoDTO!
-  setEnterpriseKey(enterpriseKey: String!): EnterpriseLicenseInfoDTO!
   uploadWorkspaceLogo(file: Upload!): FileWithSignedUrl! @deprecated(reason: "Use createFileUpload with the CorePicture folder and completeWorkspaceLogoUpload, which send the logo straight to file storage.")
   uploadWorkspaceMemberProfilePicture(file: Upload!): FileWithSignedUrl! @deprecated(reason: "Use createFileUpload with the CorePicture folder and completeWorkspaceMemberProfilePictureUpload, which send the picture straight to file storage.")
   completeWorkspaceLogoUpload(fileId: String!): FileWithSignedUrl!
@@ -4209,16 +3840,6 @@ type Mutation {
   completeBookCallOnboardingStep(hasBookedCall: Boolean! = false, isAutoSkipped: Boolean! = false): OnboardingStepSuccess!
   triggerInstallAppsOnboardingStep(universalIdentifiers: [String!]!, isAutoSkipped: Boolean! = false): OnboardingStepSuccess!
   goBackToPreviousOnboardingStep: OnboardingStepNavigation!
-  checkoutSession(recurringInterval: SubscriptionInterval!, plan: BillingPlanKey! = PRO, requirePaymentMethod: Boolean! = true, successUrlPath: String): BillingSession!
-  createSubscriptionPaymentIntent(recurringInterval: SubscriptionInterval!, plan: BillingPlanKey! = PRO, requirePaymentMethod: Boolean! = true, successUrlPath: String, idempotencyKey: String!): BillingPaymentIntent!
-  createBillingPaymentMethodSetupIntent: BillingPaymentIntent!
-  switchSubscriptionInterval: BillingUpdate!
-  switchBillingPlan: BillingUpdate!
-  cancelSwitchBillingPlan: BillingUpdate!
-  cancelSwitchBillingInterval: BillingUpdate!
-  setResourceCreditSubscriptionPrice(priceId: String!): BillingUpdate!
-  endSubscriptionTrialPeriod: BillingEndTrialPeriod!
-  cancelSwitchResourceCreditPrice: BillingUpdate!
   deleteWorkspaceInvitation(appTokenId: String!): String!
   resendWorkspaceInvitation(appTokenId: String!): SendInvitations!
   sendInvitations(emails: [String!]!, roleId: UUID): SendInvitations!
@@ -4330,7 +3951,7 @@ type Mutation {
   deleteValidationRule(id: UUID!): ValidationRule!
   updateTimelineActivityType(input: UpdateTimelineActivityTypeInput!): TimelineActivityType!
   resetTimelineActivityType(id: UUID!): TimelineActivityType!
-  getAuthorizationUrlForSSO(input: GetAuthorizationUrlForSSOInput!): GetAuthorizationUrlForSSO!
+  duplicateDashboard(id: UUID!): DuplicatedDashboard!
   getLoginTokenFromCredentials(email: String!, password: String!, captchaToken: String, locale: String, verifyEmailRedirectPath: String, origin: String!): LoginToken!
   signIn(email: String!, password: String!, captchaToken: String, locale: String, verifyEmailRedirectPath: String): AvailableWorkspacesAndAccessTokens!
   verifyEmailAndGetLoginToken(emailVerificationToken: String!, email: String!, captchaToken: String, origin: String!): VerifyEmailAndGetLoginToken!
@@ -4361,13 +3982,6 @@ type Mutation {
   updateWorkspaceMemberSettings(input: UpdateWorkspaceMemberSettingsInput!): Boolean!
   updateUserEmail(newEmail: String!, verifyEmailRedirectPath: String): Boolean!
   resendEmailVerificationToken(email: String!, origin: String!): ResendEmailVerificationToken!
-  createOIDCIdentityProvider(input: SetupOIDCSsoInput!): SetupSso!
-  createSAMLIdentityProvider(input: SetupSAMLSsoInput!): SetupSso!
-  deleteSSOIdentityProvider(input: DeleteSsoInput!): DeleteSso!
-  editSSOIdentityProvider(input: EditSsoInput!): EditSso!
-  createObjectEvent(event: String!, recordId: UUID!, objectMetadataId: UUID!, properties: JSON): Analytics!
-  trackAnalytics(type: AnalyticsType!, name: String, event: String, properties: JSON): Analytics!
-  duplicateDashboard(id: UUID!): DuplicatedDashboard!
   impersonate(userId: UUID!, workspaceId: UUID!): Impersonate!
   stopImpersonation: StopImpersonation!
   createCalendarEvent(input: CreateCalendarEventInput!): CreateCalendarEventOutput!
@@ -5659,11 +5273,6 @@ input UpdateTimelineActivityTypeInput {
   translations: [MetadataTranslationOverrideInput!]
 }
 
-input GetAuthorizationUrlForSSOInput {
-  identityProviderId: UUID!
-  workspaceInviteHash: String
-}
-
 input SignUpInNewWorkspaceInput {
   displayName: String
   subdomain: String
@@ -5672,36 +5281,6 @@ input SignUpInNewWorkspaceInput {
 input UpdateWorkspaceMemberSettingsInput {
   workspaceMemberId: UUID!
   update: JSON!
-}
-
-input SetupOIDCSsoInput {
-  name: String!
-  issuer: String!
-  clientID: String!
-  clientSecret: String!
-}
-
-input SetupSAMLSsoInput {
-  name: String!
-  issuer: String!
-  id: UUID!
-  ssoURL: String!
-  certificate: String!
-  fingerprint: String
-}
-
-input DeleteSsoInput {
-  identityProviderId: UUID!
-}
-
-input EditSsoInput {
-  id: UUID!
-  status: SSOIdentityProviderStatus!
-}
-
-enum AnalyticsType {
-  PAGEVIEW
-  TRACK
 }
 
 input CreateCalendarEventInput {
@@ -5766,7 +5345,6 @@ type Subscription {
   onEventSubscription(eventStreamId: String!): EventSubscription
   logicFunctionLogs(input: LogicFunctionLogsInput!): LogicFunctionLogs!
   onAgentChatEvent(threadId: UUID!): AgentChatEvent!
-  eventLogsLive(table: EventLogTable!, fieldFilters: [EventLogFieldFilterInput!]): [EventLogRecord!]
   exportRecords(input: CreateRecordExportInput!): RecordExport!
 }
 

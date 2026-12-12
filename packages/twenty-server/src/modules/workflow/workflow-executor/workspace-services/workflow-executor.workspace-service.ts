@@ -1,7 +1,6 @@
 import { WorkflowCoreSyncService } from 'src/engine/core-modules/workflow/services/workflow-core-sync.service';
 import { Injectable } from '@nestjs/common';
 
-import { FeatureFlagKey } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 import {
   getWorkflowRunContext,
@@ -16,9 +15,7 @@ import {
   WorkflowStepExecutorException,
   WorkflowStepExecutorExceptionCode,
 } from 'src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception';
-import { BillingUsageService } from 'src/engine/core-modules/billing/services/billing-usage.service';
 import { UsageLimitQuotaService } from 'src/engine/core-modules/usage-limit/services/usage-limit-quota.service';
-import { isUsageRefusedError } from 'src/engine/core-modules/billing/utils/is-usage-refused-error.util';
 import { ExceptionHandlerService } from 'src/engine/core-modules/exception-handler/exception-handler.service';
 import { FeatureFlagService } from 'src/engine/core-modules/feature-flag/services/feature-flag.service';
 import { InjectMessageQueue } from 'src/engine/core-modules/message-queue/decorators/message-queue.decorator';
@@ -73,7 +70,6 @@ export class WorkflowExecutorWorkspaceService {
     private readonly workflowActionFactory: WorkflowActionFactory,
     private readonly usageRecorderService: UsageRecorderService,
     private readonly workflowRunWorkspaceService: WorkflowRunWorkspaceService,
-    private readonly billingUsageService: BillingUsageService,
     private readonly usageLimitQuotaService: UsageLimitQuotaService,
     private readonly featureFlagService: FeatureFlagService,
     private readonly exceptionHandlerService: ExceptionHandlerService,
@@ -408,45 +404,6 @@ export class WorkflowExecutorWorkspaceService {
     }
   }
 
-  private async getNodeRunRefusal({
-    workspaceId,
-    billingSpenders,
-  }: {
-    workspaceId: string;
-    billingSpenders: WorkflowBillingSpenders;
-  }): Promise<WorkflowActionOutput | undefined> {
-    const isExecutionQuotaEnabled =
-      await this.featureFlagService.isFeatureEnabled(
-        FeatureFlagKey.IS_EXECUTION_QUOTA_ENABLED,
-        workspaceId,
-      );
-
-    if (!isExecutionQuotaEnabled) {
-      return undefined;
-    }
-
-    try {
-      await this.billingUsageService.assertUsageAllowed({
-        workspaceId,
-        resourceType: UsageResourceType.WORKFLOW,
-        operationType: UsageOperationType.WORKFLOW_EXECUTION,
-        spenders: billingSpenders,
-      });
-
-      return undefined;
-    } catch (error) {
-      if (!isUsageRefusedError(error)) {
-        throw error;
-      }
-
-      return {
-        error: error.message,
-        isUserError: true,
-        isUsageRefused: true,
-      };
-    }
-  }
-
   private async sendWorkflowNodeRunEvent(
     workspaceId: string,
     billingSpenders: WorkflowBillingSpenders,
@@ -577,14 +534,6 @@ export class WorkflowExecutorWorkspaceService {
       await this.assertActionTypeEnabled({ type: step.type, workspaceId });
 
       // A resumed step's quota was checked when it first ran and paused.
-      const nodeRunRefusal = isDefined(resumedThreadId)
-        ? undefined
-        : await this.getNodeRunRefusal({ workspaceId, billingSpenders });
-
-      if (isDefined(nodeRunRefusal)) {
-        return nodeRunRefusal;
-      }
-
       return await workflowAction.execute({
         currentStepId: stepId,
         steps,

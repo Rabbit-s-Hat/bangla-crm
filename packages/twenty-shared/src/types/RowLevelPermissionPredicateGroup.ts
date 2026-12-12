@@ -1,12 +1,11 @@
-/* @license Enterprise */
-
 import { type RowLevelPermissionPredicateGroupLogicalOperator } from '@/types/RowLevelPermissionPredicateGroupLogicalOperator';
 
+// Mirrors the core."rowLevelPermissionPredicateGroup" table
 export type RowLevelPermissionPredicateGroup = {
   id: string;
-  logicalOperator: RowLevelPermissionPredicateGroupLogicalOperator;
+  roleId: string;
   objectMetadataId: string;
+  logicalOperator: RowLevelPermissionPredicateGroupLogicalOperator;
   parentRowLevelPermissionPredicateGroupId: string | null;
   positionInRowLevelPermissionPredicateGroup: number | null;
-  roleId: string;
 };

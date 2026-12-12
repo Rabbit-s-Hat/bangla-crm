@@ -19,10 +19,6 @@ import { ApplicationModule } from 'src/engine/core-modules/application/applicati
 import { PreInstalledAppsModule } from 'src/engine/core-modules/application/pre-installed-apps/pre-installed-apps.module';
 import { ApprovedAccessDomainModule } from 'src/engine/core-modules/approved-access-domain/approved-access-domain.module';
 import { AuthModule } from 'src/engine/core-modules/auth/auth.module';
-import { BillingWebhookModule } from 'src/engine/core-modules/billing-webhook/billing-webhook.module';
-import { AppBillingModule } from 'src/engine/core-modules/billing/app-billing/app-billing.module';
-import { BillingModule } from 'src/engine/core-modules/billing/billing.module';
-import { BillingGraphqlApiExceptionFilter } from 'src/engine/core-modules/billing/filters/billing-graphql-api-exception.filter';
 import { PermissionsGraphqlApiExceptionFilter } from 'src/engine/metadata-modules/permissions/utils/permissions-graphql-api-exception.filter';
 import { CacheStorageModule } from 'src/engine/core-modules/cache-storage/cache-storage.module';
 import { TimelineCalendarEventModule } from 'src/engine/core-modules/calendar/timeline-calendar-event.module';
@@ -59,7 +55,6 @@ import { PublicDomainModule } from 'src/engine/core-modules/public-domain/public
 import { RedisClientModule } from 'src/engine/core-modules/redis-client/redis-client.module';
 import { RedisClientService } from 'src/engine/core-modules/redis-client/redis-client.service';
 import { SearchModule } from 'src/engine/core-modules/search/search.module';
-import { WorkspaceSsoModule } from 'src/engine/core-modules/sso/sso.module';
 import { WellKnownModule } from 'src/engine/core-modules/well-known/well-known.module';
 import { TelemetryModule } from 'src/engine/core-modules/telemetry/telemetry.module';
 import { TwentyConfigModule } from 'src/engine/core-modules/twenty-config/twenty-config.module';
@@ -86,7 +81,6 @@ import { DashboardModule } from 'src/modules/dashboard/dashboard.module';
 import { AiToolCallAnswerModule } from 'src/engine/metadata-modules/ai/ai-tool-call-answer/ai-tool-call-answer.module';
 import { SendEmailModule } from 'src/modules/messaging/message-outbound-manager/send-email.module';
 import { ClientConfigModule } from './client-config/client-config.module';
-import { EventLogsViewerModule } from './event-logs/event-logs-viewer.module';
 import { FileApiModule } from './file/file-api.module';
 
 @Module({
@@ -95,8 +89,6 @@ import { FileApiModule } from './file/file-api.module';
     TwentyConfigModule.forRoot(),
     HealthModule,
     AuthModule,
-    BillingModule,
-    BillingWebhookModule,
     MessagingWebhooksModule,
     ConnectedAccountSyncWebhooksModule,
     UsageModule,
@@ -121,7 +113,6 @@ import { FileApiModule } from './file/file-api.module';
     UserModule,
     WorkspaceModule,
     WorkspaceInvitationModule,
-    WorkspaceSsoModule,
     ApprovedAccessDomainModule,
     EmailingDomainModule,
     EmailingModule,
@@ -183,22 +174,15 @@ import { FileApiModule } from './file/file-api.module';
     TrashCleanupModule,
     CodeInterpreterSessionCleanupModule,
     DashboardModule,
-    EventLogsViewerModule,
     PreInstalledAppsModule,
-    AppBillingModule,
   ],
   providers: [
-    {
-      provide: APP_FILTER,
-      useClass: BillingGraphqlApiExceptionFilter,
-    },
     {
       provide: APP_FILTER,
       useClass: PermissionsGraphqlApiExceptionFilter,
     },
   ],
   exports: [
-    EventLogsViewerModule,
     AuthModule,
     FeatureFlagModule,
     TimelineMessagingModule,
@@ -206,7 +190,6 @@ import { FileApiModule } from './file/file-api.module';
     UserModule,
     WorkspaceModule,
     WorkspaceInvitationModule,
-    WorkspaceSsoModule,
     ImapSmtpCaldavModule,
   ],
 })

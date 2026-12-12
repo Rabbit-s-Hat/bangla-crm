@@ -1,10 +1,10 @@
-/* @license Enterprise */
-
 import { MetadataReadability } from 'twenty-shared/types';
 import { assertUnreachable } from 'twenty-shared/utils';
 
-export type RecordShareGateKind = 'open' | 'deny' | 'private' | 'inherited';
+export type RecordShareGateKind = 'open' | 'deny' | 'private';
 
+// BanglaCRM readability: INHERITED is treated like OPEN (object-level role
+// permission decides), PRIVATE means "records I created"
 export const resolveRecordShareGateKind = ({
   readability,
   isOwningApplication,
@@ -12,18 +12,20 @@ export const resolveRecordShareGateKind = ({
   readability: MetadataReadability;
   isOwningApplication: boolean;
 }): RecordShareGateKind => {
+  if (isOwningApplication) {
+    return readability === MetadataReadability.SYSTEM ? 'deny' : 'open';
+  }
+
   switch (readability) {
     case MetadataReadability.OPEN:
+    case MetadataReadability.INHERITED:
       return 'open';
     case MetadataReadability.SYSTEM:
-      return 'deny';
     case MetadataReadability.APPLICATION:
-      return isOwningApplication ? 'open' : 'deny';
+      return 'deny';
     case MetadataReadability.PRIVATE:
-      return isOwningApplication ? 'open' : 'private';
-    case MetadataReadability.INHERITED:
-      return isOwningApplication ? 'open' : 'inherited';
+      return 'private';
     default:
-      assertUnreachable(readability);
+      return assertUnreachable(readability);
   }
 };

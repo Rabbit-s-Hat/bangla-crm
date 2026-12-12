@@ -2,7 +2,6 @@ import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 
 import { ActorModule } from 'src/engine/core-modules/actor/actor.module';
-import { BillingModule } from 'src/engine/core-modules/billing/billing.module';
 import { EmailingDomainModule } from 'src/engine/core-modules/emailing-domain/emailing-domain.module';
 import { EmailingDomainEntity } from 'src/engine/core-modules/emailing-domain/emailing-domain.entity';
 import { ShortLinkModule } from 'src/engine/core-modules/short-link/short-link.module';
@@ -66,7 +65,6 @@ import { SaveCampaignTool } from 'src/modules/emailing/tools/save-campaign-tool'
     FeatureFlagModule,
     PermissionsModule,
     UserRoleModule,
-    BillingModule,
     UsageModule,
     WorkspaceEventEmitterModule,
     WorkspaceCacheModule,

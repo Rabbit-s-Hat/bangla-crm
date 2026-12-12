@@ -53,10 +53,7 @@ import { UsageLimitSpeedService } from 'src/engine/core-modules/usage-limit/serv
 import { type ExhaustedScope } from 'src/engine/core-modules/usage-limit/types/exhausted-scope.type';
 import { UsageOperationType } from 'src/engine/core-modules/usage/enums/usage-operation-type.enum';
 import { UsageResourceType } from 'src/engine/core-modules/usage/enums/usage-resource-type.enum';
-import { UsageUnit } from 'src/engine/core-modules/usage/enums/usage-unit.enum';
 import { UsageRecorderService } from 'src/engine/core-modules/usage/services/usage-recorder.service';
-import { getApiType } from 'src/engine/core-modules/usage/storage/api-request-context.storage';
-import { buildUsageSpendersFromAuthContext } from 'src/engine/core-modules/usage/utils/build-usage-spenders-from-auth-context.util';
 import { FlatEntityMaps } from 'src/engine/metadata-modules/flat-entity/types/flat-entity-maps.type';
 import { findFlatEntityByIdInFlatEntityMaps } from 'src/engine/metadata-modules/flat-entity/utils/find-flat-entity-by-id-in-flat-entity-maps.util';
 import { type OrmFlatFieldMetadata } from 'src/engine/metadata-modules/flat-field-metadata/types/orm-flat-field-metadata.type';
@@ -547,24 +544,13 @@ export abstract class CommonBaseQueryRunnerService<
     };
   }
 
+  // BanglaCRM: API usage metering relied on Twenty's Enterprise-licensed request-context middleware and ClickHouse
+  // event logs, which are not part of this build, so API complexity is not metered.
   private recordApiComplexityUsage(
-    authContext: WorkspaceAuthContext,
-    queryComplexity: number,
+    _authContext: WorkspaceAuthContext,
+    _queryComplexity: number,
   ) {
-    const apiType = getApiType();
-
-    if (!isDefined(apiType)) {
-      return;
-    }
-
-    this.usageRecorderService.accumulate(authContext.workspace.id, {
-      resourceType: UsageResourceType.API,
-      operationType: UsageOperationType.API_REQUEST,
-      quantity: queryComplexity,
-      unit: UsageUnit.COMPLEXITY,
-      resourceContext: apiType,
-      spenders: buildUsageSpendersFromAuthContext(authContext),
-    });
+    return;
   }
 
   private async consumeApiSpeedLimit(authContext: WorkspaceAuthContext) {

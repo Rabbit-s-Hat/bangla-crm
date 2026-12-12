@@ -24,6 +24,11 @@ msgid "{actorName} updated server administrator access for {targetName} ({target
 msgstr "{actorName}님이 {targetName}({targetEmail})의 서버 관리자 액세스를 업데이트했습니다."
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "{PRODUCT_NAME} is a {COMPANY_NAME} product"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: src/emails/send-invite-link.email.tsx
 msgid "{senderName} (<0>{senderEmail}</0>) has invited you to join a workspace called <1>{workspaceName}</1>."
 msgstr "{senderName} (<0>{senderEmail}</0>)님이 <1>{workspaceName}</1>이라는 워크스페이스에 가입하도록 초대했습니다."
@@ -54,6 +59,11 @@ msgid "After that, the workspace and all of its data will be permanently deleted
 msgstr "그 이후에는 워크스페이스와 그 안의 모든 데이터가 영구적으로 삭제되며, 복구가 불가능합니다."
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Built on Twenty"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr ""
@@ -70,18 +80,13 @@ msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx
-msgid "Connect to Twenty"
-msgstr "Twenty에 연결하세요"
+msgid "Connect to {PRODUCT_NAME}"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/password-update-notify.email.tsx
 msgid "Dear {userName},"
 msgstr "{userName}님께,"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "개발자"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -94,14 +99,14 @@ msgid "Enabled"
 msgstr "활성화됨"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Free and open-source software (AGPL-3.0)"
+msgstr ""
+
+#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "전체 관리자 패널 액세스: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "GitHub"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -169,8 +174,8 @@ msgstr "해당 데이터는 삭제되었으며 더 이상 복구할 수 없습�
 
 #. js-lingui-explicit-id
 #: src/emails/send-invite-link.email.tsx
-msgid "Join your team on Twenty"
-msgstr "Twenty에서 팀에 합류하세요"
+msgid "Join your team on {PRODUCT_NAME}"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/billing-subscription-renewing.email.tsx
@@ -204,11 +209,6 @@ msgid "Reactivate workspace"
 msgstr "워크스페이스 다시 활성화"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Twenty's user guide"
-msgstr "트웬티의 사용자 안내서 읽기"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "초기화"
@@ -217,11 +217,6 @@ msgstr "초기화"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "비밀번호를 재설정하세요 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "샌프란시스코 / 파리"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -237,6 +232,11 @@ msgstr "설정"
 #: src/emails/password-reset-link.email.tsx
 msgid "Set your password 🗝"
 msgstr "비밀번호 설정 🗝"
+
+#. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Source code"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/clean-suspended-workspace.email.tsx
@@ -264,16 +264,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "워크스페이스와 지금까지 구축한 모든 내용을 유지하려면 결제 수단을 추가하고 요금제를 선택하세요."
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Twenty.com, Public Benefit Corporation"
-msgstr "Twenty.com, 공익 법인"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "사용자 안내서"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -286,18 +276,13 @@ msgstr "이메일 인증"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
-msgid "Visit Twenty's developer documentation"
-msgstr "트웬티의 개발자 문서 방문하기"
+msgid "View the source code of {PRODUCT_NAME}"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
-msgid "Visit Twenty's GitHub repository"
-msgstr "트웬티의 GitHub 저장소 방문하기"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's website"
-msgstr "트웬티의 웹사이트 방문하기"
+msgid "Visit the website of Twenty, the open-source CRM this product is built on"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
@@ -305,14 +290,9 @@ msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "예상치 못한 결제가 발생하는 것을 좋아하지 않기에, 미리 친절하게 안내드립니다."
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "웹사이트"
-
-#. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx
-msgid "What is Twenty?"
-msgstr "트웬티란 무엇인가요?"
+msgid "What is {PRODUCT_NAME}?"
+msgstr ""
 
 #. js-lingui-explicit-id
 #: src/emails/billing-subscription-renewing.email.tsx

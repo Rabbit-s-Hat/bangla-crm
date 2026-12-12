@@ -715,10 +715,13 @@ describe('core workflow visibility (e2e)', () => {
       }
     });
 
-    it('lets another member read them while the workflow is visible to the workspace', async () => {
+    // BanglaCRM record privacy (strip-enterprise phase 5a, Option B): a workflow run is a
+    // private record, readable by the member who started it, not by every member who can
+    // read the workflow. Record shares, which used to follow the workflow visibility, are gone.
+    it('keeps them to the member who started them while the workflow is visible to the workspace', async () => {
       expect(
         await findRecordIds(asOtherMember, 'workflowRuns', workflowRunId),
-      ).toEqual([workflowRunId]);
+      ).toEqual([]);
     });
 
     it('hides them from another member once the workflow is private', async () => {
@@ -758,7 +761,7 @@ describe('core workflow visibility (e2e)', () => {
       ).toEqual([privateRunId]);
     });
 
-    it('gives them back to another member once the workflow is visible to the workspace again', async () => {
+    it('still keeps them to the member who started them once the workflow is visible to the workspace again', async () => {
       const response = await setVisibility(
         runsCoreWorkflowId,
         WorkflowVisibility.WORKSPACE,
@@ -767,7 +770,7 @@ describe('core workflow visibility (e2e)', () => {
       expect(response.body.errors).toBeUndefined();
       expect(
         await findRecordIds(asOtherMember, 'workflowRuns', workflowRunId),
-      ).toEqual([workflowRunId]);
+      ).toEqual([]);
     });
   });
 
@@ -925,7 +928,10 @@ describe('core workflow visibility (e2e)', () => {
       });
     });
 
-    it('follows the workflow visibility for another member', async () => {
+    // BanglaCRM record privacy (Option B): the conversation is created by the automation, with
+    // no creator member, so it is readable by any member who may read chat threads, whatever
+    // the workflow visibility. It still stays out of their chat list (see above).
+    it('is readable by another member whatever the workflow visibility', async () => {
       const whileVisible = await readConversation(
         APPLE_JONY_MEMBER_ACCESS_TOKEN,
       );
@@ -944,8 +950,8 @@ describe('core workflow visibility (e2e)', () => {
         APPLE_JONY_MEMBER_ACCESS_TOKEN,
       );
 
-      expect(whilePrivate.body.data?.chatThread ?? null).toBeNull();
-      expect(whilePrivate.body.errors).toBeDefined();
+      expect(whilePrivate.body.errors).toBeUndefined();
+      expect(whilePrivate.body.data.chatThread.id).toBe(threadId);
 
       const asCreator = await readConversation(APPLE_JANE_ADMIN_ACCESS_TOKEN);
 
@@ -1043,7 +1049,9 @@ describe('core workflow visibility (e2e)', () => {
       );
     });
 
-    it('become readable to the workspace, as core now shows the workflow', async () => {
+    // BanglaCRM record privacy (Option B): the run stays private to the member who started it,
+    // even once the workflow loses its creator and becomes visible to the workspace.
+    it('stay private to the member who started them, even once core shows the workflow', async () => {
       expect(
         await findRecordIds(asOtherMember, 'workflowRuns', orphanedRunId),
       ).toEqual([]);
@@ -1063,7 +1071,7 @@ describe('core workflow visibility (e2e)', () => {
       expect(coreWorkflow.createdByUserWorkspaceId).toBeNull();
       expect(
         await findRecordIds(asOtherMember, 'workflowRuns', orphanedRunId),
-      ).toEqual([orphanedRunId]);
+      ).toEqual([]);
     });
   });
 });

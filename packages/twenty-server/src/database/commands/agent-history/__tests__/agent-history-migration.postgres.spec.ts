@@ -114,7 +114,6 @@ const SCHEMA = getWorkspaceSchemaName(WORKSPACE_ID);
           metadata.flatObjectMetadataMaps,
         ).idByNameSingular,
         featureFlagsMap: {} as Record<FeatureFlagKey, boolean>,
-        billingEntitlements: {},
         userWorkspaceRoleMap: {},
         apiKeyRoleMap: {},
         roleIdsWithAllRecordsAccess: [],

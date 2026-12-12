@@ -1,12 +1,11 @@
 import { currentUserState } from '@/auth/states/currentUserState';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
-import { billingState } from '@/client-config/states/billingState';
 import { canManageFeatureFlagsState } from '@/client-config/states/canManageFeatureFlagsState';
 import { labPublicFeatureFlagsState } from '@/client-config/states/labPublicFeatureFlagsState';
 import { AI_ADMIN_PATH } from '@/settings/admin-panel/ai/constants/AiAdminPath';
 import { useApolloAdminClient } from '@/settings/admin-panel/apollo/hooks/useApolloAdminClient';
-import { SettingsAdminWorkspaceBillingContent } from '@/settings/admin-panel/components/SettingsAdminWorkspaceBillingContent';
 import { SettingsAdminWorkspaceContent } from '@/settings/admin-panel/components/SettingsAdminWorkspaceContent';
+import { BANGLA_CRM_HIDDEN_FEATURE_FLAGS } from '@/settings/admin-panel/constants/BanglaCrmHiddenFeatureFlags';
 import { SETTINGS_ADMIN_FEATURE_FLAG_METADATA } from '@/settings/admin-panel/constants/SettingsAdminFeatureFlagMetadata';
 import { GET_ADMIN_WORKSPACE_CHAT_THREADS } from '@/settings/admin-panel/graphql/queries/getAdminWorkspaceChatThreads';
 import { WORKSPACE_LOOKUP_ADMIN_PANEL } from '@/settings/admin-panel/graphql/queries/workspaceLookupAdminPanel';
@@ -40,7 +39,6 @@ import { SettingsPath } from 'twenty-shared/types';
 import { getSettingsPath, isDefined } from 'twenty-shared/utils';
 import { Section, useToast } from 'twenty-ui/components';
 import {
-  IconCreditCard,
   IconEyeShare,
   IconFlag,
   IconMessage,
@@ -76,7 +74,6 @@ const WORKSPACE_DETAIL_TABS_ID = 'settings-admin-workspace-detail-tabs';
 
 const WORKSPACE_DETAIL_TAB_IDS = {
   INFO: 'info',
-  BILLING: 'billing',
   MEMBERS: 'members',
   FEATURE_FLAGS: 'feature-flags',
   CHATS: 'chats',
@@ -98,9 +95,7 @@ export const SettingsAdminWorkspaceDetail = () => {
 
   const currentUser = useAtomStateValue(currentUserState);
   const currentWorkspace = useAtomStateValue(currentWorkspaceState);
-  const billing = useAtomStateValue(billingState);
   const labPublicFeatureFlags = useAtomStateValue(labPublicFeatureFlagsState);
-  const isBillingEnabled = billing?.isBillingEnabled ?? false;
   const canManageFeatureFlags = useAtomStateValue(canManageFeatureFlagsState);
   const { enqueueToast } = useToast();
   const { updateFeatureFlagState } = useAdminUpdateFeatureFlag();
@@ -182,15 +177,6 @@ export const SettingsAdminWorkspaceDetail = () => {
       title: t`Info`,
       Icon: IconSettings2,
     },
-    ...(isBillingEnabled
-      ? [
-          {
-            id: WORKSPACE_DETAIL_TAB_IDS.BILLING,
-            title: t`Billing`,
-            Icon: IconCreditCard,
-          },
-        ]
-      : []),
     ...(currentUser?.canImpersonate
       ? [
           {
@@ -227,6 +213,11 @@ export const SettingsAdminWorkspaceDetail = () => {
 
   const featureFlagItems = (workspace?.featureFlags ?? []).flatMap((flag) => {
     if (!isDefined(flag.key)) {
+      return [];
+    }
+
+    // BanglaCRM: record sharing was Enterprise-only code and is removed, so its flags are not offered
+    if (BANGLA_CRM_HIDDEN_FEATURE_FLAGS.includes(flag.key)) {
       return [];
     }
 
@@ -348,14 +339,6 @@ export const SettingsAdminWorkspaceDetail = () => {
                 )}
               />
             )}
-
-            {effectiveTabId === WORKSPACE_DETAIL_TAB_IDS.BILLING &&
-              isBillingEnabled &&
-              workspaceId && (
-                <SettingsAdminWorkspaceBillingContent
-                  workspaceId={workspaceId}
-                />
-              )}
 
             {effectiveTabId === WORKSPACE_DETAIL_TAB_IDS.MEMBERS &&
               workspace && (

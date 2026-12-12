@@ -1,5 +1,4 @@
-/* @license Enterprise */
-
+// BanglaCRM: AGPL declaration of the units a usage quantity is measured in.
 export enum UsageUnit {
   CREDIT = 'CREDIT',
   TOKEN = 'TOKEN',

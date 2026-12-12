@@ -4,16 +4,6 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 
 import { TypeORMModule } from 'src/database/typeorm/typeorm.module';
 import { AuthModule } from 'src/engine/core-modules/auth/auth.module';
-import { BillingModule } from 'src/engine/core-modules/billing/billing.module';
-import { BillingProductEntity } from 'src/engine/core-modules/billing/entities/billing-product.entity';
-import { BillingSubscriptionItemEntity } from 'src/engine/core-modules/billing/entities/billing-subscription-item.entity';
-import { BillingSubscriptionEntity } from 'src/engine/core-modules/billing/entities/billing-subscription.entity';
-import { UpdateSubscriptionQuantityJob } from 'src/engine/core-modules/billing/jobs/update-subscription-quantity.job';
-import { ApplicationRecurringChargeModule } from 'src/engine/core-modules/billing/app-billing/application-recurring-charge.module';
-import { ApplicationRecurringChargeCronJob } from 'src/engine/core-modules/billing/app-billing/crons/jobs/application-recurring-charge.cron.job';
-import { BillingReminderModule } from 'src/engine/core-modules/billing/reminders/billing-reminder.module';
-import { BillingReminderCronJob } from 'src/engine/core-modules/billing/reminders/crons/billing-reminder.cron.job';
-import { StripeModule } from 'src/engine/core-modules/billing/stripe/stripe.module';
 import { ApplicationInstallModule } from 'src/engine/core-modules/application/application-install/application-install.module';
 import { TriggerInstallApplicationJob } from 'src/engine/core-modules/application/application-install/jobs/trigger-install-application.job';
 import { TriggerUninstallApplicationJob } from 'src/engine/core-modules/application/application-install/jobs/trigger-uninstall-application.job';
@@ -38,7 +28,6 @@ import { RefreshCampaignStatsJob } from 'src/modules/emailing/jobs/refresh-campa
 import { SendCampaignEmailBatchJob } from 'src/modules/emailing/jobs/send-campaign-email-batch.job';
 import { SendCampaignEmailJob } from 'src/modules/emailing/jobs/send-campaign-email.job';
 import { SendScheduledCampaignJob } from 'src/modules/emailing/jobs/send-scheduled-campaign.job';
-import { EnterpriseModule } from 'src/engine/core-modules/enterprise/enterprise.module';
 import { EventLogIngestionModule } from 'src/engine/core-modules/event-logs/ingest/event-log-ingestion.module';
 import { FeatureFlagModule } from 'src/engine/core-modules/feature-flag/feature-flag.module';
 import { GenerateSdkClientJob } from 'src/engine/core-modules/sdk-client/jobs/generate-sdk-client.job';
@@ -77,19 +66,13 @@ import { WorkflowModule } from 'src/modules/workflow/workflow.module';
 
 @Module({
   imports: [
-    TypeOrmModule.forFeature([
-      WorkspaceEntity,
-      BillingSubscriptionEntity,
-      BillingSubscriptionItemEntity,
-      BillingProductEntity,
-    ]),
+    TypeOrmModule.forFeature([WorkspaceEntity]),
     ObjectMetadataModule,
     RecordExportModule,
     TypeORMModule,
     UserModule,
     UserVarsModule,
     EmailModule,
-    BillingModule,
     UserWorkspaceModule,
     WorkspaceModule,
     AuthModule,
@@ -97,7 +80,6 @@ import { WorkflowModule } from 'src/modules/workflow/workflow.module';
     CalendarModule,
     CalendarEventParticipantManagerModule,
     TimelineActivityModule,
-    StripeModule,
     FeatureFlagModule,
     AutoCompaniesAndContactsCreationJobModule,
     TimelineJobModule,
@@ -112,7 +94,6 @@ import { WorkflowModule } from 'src/modules/workflow/workflow.module';
     AiChatModule,
     LogicFunctionModule,
     LogicFunctionPrebuiltWarmUpModule,
-    EnterpriseModule,
     EmailingModule,
     ApplicationInstallModule,
     ApplicationManifestModule,
@@ -121,13 +102,9 @@ import { WorkflowModule } from 'src/modules/workflow/workflow.module';
     ApplicationUpgradeModule,
     PreInstalledAppsModule,
     OnboardingModule,
-    BillingReminderModule,
-    ApplicationRecurringChargeModule,
     WorkspaceMigrationRunnerModule,
   ],
   providers: [
-    ApplicationRecurringChargeCronJob,
-    BillingReminderCronJob,
     CleanSuspendedWorkspacesJob,
     CleanOnboardingWorkspacesJob,
     EmailSenderJob,
@@ -138,7 +115,6 @@ import { WorkflowModule } from 'src/modules/workflow/workflow.module';
     SendScheduledCampaignJob,
     RefreshCampaignStatsJob,
     ReconcileWorkspaceCampaignStatsJob,
-    UpdateSubscriptionQuantityJob,
     HandleWorkspaceMemberDeletedJob,
     WorkspaceDeletionApplicationUninstallJob,
     CleanWorkspaceDeletionWarningUserVarsJob,
