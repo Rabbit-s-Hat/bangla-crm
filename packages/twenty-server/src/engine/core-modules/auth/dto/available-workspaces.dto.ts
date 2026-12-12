@@ -4,7 +4,7 @@ import { UUIDScalarType } from 'src/engine/api/graphql/workspace-schema-builder/
 import {
   IdentityProviderType,
   SsoIdentityProviderStatus,
-} from 'src/engine/core-modules/auth/types/sso-identity-provider.enums';
+} from 'src/engine/core-modules/auth/types/sso-identity-provider.type';
 import { WorkspaceUrlsDTO } from 'src/engine/core-modules/workspace/dtos/workspace-urls.dto';
 
 // BanglaCRM: AGPL definition of the sign-in "available workspaces" types. The `sso` list keeps its GraphQL shape
