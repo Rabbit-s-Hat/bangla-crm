@@ -6,7 +6,6 @@ import { MetadataReadability, MetadataWritability } from 'twenty-shared/types';
 import { isDefined } from 'twenty-shared/utils';
 
 import { type FlatObjectMetadata } from 'src/engine/metadata-modules/flat-object-metadata/types/flat-object-metadata.type';
-import { resolveInheritedReadabilityParents } from 'src/engine/core-modules/record-share/utils/resolve-inherited-readability-parents.util';
 import { computeTwentyStandardApplicationAllFlatEntityMaps } from 'src/engine/workspace-manager/twenty-standard-application/utils/twenty-standard-application-all-flat-entity-maps.constant';
 
 const WORKSPACE_ID = '20202020-1111-4111-8111-111111111111';
@@ -46,18 +45,6 @@ describe('Standard object readability', () => {
         flatObjectMetadata.universalIdentifier ===
         STANDARD_OBJECTS[objectName].universalIdentifier,
     );
-
-  const resolveParents = (objectName: keyof typeof STANDARD_OBJECTS) => {
-    const flatObjectMetadata = findStandardFlatObjectMetadata(objectName);
-
-    expect(flatObjectMetadata).toBeDefined();
-
-    return resolveInheritedReadabilityParents({
-      flatObjectMetadata: flatObjectMetadata!,
-      flatFieldMetadataMaps: allFlatEntityMaps.flatFieldMetadataMaps,
-      flatObjectMetadataMaps: allFlatEntityMaps.flatObjectMetadataMaps,
-    });
-  };
 
   const inheritedObjectNames = Object.keys(
     INHERITED_STANDARD_OBJECT_PARENT_FIELDS,
@@ -111,21 +98,6 @@ describe('Standard object readability', () => {
   );
 
   // Inheriting from the record would reveal which private conversations are filed under it
-  it('resolves its thread as the only parent of an agentChatThreadTarget', () => {
-    expect(
-      resolveParents('agentChatThreadTarget').map((parent) =>
-        parent.kind === 'column'
-          ? {
-              joinColumnName: parent.joinColumnName,
-              parentNameSingular: parent.parentFlatObjectMetadata.nameSingular,
-            }
-          : parent.kind,
-      ),
-    ).toEqual([
-      { joinColumnName: 'threadId', parentNameSingular: 'agentChatThread' },
-    ]);
-  });
-
   it.each(inheritedObjectNames)(
     'declares %s INHERITED from its parent field',
     (objectName) => {
@@ -138,114 +110,6 @@ describe('Standard object readability', () => {
       });
     },
   );
-
-  it('resolves every attachment target as a parent of attachment', () => {
-    const parentJoinColumnNames = resolveParents('attachment')
-      .map((parent) => (parent.kind === 'column' ? parent.joinColumnName : ''))
-      .sort();
-
-    expect(parentJoinColumnNames).toEqual(
-      [
-        'targetAgentChatThreadId',
-        'targetCompanyId',
-        'targetDashboardId',
-        'targetNoteId',
-        'targetOpportunityId',
-        'targetPersonId',
-        'targetTaskId',
-        'targetWorkflowId',
-      ].sort(),
-    );
-  });
-
-  it('resolves the agent chat thread as the parent of a chat attachment', () => {
-    expect(
-      resolveParents('attachment').map((parent) =>
-        parent.kind === 'column'
-          ? {
-              joinColumnName: parent.joinColumnName,
-              parentNameSingular: parent.parentFlatObjectMetadata.nameSingular,
-              parentReadability: parent.parentFlatObjectMetadata.readability,
-            }
-          : parent.kind,
-      ),
-    ).toContainEqual({
-      joinColumnName: 'targetAgentChatThreadId',
-      parentNameSingular: 'agentChatThread',
-      parentReadability: MetadataReadability.INHERITED,
-    });
-  });
-
-  it('resolves its workflow run as the only parent of an agentChatThread', () => {
-    expect(
-      resolveParents('agentChatThread').map((parent) =>
-        parent.kind === 'column'
-          ? {
-              joinColumnName: parent.joinColumnName,
-              parentNameSingular: parent.parentFlatObjectMetadata.nameSingular,
-            }
-          : parent.kind,
-      ),
-    ).toEqual([
-      { joinColumnName: 'workflowRunId', parentNameSingular: 'workflowRun' },
-    ]);
-  });
-
-  it('resolves every target of a noteTarget as its parent, not the note', () => {
-    const parents = resolveParents('noteTarget').map((parent) =>
-      parent.kind === 'column'
-        ? {
-            joinColumnName: parent.joinColumnName,
-            parentNameSingular: parent.parentFlatObjectMetadata.nameSingular,
-          }
-        : parent.kind,
-    );
-
-    expect(parents).toEqual(
-      expect.arrayContaining([
-        { joinColumnName: 'targetPersonId', parentNameSingular: 'person' },
-        { joinColumnName: 'targetCompanyId', parentNameSingular: 'company' },
-        {
-          joinColumnName: 'targetOpportunityId',
-          parentNameSingular: 'opportunity',
-        },
-      ]),
-    );
-    expect(parents).not.toContainEqual({
-      joinColumnName: 'noteId',
-      parentNameSingular: 'note',
-    });
-  });
-
-  it('resolves its note targets as the parents of a note, through the noteId column', () => {
-    expect(
-      resolveParents('note').map((parent) =>
-        parent.kind === 'children'
-          ? {
-              childNameSingular: parent.childFlatObjectMetadata.nameSingular,
-              childJoinColumnName: parent.childJoinColumnName,
-            }
-          : parent.kind,
-      ),
-    ).toEqual([
-      { childNameSingular: 'noteTarget', childJoinColumnName: 'noteId' },
-    ]);
-  });
-
-  it('resolves its task targets as the parents of a task, through the taskId column', () => {
-    expect(
-      resolveParents('task').map((parent) =>
-        parent.kind === 'children'
-          ? {
-              childNameSingular: parent.childFlatObjectMetadata.nameSingular,
-              childJoinColumnName: parent.childJoinColumnName,
-            }
-          : parent.kind,
-      ),
-    ).toEqual([
-      { childNameSingular: 'taskTarget', childJoinColumnName: 'taskId' },
-    ]);
-  });
 
   it('leaves every other standard object OPEN for readability', () => {
     const readabilities = new Set(

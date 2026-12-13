@@ -1,20 +1,19 @@
-/* @license Enterprise */
-
 import { type ObjectRecordEvent } from 'twenty-shared/database-events';
-import { isDefined } from 'twenty-shared/utils';
 
-import { type InheritedReadabilityChildRecordsCarrier } from 'src/engine/core-modules/record-share/types/inherited-readability-child-records.type';
-
+// Removes the internal child-record snapshot, if a producer attached one to
+// the event properties, before an event leaves the server
 export const omitInheritedReadabilityChildRecords = <
   TEvent extends ObjectRecordEvent,
 >(
   event: TEvent,
 ): TEvent => {
-  const { inheritedReadabilityChildRecords, ...properties } =
-    event.properties as TEvent['properties'] &
-      InheritedReadabilityChildRecordsCarrier;
+  const properties = event.properties as Record<string, unknown>;
 
-  return isDefined(inheritedReadabilityChildRecords)
-    ? ({ ...event, properties } as TEvent)
-    : event;
+  if (!('inheritedReadabilityChildRecords' in properties)) {
+    return event;
+  }
+
+  const { inheritedReadabilityChildRecords: _omitted, ...rest } = properties;
+
+  return { ...event, properties: rest } as TEvent;
 };

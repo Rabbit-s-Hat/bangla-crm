@@ -12,7 +12,6 @@ import {
 import { Request, Response } from 'express';
 import { ApiPath } from 'twenty-shared/types';
 
-import { BillingRestApiExceptionFilter } from 'src/engine/core-modules/billing/filters/billing-api-exception.filter';
 import { sendRouteTriggerResponse } from 'src/engine/core-modules/logic-function/logic-function-trigger/triggers/route/utils/route-trigger-response.util';
 import { SERVER_ROUTE_LEGACY_IDENTIFIER_DEPRECATION_HEADER_VALUE } from 'src/engine/core-modules/server-route-trigger/constants/server-route-legacy-identifier-deprecation-header-value.constant';
 import { ServerRouteTriggerRestApiExceptionFilter } from 'src/engine/core-modules/server-route-trigger/exceptions/server-route-trigger-rest-api-exception-filter';
@@ -26,7 +25,6 @@ import { PublicEndpointGuard } from 'src/engine/guards/public-endpoint.guard';
 @UseFilters(
   ServerRouteTriggerRestApiExceptionFilter,
   UsageLimitRestApiExceptionFilter,
-  BillingRestApiExceptionFilter,
 )
 export class ServerRouteTriggerController {
   constructor(

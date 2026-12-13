@@ -1,9 +1,5 @@
-/* @license Enterprise */
-
-import { isNonEmptyArray } from 'twenty-shared/utils';
-
-// Several roles combine as an intersection, so every one of them needs the
-// permission for the restrictions to be lifted
+// A member with several roles only sees everything when every one of their
+// roles grants access to all records
 export const canRolesAccessAllRecords = ({
   roleIds,
   roleIdsWithAllRecordsAccess,
@@ -11,5 +7,5 @@ export const canRolesAccessAllRecords = ({
   roleIds: string[];
   roleIdsWithAllRecordsAccess: string[];
 }): boolean =>
-  isNonEmptyArray(roleIds) &&
+  roleIds.length > 0 &&
   roleIds.every((roleId) => roleIdsWithAllRecordsAccess.includes(roleId));

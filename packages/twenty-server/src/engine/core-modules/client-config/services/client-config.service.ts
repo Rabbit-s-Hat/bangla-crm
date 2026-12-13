@@ -165,25 +165,13 @@ export class ClientConfigService {
     const clientConfig: ClientConfig = {
       appVersion: this.twentyConfigService.get('APP_VERSION'),
       billing: {
-        isBillingEnabled,
+        isBillingEnabled: false,
         billingUrl: this.twentyConfigService.get('BILLING_PLAN_REQUIRED_LINK'),
         stripePublishableKey: this.twentyConfigService.get(
           'BILLING_STRIPE_PUBLISHABLE_KEY',
         ),
-        trialPeriods: [
-          {
-            duration: this.twentyConfigService.get(
-              'BILLING_FREE_TRIAL_WITH_CREDIT_CARD_DURATION_IN_DAYS',
-            ),
-            isCreditCardRequired: true,
-          },
-          {
-            duration: this.twentyConfigService.get(
-              'BILLING_FREE_TRIAL_WITHOUT_CREDIT_CARD_DURATION_IN_DAYS',
-            ),
-            isCreditCardRequired: false,
-          },
-        ],
+        // BanglaCRM is sold as a one-time licence: no trials, no in-app billing.
+        trialPeriods: [],
       },
       aiModels,
       aiEvaluationModels,

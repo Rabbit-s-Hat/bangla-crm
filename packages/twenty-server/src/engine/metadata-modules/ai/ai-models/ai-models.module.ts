@@ -1,9 +1,11 @@
 import { Global, Module } from '@nestjs/common';
+import { TypeOrmModule } from '@nestjs/typeorm';
 
-import { EnterpriseModule } from 'src/engine/core-modules/enterprise/enterprise.module';
+import { UserWorkspaceEntity } from 'src/engine/core-modules/user-workspace/user-workspace.entity';
 import { AiModelConfigService } from 'src/engine/metadata-modules/ai/ai-models/services/ai-model-config.service';
 import { AiModelPreferencesService } from 'src/engine/metadata-modules/ai/ai-models/services/ai-model-preferences.service';
 import { AiModelRegistryService } from 'src/engine/metadata-modules/ai/ai-models/services/ai-model-registry.service';
+import { CustomAiProviderAllowanceService } from 'src/engine/metadata-modules/ai/ai-models/services/custom-ai-provider-allowance.service';
 import { DefaultAiCatalogService } from 'src/engine/metadata-modules/ai/ai-models/services/default-ai-catalog.service';
 import { ModelsDevCatalogService } from 'src/engine/metadata-modules/ai/ai-models/services/models-dev-catalog.service';
 import { NativeToolBinderService } from 'src/engine/metadata-modules/ai/ai-models/services/native-tool-binder.service';
@@ -12,13 +14,14 @@ import { SdkProviderFactoryService } from 'src/engine/metadata-modules/ai/ai-mod
 
 @Global()
 @Module({
-  imports: [EnterpriseModule],
+  imports: [TypeOrmModule.forFeature([UserWorkspaceEntity])],
   providers: [
     DefaultAiCatalogService,
     ProviderConfigService,
     SdkProviderFactoryService,
     ModelsDevCatalogService,
     AiModelPreferencesService,
+    CustomAiProviderAllowanceService,
     AiModelRegistryService,
     AiModelConfigService,
     NativeToolBinderService,

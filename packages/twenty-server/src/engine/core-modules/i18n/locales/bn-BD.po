@@ -88,11 +88,6 @@ msgstr "{fieldType} ফিল্ডের ডিফল্ট মান থাক
 msgid "{fullMessage}"
 msgstr "{fullMessage}"
 
-#. js-lingui-id: 7PhDJp
-#: src/engine/core-modules/dns-manager/services/dns-manager.service.ts
-msgid "{hostnameCount} hostnames found for domain \"{domainName}\". Expect 1"
-msgstr "\"{domainName}\" ডোমেইনের জন্য {hostnameCount}টি হোস্টনেম পাওয়া গেছে। ১টি প্রত্যাশিত"
-
 #. js-lingui-id: dmxzg7
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workspace-member-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
@@ -169,11 +164,6 @@ msgstr "একটি ডুপ্লিকেট এন্ট্রি শনা
 msgid "A field with this name already exists."
 msgstr "এই নামে একটি ফিল্ড আগে থেকেই আছে।"
 
-#. js-lingui-id: L6D4W7
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "A free development instance requires an active production instance on this Organization subscription."
-msgstr "একটি বিনামূল্যের ডেভেলপমেন্ট ইনস্ট্যান্সের জন্য এই অর্গানাইজেশন সাবস্ক্রিপশনে একটি সক্রিয় প্রোডাকশন ইনস্ট্যান্স প্রয়োজন।"
-
 #. js-lingui-id: D0Kuk1
 #: src/engine/metadata-modules/front-component/front-component.exception.ts
 msgid "A front component with this name already exists."
@@ -190,15 +180,16 @@ msgctxt "objectMetadata.description"
 msgid "A hand-picked audience of people"
 msgstr "বেছে নেওয়া ব্যক্তিদের একটি অডিয়েন্স"
 
-#. js-lingui-id: TF/ZV2
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "A heads up before your Twenty trial ends"
-msgstr "আপনার Twenty ট্রায়াল শেষ হওয়ার আগে একটি পূর্বাভাস"
-
 #. js-lingui-id: 6yZjO1
 #: src/engine/core-modules/application/application.exception.ts
 msgid "A higher version of this application is already installed. Downgrading is not allowed."
 msgstr "এই অ্যাপ্লিকেশনের একটি উচ্চতর সংস্করণ ইতিমধ্যে ইনস্টল করা আছে। ডাউনগ্রেড করা অনুমোদিত নয়।"
+
+#. js-lingui-id: JoVKhy
+#: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
+msgctxt "objectMetadata.description"
+msgid "A link tracked in a campaign"
+msgstr "ক্যাম্পেইনে ট্র্যাক করা একটি লিংক"
 
 #. js-lingui-id: 0sxIdH
 #: src/engine/core-modules/emailing-domain/drivers/exceptions/emailing-domain-driver.exception.ts
@@ -268,12 +259,6 @@ msgstr "একটি পাথ সেগমেন্টে অবৈধ অক�
 #: src/engine/core-modules/file-storage/utils/validate-path-segments-safety.util.ts
 msgid "A path segment exceeds the maximum length of 255 characters"
 msgstr "একটি পাথ সেগমেন্ট সর্বোচ্চ ২৫৫ অক্ষরের সীমা অতিক্রম করেছে"
-
-#. js-lingui-id: W6LTzL
-#: src/engine/core-modules/billing/billing.exception.ts
-#: src/engine/core-modules/billing/utils/billing-graphql-api-exception-handler.util.ts
-msgid "A payment processing error occurred."
-msgstr "একটি পেমেন্ট প্রক্রিয়াকরণ ত্রুটি ঘটেছে।"
 
 #. js-lingui-id: K1qNjB
 #: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
@@ -416,6 +401,11 @@ msgstr "RECORD ধরনের জন্য একটি বৈধ targetRecordI
 #: src/engine/metadata-modules/flat-navigation-menu-item/validators/utils/validate-navigation-menu-item-type-required-properties.util.ts
 msgid "A valid viewUniversalIdentifier is required for VIEW type"
 msgstr "VIEW ধরনের জন্য একটি বৈধ viewUniversalIdentifier আবশ্যক"
+
+#. js-lingui-id: 4/naVr
+#: src/engine/metadata-modules/validation-rule/exceptions/record-validation-rule.exception.ts
+msgid "A validation rule could not be evaluated. Ask an admin to review it."
+msgstr "একটি ভ্যালিডেশন রুল যাচাই করা যায়নি। অ্যাডমিনকে এটি পর্যালোচনা করতে বলুন।"
 
 #. js-lingui-id: qqnpQ9
 #: src/engine/metadata-modules/view/exceptions/view.exception.ts
@@ -601,18 +591,6 @@ msgctxt "fieldMetadata.description"
 msgid "Actual recording start"
 msgstr "প্রকৃত রেকর্ডিং শুরু"
 
-#. js-lingui-id: czQdYE
-#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
-msgctxt "commandMenuItem.label"
-msgid "Add a Node"
-msgstr "একটি নোড যোগ করুন"
-
-#. js-lingui-id: Opy73Z
-#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
-msgctxt "commandMenuItem.shortLabel"
-msgid "Add a Node"
-msgstr "একটি নোড যোগ করুন"
-
 #. js-lingui-id: ffpvxH
 #: src/engine/core-modules/user/utils/assert-workspace-member-update-non-custom-fields.util.ts
 msgid "Add at least one field to update."
@@ -658,12 +636,6 @@ msgctxt "objectMetadata.description"
 msgid "Agent chat thread"
 msgstr "এজেন্ট চ্যাট থ্রেড"
 
-#. js-lingui-id: 05II48
-#: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
-msgctxt "objectMetadata.labelSingular"
-msgid "Agent chat thread"
-msgstr "এজেন্ট চ্যাট থ্রেড"
-
 #. js-lingui-id: leA1JY
 #: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
 msgctxt "objectMetadata.labelSingular"
@@ -675,12 +647,6 @@ msgstr "এজেন্ট চ্যাট থ্রেড টার্গেট
 msgctxt "objectMetadata.labelPlural"
 msgid "Agent chat thread targets"
 msgstr "এজেন্ট চ্যাট থ্রেড টার্গেট"
-
-#. js-lingui-id: d9XlI/
-#: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
-msgctxt "objectMetadata.labelPlural"
-msgid "Agent chat threads"
-msgstr "এজেন্ট চ্যাট থ্রেড"
 
 #. js-lingui-id: kmAKx+
 #: src/engine/metadata-modules/ai/ai.exception.ts
@@ -754,12 +720,6 @@ msgstr "এজেন্ট পাওয়া যায়নি।"
 #: src/modules/workflow/common/exceptions/workflow-version-step.exception.ts
 msgid "Agent step execution failed."
 msgstr "এজেন্ট ধাপ কার্যকর করা ব্যর্থ হয়েছে।"
-
-#. js-lingui-id: DLyw5k
-#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-agent-chat-thread-standard-flat-field-metadata.util.ts
-msgctxt "fieldMetadata.description"
-msgid "Agent step of the workflow run that held this conversation"
-msgstr "যে ওয়ার্কফ্লো রান এই কথোপকথন ধরে রেখেছিল তার এজেন্ট ধাপ"
 
 #. js-lingui-id: fX04ru
 #: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
@@ -883,6 +843,11 @@ msgstr "এই নামে একটি এজেন্ট আগে থেক�
 msgid "An agent with this name already exists."
 msgstr "এই নামে একটি এজেন্ট আগে থেকেই আছে।"
 
+#. js-lingui-id: uU52TI
+#: src/engine/core-modules/workflow/services/core-workflow-access.service.ts
+msgid "An application can only start its own workflows."
+msgstr "একটি অ্যাপ্লিকেশন কেবল নিজের ওয়ার্কফ্লো শুরু করতে পারে।"
+
 #. js-lingui-id: SC8Bk0
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-timeline-activity-type-validator.service.ts
 msgid "An application timeline activity emitter must target one of its objects"
@@ -964,16 +929,6 @@ msgctxt "objectMetadata.description"
 msgid "An opportunity"
 msgstr "একটি সুযোগ"
 
-#. js-lingui-id: Tstlpf
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "An unexpected billing error occurred."
-msgstr "একটি অপ্রত্যাশিত বিলিং ত্রুটি ঘটেছে।"
-
-#. js-lingui-id: U8C7oj
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "An unexpected billing error occurred. Please contact support."
-msgstr "একটি অপ্রত্যাশিত বিলিং ত্রুটি ঘটেছে। অনুগ্রহ করে সাপোর্টের সাথে যোগাযোগ করুন।"
-
 #. js-lingui-id: acTNEg
 #: src/engine/core-modules/twenty-config/twenty-config.exception.ts
 msgid "An unexpected configuration error occurred."
@@ -992,9 +947,6 @@ msgstr "সার্ভার রুট পরিচালনার সময়
 #. js-lingui-id: W5A0Ly
 #: src/database/clickhouse/clickhouse.exception.ts
 #: src/engine/core-modules/cache-storage/exceptions/cache-storage.exception.ts
-#: src/engine/core-modules/emailing-domain/exceptions/email-group-access.exception.ts
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
 #: src/engine/metadata-modules/view-field/filters/view-field-rest-api-exception.filter.ts
 #: src/engine/metadata-modules/view-filter-group/filters/view-filter-group-rest-api-exception.filter.ts
 #: src/engine/metadata-modules/view-filter/filters/view-filter-rest-api-exception.filter.ts
@@ -1140,6 +1092,18 @@ msgstr "অ্যাপ্লিকেশনের আনইনস্টল ল�
 msgid "Application upgrade failed."
 msgstr "অ্যাপ্লিকেশন আপগ্রেড ব্যর্থ হয়েছে।"
 
+#. js-lingui-id: Id/k1d
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-application-variable-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-application-variable-validator.service.ts
+msgid "Application variable key {key} is reserved"
+msgstr "অ্যাপ্লিকেশন ভেরিয়েবল কী {key} সংরক্ষিত"
+
+#. js-lingui-id: wJwhrT
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-application-variable-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-application-variable-validator.service.ts
+msgid "Application variable key {keyUpdate} is reserved"
+msgstr "অ্যাপ্লিকেশন ভেরিয়েবল কী {keyUpdate} সংরক্ষিত"
+
 #. js-lingui-id: 5MJQ4s
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-application-variable-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-application-variable-validator.service.ts
@@ -1164,6 +1128,11 @@ msgstr "অ্যাপ্লিকেশন ভেরিয়েবল পা�
 #: src/engine/core-modules/application/application-variable/application-variable.exception.ts
 msgid "Application variable not found."
 msgstr "অ্যাপ্লিকেশন ভেরিয়েবল পাওয়া যায়নি।"
+
+#. js-lingui-id: TclsKI
+#: src/engine/core-modules/application/application-manifest/utils/add-workflow-manifests-to-flat-entity-maps-or-throw.util.ts
+msgid "Application workflows are not enabled for this workspace."
+msgstr "এই ওয়ার্কস্পেসে অ্যাপ্লিকেশন ওয়ার্কফ্লো চালু নেই।"
 
 #. js-lingui-id: mU5fvk
 #: src/engine/core-modules/approved-access-domain/services/approved-access-domain.service.ts
@@ -1399,16 +1368,6 @@ msgctxt "fieldMetadata.description"
 msgid "Audio-only recording"
 msgstr "শুধু অডিও রেকর্ডিং"
 
-#. js-lingui-id: aepsXP
-#: src/engine/core-modules/event-logs/event-logs.exception.ts
-msgid "Audit logs require an Enterprise subscription."
-msgstr "অডিট লগের জন্য একটি এন্টারপ্রাইজ সাবস্ক্রিপশন প্রয়োজন।"
-
-#. js-lingui-id: PKMDuT
-#: src/engine/core-modules/event-logs/event-logs.exception.ts
-msgid "Audit logs require ClickHouse to be configured."
-msgstr "অডিট লগের জন্য ClickHouse কনফিগার করা থাকতে হবে।"
-
 #. js-lingui-id: DBHTm/
 #: src/engine/api/graphql/graphql-query-runner/group-by/resolvers/utils/format-result-with-group-by-dimension-values.util.ts
 msgid "August"
@@ -1444,6 +1403,12 @@ msgstr "অথেনটিকেশন প্রয়োজন।"
 #: src/engine/core-modules/event-logs/filters/forbidden-exception-graphql.filter.ts
 msgid "Authentication required."
 msgstr "অথেনটিকেশন প্রয়োজন।"
+
+#. js-lingui-id: Z6TS/W
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.label"
+msgid "Authored template URL"
+msgstr "মূল টেমপ্লেট URL"
 
 #. js-lingui-id: hq1K5d
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workflow-automated-trigger-standard-flat-field-metadata.util.ts
@@ -1492,26 +1457,6 @@ msgstr "বিসিসি"
 msgctxt "commandMenuItem.shortLabel"
 msgid "Billing"
 msgstr "বিলিং"
-
-#. js-lingui-id: rkIGWa
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Billing customer not found."
-msgstr "বিলিং গ্রাহক পাওয়া যায়নি।"
-
-#. js-lingui-id: FNftTK
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Billing plan not found."
-msgstr "বিলিং প্ল্যান পাওয়া যায়নি।"
-
-#. js-lingui-id: LI7tcn
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Billing price not found."
-msgstr "বিলিং মূল্য পাওয়া যায়নি।"
-
-#. js-lingui-id: DDKhmc
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Billing product not found."
-msgstr "বিলিং পণ্য পাওয়া যায়নি।"
 
 #. js-lingui-id: /q4AFh
 #: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
@@ -2217,66 +2162,6 @@ msgstr "একাধিক সক্রিয় ওয়ার্কফ্ল�
 msgid "Cannot manage a blocklist entry of another workspace member."
 msgstr "অন্য ওয়ার্কস্পেস সদস্যের ব্লকলিস্ট এন্ট্রি পরিচালনা করা যায় না।"
 
-#. js-lingui-id: DAGexD
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
-msgid "Cannot modify predicate belonging to a different object."
-msgstr "ভিন্ন অবজেক্টের প্রেডিকেট পরিবর্তন করা যায় না।"
-
-#. js-lingui-id: xO923u
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
-msgid "Cannot modify predicate belonging to a different role."
-msgstr "ভিন্ন ভূমিকার প্রেডিকেট পরিবর্তন করা যায় না।"
-
-#. js-lingui-id: eiujBX
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
-msgid "Cannot modify predicate group belonging to a different object."
-msgstr "ভিন্ন অবজেক্টের প্রেডিকেট গ্রুপ পরিবর্তন করা যায় না।"
-
-#. js-lingui-id: 3niIR5
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
-msgid "Cannot modify predicate group belonging to a different role."
-msgstr "ভিন্ন ভূমিকার প্রেডিকেট গ্রুপ পরিবর্তন করা যায় না।"
-
-#. js-lingui-id: Su850d
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Cannot modify predicate group to change its object"
-msgstr "অবজেক্ট পরিবর্তনের জন্য প্রেডিকেট গ্রুপ পরিবর্তন করা যায় না"
-
-#. js-lingui-id: /lHFxo
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Cannot modify predicate group to change its object from {existingObjectMetadataIdentifier} to {updatedObjectMetadataIdentifier}"
-msgstr "প্রেডিকেট গ্রুপের অবজেক্ট {existingObjectMetadataIdentifier} থেকে {updatedObjectMetadataIdentifier}-এ পরিবর্তনের জন্য এটি পরিবর্তন করা যায় না"
-
-#. js-lingui-id: jm1hwE
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Cannot modify predicate group to change its role"
-msgstr "ভূমিকা পরিবর্তনের জন্য প্রেডিকেট গ্রুপ পরিবর্তন করা যায় না"
-
-#. js-lingui-id: yxykz2
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Cannot modify predicate group to change its role from {existingRoleIdentifier} to {updatedRoleIdentifier}"
-msgstr "প্রেডিকেট গ্রুপের ভূমিকা {existingRoleIdentifier} থেকে {updatedRoleIdentifier}-এ পরিবর্তনের জন্য এটি পরিবর্তন করা যায় না"
-
-#. js-lingui-id: HDo5ie
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Cannot modify predicate to change its object"
-msgstr "অবজেক্ট পরিবর্তনের জন্য প্রেডিকেট পরিবর্তন করা যায় না"
-
-#. js-lingui-id: ku/9og
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Cannot modify predicate to change its object from {existingObjectMetadataIdentifier} to {updatedObjectMetadataIdentifier}"
-msgstr "প্রেডিকেটের অবজেক্ট {existingObjectMetadataIdentifier} থেকে {updatedObjectMetadataIdentifier}-এ পরিবর্তনের জন্য এটি পরিবর্তন করা যায় না"
-
-#. js-lingui-id: 7JaPm8
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Cannot modify predicate to change its role"
-msgstr "ভূমিকা পরিবর্তনের জন্য প্রেডিকেট পরিবর্তন করা যায় না"
-
-#. js-lingui-id: uoi9Wy
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Cannot modify predicate to change its role from {existingRoleIdentifier} to {updatedRoleIdentifier}"
-msgstr "প্রেডিকেটের ভূমিকা {existingRoleIdentifier} থেকে {updatedRoleIdentifier}-এ পরিবর্তনের জন্য এটি পরিবর্তন করা যায় না"
-
 #. js-lingui-id: Q0diyJ
 #: src/engine/metadata-modules/permissions/permissions.exception.ts
 msgid "Cannot remove the last admin from the workspace."
@@ -2339,6 +2224,12 @@ msgstr "এই ফিল্ডের ধরনের জন্য চার্�
 msgid "Chart filter value is not valid for this operand"
 msgstr "এই অপারেন্ডের জন্য চার্ট ফিল্টারের মান বৈধ নয়"
 
+#. js-lingui-id: ApLkPY
+#: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
+msgctxt "objectMetadata.labelSingular"
+msgid "Chat"
+msgstr "চ্যাট"
+
 #. js-lingui-id: erTWgO
 #: src/engine/metadata-modules/ai/ai.exception.ts
 msgid "Chat message not found."
@@ -2369,6 +2260,12 @@ msgstr "চ্যাট থ্রেড"
 #. js-lingui-id: 9P+QyJ
 #: src/engine/metadata-modules/object-metadata/constants/standard-relation-field-properties.constant.ts
 msgctxt "fieldMetadata.label"
+msgid "Chats"
+msgstr "চ্যাট"
+
+#. js-lingui-id: 68T2AN
+#: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
+msgctxt "objectMetadata.labelPlural"
 msgid "Chats"
 msgstr "চ্যাট"
 
@@ -2907,6 +2804,18 @@ msgctxt "fieldMetadata.label"
 msgid "Conversations"
 msgstr "কথোপকথন"
 
+#. js-lingui-id: 5hyV33
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-page-layout-tabs.template.ts
+msgctxt "pageLayoutTab.title"
+msgid "Conversations"
+msgstr "কথোপকথন"
+
+#. js-lingui-id: Hl4lJ2
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-page-layout-tabs.template.ts
+msgctxt "pageLayoutWidget.title"
+msgid "Conversations"
+msgstr "কথোপকথন"
+
 #. js-lingui-id: z+qran
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workflow-run-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -3102,6 +3011,7 @@ msgstr "তৈরির সময়"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -3117,11 +3027,6 @@ msgstr "তৈরি করেছেন"
 #: src/engine/metadata-modules/flat-field-metadata/utils/from-create-field-input-to-flat-field-metadatas-to-create.util.ts
 msgid "Created field metadata, parent object metadata not found"
 msgstr "ফিল্ড মেটাডেটা তৈরি হয়েছে, প্যারেন্ট অবজেক্ট মেটাডেটা পাওয়া যায়নি"
-
-#. js-lingui-id: tpPGe6
-#: src/engine/core-modules/record-share/utils/validate-share-with-arg-or-throw.util.ts
-msgid "Creating a record of a private object requires the shareWith argument"
-msgstr "প্রাইভেট অবজেক্টের রেকর্ড তৈরি করতে shareWith আর্গুমেন্ট আবশ্যক"
 
 #. js-lingui-id: ezEYQZ
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/build-standard-target-flat-field-metadatas.util.ts
@@ -3146,6 +3051,7 @@ msgstr "প্রাইভেট অবজেক্টের রেকর্ড 
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -3182,6 +3088,7 @@ msgstr "তৈরির তারিখ"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -3217,16 +3124,6 @@ msgstr "তৈরির ফর্ম"
 #: src/engine/core-modules/usage-limit/utils/build-quota-exhausted-exception.util.ts
 msgid "Credit allowance exhausted for this billing period."
 msgstr "এই বিলিং সময়কালের জন্য ক্রেডিট সীমা শেষ হয়ে গেছে।"
-
-#. js-lingui-id: iMikvq
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Credit grant must expire after it becomes effective."
-msgstr "ক্রেডিট গ্র্যান্ট কার্যকর হওয়ার পরে মেয়াদ শেষ হতে হবে।"
-
-#. js-lingui-id: J0OIhA
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Credit grant not found."
-msgstr "ক্রেডিট গ্র্যান্ট পাওয়া যায়নি।"
 
 #. js-lingui-id: OZIOad
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workflow-automated-trigger-standard-flat-field-metadata.util.ts
@@ -3481,6 +3378,12 @@ msgctxt "pageLayout.name"
 msgid "Default Campaign Layout"
 msgstr "ডিফল্ট ক্যাম্পেইন লেআউট"
 
+#. js-lingui-id: fJiMYI
+#: src/engine/workspace-manager/twenty-standard-application/utils/page-layout-config/standard-agent-chat-thread-page-layout.config.ts
+msgctxt "pageLayout.name"
+msgid "Default Chat Layout"
+msgstr "ডিফল্ট চ্যাট লেআউট"
+
 #. js-lingui-id: aBOgPF
 #: src/engine/metadata-modules/page-layout/constants/standard-page-layout-names.ts
 msgctxt "pageLayout.name"
@@ -3628,6 +3531,12 @@ msgctxt "commandMenuItem.shortLabel"
 msgid "Deleted {objectLabelPlural}"
 msgstr "মুছে ফেলা {objectLabelPlural}"
 
+#. js-lingui-id: wG932w
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "Deleted at"
+msgstr "মুছে ফেলার সময়"
+
 #. js-lingui-id: Sf3H2K
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/build-standard-target-flat-field-metadatas.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-attachment-standard-flat-field-metadata.util.ts
@@ -3651,6 +3560,7 @@ msgstr "মুছে ফেলা {objectLabelPlural}"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -3731,6 +3641,12 @@ msgctxt "commandMenuItem.shortLabel"
 msgid "Design"
 msgstr "ডিজাইন"
 
+#. js-lingui-id: hlOMTM
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "Destination URL after recipient variables are replaced"
+msgstr "প্রাপকের ভেরিয়েবল প্রতিস্থাপনের পর গন্তব্য URL"
+
 #. js-lingui-id: BlbMIB
 #: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
 msgctxt "commandMenuItem.shortLabel"
@@ -3778,11 +3694,6 @@ msgstr "প্রদর্শন নাম"
 #: src/engine/core-modules/public-domain/public-domain.service.ts
 msgid "Domain already used for workspace custom domain"
 msgstr "ডোমেইনটি ইতোমধ্যে ওয়ার্কস্পেসের কাস্টম ডোমেইন হিসেবে ব্যবহৃত হচ্ছে"
-
-#. js-lingui-id: 2sIVDj
-#: src/engine/core-modules/dns-manager/services/dns-manager.service.ts
-msgid "Domain is already registered"
-msgstr "ডোমেইন ইতোমধ্যে নিবন্ধিত"
 
 #. js-lingui-id: PfJswy
 #: src/engine/core-modules/domain/custom-domain-manager/services/custom-domain-manager.service.ts
@@ -3880,11 +3791,6 @@ msgstr "ওয়ার্কফ্লো ডুপ্লিকেট করু�
 #: src/engine/metadata-modules/flat-field-metadata/validators/utils/validate-enum-flat-field-metadata.util.ts
 msgid "Duplicated option {field}"
 msgstr "ডুপ্লিকেট অপশন {field}"
-
-#. js-lingui-id: nTBzmZ
-#: src/engine/core-modules/record-share/utils/resolve-share-with-principal-or-throw.util.ts
-msgid "Each shareWith entry must target exactly one of workspaceMemberId, roleId or everyone"
-msgstr "প্রতিটি shareWith এন্ট্রি অবশ্যই workspaceMemberId, roleId বা everyone-এর ঠিক একটিকে লক্ষ্য করতে হবে"
 
 #. js-lingui-id: zhhpvr
 #: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
@@ -3985,11 +3891,6 @@ msgstr "ইমেইল ডোমেইন পাওয়া যায়নি
 #: src/engine/metadata-modules/message-channel/message-channel.exception.ts
 msgid "Email group is not configured on this server."
 msgstr "এই সার্ভারে ইমেইল গ্রুপ কনফিগার করা নেই।"
-
-#. js-lingui-id: hog3m7
-#: src/engine/core-modules/emailing-domain/exceptions/email-group-access.exception.ts
-msgid "Email group requires an Enterprise plan."
-msgstr "ইমেইল গ্রুপের জন্য এন্টারপ্রাইজ প্ল্যান আবশ্যক।"
 
 #. js-lingui-id: m9fD11
 #: src/engine/core-modules/email-verification/email-verification.exception.ts
@@ -4508,16 +4409,6 @@ msgstr "ফিচার কনফিগারেশন পাওয়া যা
 msgid "February"
 msgstr "ফেব্রুয়ারি"
 
-#. js-lingui-id: joINBp
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Field \"{fieldName}\" is not a many-to-one relation, it has no join column to compare against"
-msgstr "ফিল্ড \"{fieldName}\" একটি many-to-one রিলেশন নয়, তুলনা করার মতো কোনো জয়েন কলাম নেই"
-
-#. js-lingui-id: CJF9q0
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Field \"{workspaceMemberFieldName}\" is not a field of the workspaceMember object, the predicate would never apply"
-msgstr "ফিল্ড \"{workspaceMemberFieldName}\" workspaceMember অবজেক্টের ফিল্ড নয়, তাই প্রেডিকেটটি কখনো প্রযোজ্য হবে না"
-
 #. js-lingui-id: vngnhF
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-field-metadata-validator.service.ts
 msgid "Field already exists"
@@ -4563,10 +4454,6 @@ msgstr "ফিল্ড লেবেল আইডেন্টিফায়া�
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-field-permission-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-field-permission-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-field-permission-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-search-field-metadata-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-search-field-metadata-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-view-field-validator.service.ts
@@ -4582,7 +4469,6 @@ msgstr "ফিল্ড মেটাডেটা পাওয়া যায়
 
 #. js-lingui-id: JrAl/I
 #: src/engine/metadata-modules/permissions/permissions.exception.ts
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-runner/exceptions/workspace-migration-action-execution.exception.ts
 #: src/modules/dashboard/chart-data/exceptions/chart-data.exception.ts
 msgid "Field metadata not found."
@@ -4745,6 +4631,7 @@ msgstr "পূর্ণ-টেক্সট অনুসন্ধানে ব্
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -4807,11 +4694,6 @@ msgstr "ফিল্ডসমূহ"
 msgctxt "pageLayoutWidget.title"
 msgid "Fields"
 msgstr "ফিল্ডসমূহ"
-
-#. js-lingui-id: 3txiAO
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Fields \"{fieldName}\" and \"{workspaceMemberFieldName}\" must be relations pointing to the same object to be compared"
-msgstr "তুলনা করতে হলে ফিল্ড \"{fieldName}\" ও \"{workspaceMemberFieldName}\" অবশ্যই একই অবজেক্টের দিকে নির্দেশকারী রিলেশন হতে হবে"
 
 #. js-lingui-id: 9HjeLQ
 #: src/engine/metadata-modules/view-field-group/services/fields-widget-upsert.service.ts
@@ -5000,6 +4882,21 @@ msgstr "ফর্ম অ্যাকশন ফিল্ডের নাম অ�
 #: src/modules/workflow/workflow-trigger/utils/assert-form-step-is-valid.util.ts
 msgid "Form action must have at least one field"
 msgstr "ফর্ম অ্যাকশনে কমপক্ষে একটি ফিল্ড থাকতে হবে"
+
+#. js-lingui-id: JRr+QW
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/validate-logic-function-forwarded-request-headers.util.ts
+msgid "Forwarded request headers must be a list of header names"
+msgstr "ফরওয়ার্ড করা রিকোয়েস্ট হেডার অবশ্যই হেডারের নামের তালিকা হতে হবে"
+
+#. js-lingui-id: VMhHnD
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/validate-logic-function-forwarded-request-headers.util.ts
+msgid "forwardedRequestHeaders cannot include credential headers: {headerNames}"
+msgstr "forwardedRequestHeaders-এ ক্রেডেনশিয়াল হেডার থাকতে পারবে না: {headerNames}"
+
+#. js-lingui-id: u1byEn
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/validate-logic-function-forwarded-request-headers.util.ts
+msgid "forwardedRequestHeaders must be an array of strings"
+msgstr "forwardedRequestHeaders অবশ্যই স্ট্রিংয়ের অ্যারে হতে হবে"
 
 #. js-lingui-id: 39y5bn
 #: src/engine/api/graphql/graphql-query-runner/group-by/resolvers/utils/format-result-with-group-by-dimension-values.util.ts
@@ -5353,6 +5250,12 @@ msgstr "হ্যান্ডলারের নাম অবৈধ"
 msgid "handlerName must be a valid JavaScript identifier or dotted path"
 msgstr "handlerName অবশ্যই একটি বৈধ JavaScript আইডেন্টিফায়ার বা ডটেড পাথ হতে হবে"
 
+#. js-lingui-id: wtkOku
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "Hash of the authored template and resolved destination URLs"
+msgstr "মূল টেমপ্লেট ও সমাধানকৃত গন্তব্য URL-এর হ্যাশ"
+
 #. js-lingui-id: 9jN+JX
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-message-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
@@ -5425,6 +5328,7 @@ msgstr "iCal UID"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -5468,6 +5372,7 @@ msgstr "ID"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -5484,16 +5389,6 @@ msgstr "ID"
 #: src/engine/metadata-modules/flat-field-metadata/validators/utils/validate-searchable-flat-field-metadata.util.ts
 msgid "ID field cannot be searched"
 msgstr "ID ফিল্ডে অনুসন্ধান করা যায় না"
-
-#. js-lingui-id: TGM/Xy
-#: src/engine/core-modules/sso/sso.exception.ts
-msgid "Identity provider already exists."
-msgstr "আইডেন্টিটি প্রোভাইডার আগে থেকেই আছে।"
-
-#. js-lingui-id: 6cVc+b
-#: src/engine/core-modules/sso/sso.exception.ts
-msgid "Identity provider not found."
-msgstr "আইডেন্টিটি প্রোভাইডার পাওয়া যায়নি।"
 
 #. js-lingui-id: YcVn4w
 #: src/engine/metadata-modules/flat-field-metadata/validators/utils/validate-enum-flat-field-metadata.util.ts
@@ -5632,15 +5527,20 @@ msgstr "এজেন্টের ইনপুট অবৈধ।"
 msgid "Invalid aggregate fields parameter."
 msgstr "অ্যাগ্রিগেট ফিল্ড প্যারামিটার অবৈধ।"
 
-#. js-lingui-id: pvMXsN
+#. js-lingui-id: kwF4Vs
 #: src/engine/metadata-modules/ai/ai.exception.ts
-msgid "Invalid answer for this question."
-msgstr "এই প্রশ্নের উত্তর অবৈধ।"
+msgid "Invalid answer for this request."
+msgstr "এই অনুরোধের জন্য উত্তরটি সঠিক নয়।"
 
 #. js-lingui-id: 56bSD0
 #: src/engine/core-modules/application/application-variable/application-variable.exception.ts
 msgid "Invalid application variable input."
 msgstr "অ্যাপ্লিকেশন ভ্যারিয়েবলের ইনপুট অবৈধ।"
+
+#. js-lingui-id: fOpg3H
+#: src/engine/core-modules/application/application-manifest/converters/from-workflow-manifest-to-universal-flat-workflow-or-throw.util.ts
+msgid "Invalid application workflow definition."
+msgstr "অ্যাপ্লিকেশন ওয়ার্কফ্লোর সংজ্ঞাটি সঠিক নয়।"
 
 #. js-lingui-id: KNrRpL
 #: src/engine/metadata-modules/permissions/permissions.exception.ts
@@ -5758,11 +5658,6 @@ msgstr "সংযুক্ত অ্যাকাউন্টের ইনপু�
 #: src/engine/core-modules/record-transformer/utils/transform-phones-value.util.ts
 msgid "Invalid country code {countryCode}"
 msgstr "দেশের কোড {countryCode} অবৈধ"
-
-#. js-lingui-id: vplJ+F
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Invalid credit amount."
-msgstr "ক্রেডিটের পরিমাণ অবৈধ।"
 
 #. js-lingui-id: egz9rA
 #: src/engine/metadata-modules/object-metadata/object-metadata.exception.ts
@@ -5904,11 +5799,6 @@ msgstr "ঘণ্টার মান অবৈধ। মান ০ থেকে 
 msgid "Invalid hour value. Should be integer greater than 1"
 msgstr "ঘণ্টার মান অবৈধ। মান ১-এর চেয়ে বড় পূর্ণসংখ্যা হতে হবে"
 
-#. js-lingui-id: 6WLJFQ
-#: src/engine/core-modules/sso/sso.exception.ts
-msgid "Invalid identity provider type."
-msgstr "আইডেন্টিটি প্রোভাইডারের ধরন অবৈধ।"
-
 #. js-lingui-id: xfXYBX
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Invalid input for application registration."
@@ -5920,16 +5810,6 @@ msgstr "অ্যাপ্লিকেশন নিবন্ধনের ইন�
 #: src/engine/core-modules/auth/auth.exception.ts
 msgid "Invalid input provided."
 msgstr "প্রদত্ত ইনপুট অবৈধ।"
-
-#. js-lingui-id: vtBwCe
-#: src/engine/core-modules/sso/services/sso.service.ts
-msgid "Invalid issuer URL: {reason}"
-msgstr "ইস্যুয়ার URL অবৈধ: {reason}"
-
-#. js-lingui-id: 4MWDA2
-#: src/engine/core-modules/sso/sso.exception.ts
-msgid "Invalid issuer URL."
-msgstr "ইস্যুয়ার URL অবৈধ।"
 
 #. js-lingui-id: tm//h9
 #: src/engine/metadata-modules/utils/exceptions/invalid-metadata.exception.ts
@@ -6009,11 +5889,6 @@ msgstr "অর্ডার বাই প্যারামিটার অবৈ
 msgid "Invalid order by with group by parameter."
 msgstr "গ্রুপ বাই প্যারামিটারসহ অর্ডার বাই অবৈধ।"
 
-#. js-lingui-id: 4rRyz1
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "Invalid Organization key."
-msgstr "অর্গানাইজেশন কী অবৈধ।"
-
 #. js-lingui-id: LM08/z
 #: src/engine/metadata-modules/page-layout/exceptions/page-layout.exception.ts
 msgid "Invalid page layout data."
@@ -6076,16 +5951,6 @@ msgstr "ফোনের দেশের কোড অবৈধ।"
 msgid "Invalid phone number."
 msgstr "ফোন নম্বর অবৈধ।"
 
-#. js-lingui-id: r+9b/a
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Invalid price."
-msgstr "মূল্য অবৈধ।"
-
-#. js-lingui-id: tkzFzG
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Invalid pricing tiers."
-msgstr "মূল্যের স্তর অবৈধ।"
-
 #. js-lingui-id: XBYAgs
 #: src/engine/metadata-modules/connected-account/exceptions/connected-account-refresh-tokens.exception.ts
 msgid "Invalid refresh token."
@@ -6117,16 +5982,6 @@ msgstr "রেসপন্স ফরম্যাটের ধরন অবৈধ
 msgid "Invalid role target data."
 msgstr "ভূমিকার টার্গেট ডেটা অবৈধ।"
 
-#. js-lingui-id: ppA1Aq
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
-msgid "Invalid row level permission predicate data."
-msgstr "রো লেভেল অনুমতির প্রেডিকেট ডেটা অবৈধ।"
-
-#. js-lingui-id: nwC2sc
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
-msgid "Invalid row level permission predicate group data."
-msgstr "রো লেভেল অনুমতির প্রেডিকেট গ্রুপ ডেটা অবৈধ।"
-
 #. js-lingui-id: xzNMzS
 #: src/engine/metadata-modules/logic-function/logic-function.exception.ts
 msgid "Invalid seed project configuration."
@@ -6156,16 +6011,6 @@ msgstr "স্ট্রিং ফরম্যাট অবৈধ।"
 #: src/engine/core-modules/workspace/workspace.exception.ts
 msgid "Invalid subdomain."
 msgstr "সাবডোমেইন অবৈধ।"
-
-#. js-lingui-id: Do5gvp
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Invalid subscription item."
-msgstr "সাবস্ক্রিপশন আইটেম অবৈধ।"
-
-#. js-lingui-id: mDAXg+
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Invalid subscription."
-msgstr "সাবস্ক্রিপশন অবৈধ।"
 
 #. js-lingui-id: WreNd7
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-webhook-validator.service.ts
@@ -6205,9 +6050,18 @@ msgstr "URL ফরম্যাট অবৈধ।"
 
 #. js-lingui-id: Z3Su9z
 #: src/engine/api/graphql/workspace-query-runner/utils/assert-is-valid-uuid.util.ts
-#: src/engine/core-modules/record-share/utils/resolve-share-with-principal-or-throw.util.ts
 msgid "Invalid UUID format."
 msgstr "UUID ফরম্যাট অবৈধ।"
+
+#. js-lingui-id: VJ3pD8
+#: src/engine/metadata-modules/validation-rule/validation-rule.exception.ts
+msgid "Invalid validation rule expression."
+msgstr "ভ্যালিডেশন রুলের এক্সপ্রেশনটি সঠিক নয়।"
+
+#. js-lingui-id: x0Uq3/
+#: src/engine/metadata-modules/validation-rule/validation-rule.exception.ts
+msgid "Invalid validation rule input."
+msgstr "ভ্যালিডেশন রুলের ইনপুটটি সঠিক নয়।"
 
 #. js-lingui-id: RyBgV/
 #: src/engine/core-modules/approved-access-domain/approved-access-domain.exception.ts
@@ -6481,11 +6335,6 @@ msgctxt "fieldMetadata.label"
 msgid "Is Organizer"
 msgstr "আয়োজক"
 
-#. js-lingui-id: 1bOGPq
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "IS_CONFIG_VARIABLES_IN_DB_ENABLED is false on your server. Please add ENTERPRISE_KEY to your .env file manually."
-msgstr "আপনার সার্ভারে IS_CONFIG_VARIABLES_IN_DB_ENABLED বন্ধ আছে। অনুগ্রহ করে আপনার .env ফাইলে ENTERPRISE_KEY ম্যানুয়ালি যোগ করুন।"
-
 #. js-lingui-id: rjyWPb
 #: src/engine/api/graphql/graphql-query-runner/group-by/resolvers/utils/format-result-with-group-by-dimension-values.util.ts
 msgid "January"
@@ -6721,6 +6570,12 @@ msgctxt "fieldMetadata.label"
 msgid "Last Stream Error"
 msgstr "সর্বশেষ স্ট্রিম ত্রুটি"
 
+#. js-lingui-id: 94QD51
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "Last time the link was changed"
+msgstr "লিংকটি সর্বশেষ পরিবর্তনের সময়"
+
 #. js-lingui-id: OBGY97
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/build-standard-target-flat-field-metadatas.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-attachment-standard-flat-field-metadata.util.ts
@@ -6779,6 +6634,7 @@ msgstr "রেকর্ড সর্বশেষ যখন পরিবর্ত
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -6805,6 +6661,12 @@ msgstr "বার চার্ট উইজেট \"{widgetTitle}\" এর জ�
 #: src/engine/core-modules/usage-limit/exceptions/usage-limit.exception.ts
 msgid "Limits scoped below the workspace require the Organization plan."
 msgstr "ওয়ার্কস্পেসের নিচের স্তরে সীমা নির্ধারণ করতে Organization প্ল্যান প্রয়োজন।"
+
+#. js-lingui-id: T2S+Em
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "Link position"
+msgstr "লিংকের অবস্থান"
 
 #. js-lingui-id: sAG9OB
 #: src/engine/metadata-modules/timeline-activity-type/constants/standard-timeline-activity-type-definitions.constant.ts
@@ -7550,11 +7412,6 @@ msgstr "ডেকোরেটর কনফিগারেশন অনুপস�
 msgid "Missing main alias target."
 msgstr "প্রধান অ্যালিয়াস টার্গেট অনুপস্থিত।"
 
-#. js-lingui-id: W5hpOP
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Missing request body."
-msgstr "অনুরোধের বডি অনুপস্থিত।"
-
 #. js-lingui-id: gwIXRX
 #: src/engine/twenty-orm/utils/compute-relation-connect-query-configs.util.ts
 msgid "Missing required fields: at least one unique constraint have to be fully populated for \"{connectFieldName}\"."
@@ -7591,11 +7448,6 @@ msgstr "মাল্টি-সিলেক্ট ফিল্ডের ডিফ
 #: src/engine/api/common/common-query-runners/common-create-many-query-runner/utils/get-matching-record-id.util.ts
 msgid "Multiple records found with the same unique field values for {conflictingFieldsValues}. Cannot determine which record to update."
 msgstr "{conflictingFieldsValues} এর জন্য একই ইউনিক ফিল্ড মানসহ একাধিক রেকর্ড পাওয়া গেছে। কোন রেকর্ড আপডেট করতে হবে তা নির্ধারণ করা যাচ্ছে না।"
-
-#. js-lingui-id: B9dbXq
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Multiple subscriptions found where one was expected."
-msgstr "একটি প্রত্যাশিত থাকলেও একাধিক সাবস্ক্রিপশন পাওয়া গেছে।"
 
 #. js-lingui-id: egii0n
 #: src/engine/metadata-modules/page-layout/constants/standard-page-layout-names.ts
@@ -7750,6 +7602,18 @@ msgstr "পদক্ষেপ প্রয়োজন"
 msgctxt "fieldMetadata.label"
 msgid "New"
 msgstr "নতুন"
+
+#. js-lingui-id: y2lV0S
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
+msgctxt "commandMenuItem.label"
+msgid "New chat"
+msgstr "নতুন চ্যাট"
+
+#. js-lingui-id: xKvfAx
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
+msgctxt "commandMenuItem.shortLabel"
+msgid "New chat"
+msgstr "নতুন চ্যাট"
 
 #. js-lingui-id: TYhxR+
 #: src/engine/core-modules/user/services/user.service.ts
@@ -8124,14 +7988,6 @@ msgstr "অবজেক্ট মেটাডেটা আইডি"
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-object-permission-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-page-layout-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-page-layout-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-search-field-metadata-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-search-field-metadata-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/validate-flat-view-creation.util.ts
@@ -8141,8 +7997,6 @@ msgstr "অবজেক্ট মেটাডেটা পাওয়া যা
 
 #. js-lingui-id: rHce90
 #: src/engine/metadata-modules/permissions/permissions.exception.ts
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-runner/exceptions/workspace-migration-action-execution.exception.ts
 #: src/modules/dashboard/chart-data/exceptions/chart-data.exception.ts
 #: src/modules/workflow/common/exceptions/workflow-common.exception.ts
@@ -8330,27 +8184,22 @@ msgstr "শুধুমাত্র একটি ওয়ার্কফ্ল�
 msgid "Only the person who created this workflow can change who sees it"
 msgstr "যে ব্যক্তি এই ওয়ার্কফ্লো তৈরি করেছেন, শুধুমাত্র তিনিই এটি কারা দেখতে পারবেন তা পরিবর্তন করতে পারেন"
 
+#. js-lingui-id: E3ezWc
+#: src/engine/core-modules/workflow/resolvers/workflow-version-step.resolver.ts
+msgid "Only the values of this form can be changed."
+msgstr "এই ফর্মের কেবল মানগুলো পরিবর্তন করা যায়।"
+
 #. js-lingui-id: lWLaJ5
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workspace-member-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
 msgid "Open Records In"
 msgstr "রেকর্ড যেখানে খুলবে"
 
-#. js-lingui-id: j1We5+
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Operand \"{operand}\" is not supported on a relation field, use IS or IS_NOT"
-msgstr "রিলেশন ফিল্ডে \"{operand}\" অপারেন্ড সমর্থিত নয়, IS বা IS_NOT ব্যবহার করুন"
-
 #. js-lingui-id: e/+ykp
 #. placeholder {0}: allowedOperands.join(', ')
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/get-incompatible-view-filter-operand-error.util.ts
 msgid "Operand \"{operand}\" is not supported on field type \"{filterType}\". Supported operands: {0}."
 msgstr "\"{filterType}\" ফিল্ড টাইপে \"{operand}\" অপারেন্ড সমর্থিত নয়। সমর্থিত অপারেন্ড: {0}।"
-
-#. js-lingui-id: iD+jGc
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Operand \"{operand}\" requires a value, an empty predicate would remove the row restriction entirely"
-msgstr "\"{operand}\" অপারেন্ডের জন্য একটি মান আবশ্যক, ফাঁকা প্রেডিকেট সারির সীমাবদ্ধতা সম্পূর্ণ তুলে দেবে"
 
 #. js-lingui-id: Rh2dh5
 #: src/engine/metadata-modules/flat-page-layout-widget/validators/utils/validate-chart-filter.util.ts
@@ -8699,14 +8548,6 @@ msgstr "PAGE_LAYOUT নেভিগেশন মেনু আইটেমকে 
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-navigation-menu-item-validator.service.ts
 msgid "Parent navigation menu item not found"
 msgstr "প্যারেন্ট নেভিগেশন মেনু আইটেম পাওয়া যায়নি"
-
-#. js-lingui-id: Xsgh7b
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Parent row level permission predicate group not found"
-msgstr "প্যারেন্ট সারি-স্তরের অনুমতি প্রেডিকেট গ্রুপ পাওয়া যায়নি"
 
 #. js-lingui-id: 6OzP7Y
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-view-filter-group-validator.service.ts
@@ -9080,6 +8921,7 @@ msgstr "যোগাযোগকারী ব্যক্তি"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -9109,17 +8951,6 @@ msgstr "অবস্থান অবশ্যই একটি সসীম স�
 #: src/engine/metadata-modules/logic-function/logic-function.exception.ts
 msgid "Prebuilt bundle is not installed on the function. Rebuild and try again."
 msgstr "ফাংশনে প্রিবিল্ট বান্ডেল ইনস্টল করা নেই। আবার বিল্ড করে পুনরায় চেষ্টা করুন।"
-
-#. js-lingui-id: OAanPr
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Predicate is missing a value"
-msgstr "প্রেডিকেটে মান নেই"
-
-#. js-lingui-id: a/WH2z
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Predicate value is not valid for this operand"
-msgstr "এই অপারেন্ডের জন্য প্রেডিকেটের মান বৈধ নয়"
 
 #. js-lingui-id: /h13bI
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workspace-member-standard-flat-field-metadata.util.ts
@@ -9302,11 +9133,6 @@ msgstr "পাবলিক ডোমেইন ইতিমধ্যে নিব
 msgid "Public domain not found."
 msgstr "পাবলিক ডোমেইন পাওয়া যায়নি।"
 
-#. js-lingui-id: Capzni
-#: src/engine/core-modules/dns-manager/services/dns-manager.service.ts
-msgid "Public domain URL is not defined. Please set the PUBLIC_DOMAIN_URL environment variable"
-msgstr "পাবলিক ডোমেইন URL নির্ধারিত নেই। অনুগ্রহ করে PUBLIC_DOMAIN_URL এনভায়রনমেন্ট ভেরিয়েবল সেট করুন"
-
 #. js-lingui-id: vVCf2E
 #: src/modules/dashboard/chart-data/exceptions/chart-data.exception.ts
 msgid "Query execution failed."
@@ -9444,6 +9270,13 @@ msgstr "রেকর্ড শেয়ারের অবস্থান"
 msgctxt "objectMetadata.labelPlural"
 msgid "Record shares"
 msgstr "রেকর্ড শেয়ার"
+
+#. js-lingui-id: +bkV7c
+#: src/engine/core-modules/record-share/record-share.exception.ts
+#: src/engine/core-modules/record-share/services/record-sharing.service.ts
+#: src/engine/core-modules/record-share/services/share-with.service.ts
+msgid "Record sharing is not available."
+msgstr "রেকর্ড শেয়ার করা সম্ভব নয়।"
 
 #. js-lingui-id: LVUF8D
 #: src/engine/metadata-modules/view/services/view-widget-upsert.service.ts
@@ -9648,6 +9481,11 @@ msgctxt "timelineActivityType.label"
 msgid "removed an attachment"
 msgstr "একটি সংযুক্তি সরিয়েছেন"
 
+#. js-lingui-id: q7Wqlh
+#: src/engine/core-modules/application/application-manifest/utils/add-workflow-manifests-to-flat-entity-maps-or-throw.util.ts
+msgid "Removing application workflows is not supported yet."
+msgstr "অ্যাপ্লিকেশন ওয়ার্কফ্লো সরানো এখনও সমর্থিত নয়।"
+
 #. js-lingui-id: rwpwIw
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-campaign-delivery-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -9699,6 +9537,12 @@ msgstr "অনুরোধ করা হয়েছে"
 #: src/engine/core-modules/file/file.exception.ts
 msgid "Requested file range cannot be served."
 msgstr "অনুরোধ করা ফাইলের রেঞ্জ সরবরাহ করা সম্ভব নয়।"
+
+#. js-lingui-id: pvmev1
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.label"
+msgid "Resolved destination URL"
+msgstr "সমাধানকৃত গন্তব্য URL"
 
 #. js-lingui-id: MU8Slt
 #: src/engine/core-modules/server-route-trigger/exceptions/server-route-trigger.exception.ts
@@ -9783,6 +9627,12 @@ msgstr "পুনরুদ্ধার করুন"
 msgctxt "commandMenuItem.label"
 msgid "Restore {objectLabel}"
 msgstr "{objectLabel} পুনরুদ্ধার করুন"
+
+#. js-lingui-id: Ns9Rpt
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.label"
+msgid "Restricted"
+msgstr "সীমাবদ্ধ"
 
 #. js-lingui-id: xKCu0t
 #: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
@@ -9884,14 +9734,6 @@ msgstr "ভূমিকার নাম অবৈধ"
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
 msgid "Role not found"
 msgstr "ভূমিকা পাওয়া যায়নি"
 
@@ -9899,8 +9741,6 @@ msgstr "ভূমিকা পাওয়া যায়নি"
 #: src/engine/metadata-modules/ai/ai.exception.ts
 #: src/engine/metadata-modules/permissions/permissions.exception.ts
 #: src/engine/metadata-modules/role/exceptions/role-target.exception.ts
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
 msgid "Role not found."
 msgstr "ভূমিকা পাওয়া যায়নি।"
 
@@ -9975,79 +9815,45 @@ msgstr "রুট পাওয়া যায়নি।"
 msgid "Route path already exists."
 msgstr "রুট পাথ ইতিমধ্যে আছে।"
 
+#. js-lingui-id: k2dqAu
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/validate-logic-function-forwarded-request-headers.util.ts
+msgid "Route triggers cannot forward credential headers"
+msgstr "রুট ট্রিগার ক্রেডেনশিয়াল হেডার ফরওয়ার্ড করতে পারে না"
+
 #. js-lingui-id: dFzdKL
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
 msgid "Row cause"
 msgstr "সারির কারণ"
 
-#. js-lingui-id: /ruB5e
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Row level permission predicate already exists"
-msgstr "সারি-স্তরের অনুমতি প্রেডিকেট ইতিমধ্যে আছে"
+#. js-lingui-id: XoVCIO
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
+msgid "Row-level permission predicate group not found"
+msgstr "সারি-স্তরের অনুমতির প্রেডিকেট গ্রুপ পাওয়া যায়নি"
 
-#. js-lingui-id: RwBHMj
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
+#. js-lingui-id: u0jww5
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
+msgid "Row-level permission predicate not found"
+msgstr "সারি-স্তরের অনুমতির প্রেডিকেট পাওয়া যায়নি"
+
+#. js-lingui-id: QrBlrk
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
+msgid "Row-level permission rules are not available in BanglaCRM"
+msgstr "BanglaCRM-এ সারি-স্তরের অনুমতির রুল পাওয়া যায় না"
+
+#. js-lingui-id: h/PIgq
 #: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
-msgid "Row level permission predicate feature is disabled."
-msgstr "সারি-স্তরের অনুমতি প্রেডিকেট ফিচার নিষ্ক্রিয় আছে।"
-
-#. js-lingui-id: lG+q53
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Row level permission predicate group already exists"
-msgstr "সারি-স্তরের অনুমতি প্রেডিকেট গ্রুপ ইতিমধ্যে আছে"
-
-#. js-lingui-id: va8c5P
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Row level permission predicate group not found"
-msgstr "সারি-স্তরের অনুমতি প্রেডিকেট গ্রুপ পাওয়া যায়নি"
-
-#. js-lingui-id: HBfLro
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate-group.exception.ts
-msgid "Row level permission predicate group not found."
-msgstr "সারি-স্তরের অনুমতি প্রেডিকেট গ্রুপ পাওয়া যায়নি।"
-
-#. js-lingui-id: vMP7nZ
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Row level permission predicate group to delete not found"
-msgstr "মুছে ফেলার জন্য সারি-স্তরের অনুমতি প্রেডিকেট গ্রুপ পাওয়া যায়নি"
-
-#. js-lingui-id: NhW7fb
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Row level permission predicate group to update not found"
-msgstr "আপডেটের জন্য সারি-স্তরের অনুমতি প্রেডিকেট গ্রুপ পাওয়া যায়নি"
-
-#. js-lingui-id: j4iZI5
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-group-validator.service.ts
-msgid "Row level permission predicate group with this universal identifier already exists"
-msgstr "এই ইউনিভার্সাল আইডেন্টিফায়ারসহ সারি-স্তরের অনুমতি প্রেডিকেট গ্রুপ ইতিমধ্যে আছে"
-
-#. js-lingui-id: fEazMl
-#: src/engine/metadata-modules/row-level-permission-predicate/exceptions/row-level-permission-predicate.exception.ts
-msgid "Row level permission predicate not found."
-msgstr "সারি-স্তরের অনুমতি প্রেডিকেট পাওয়া যায়নি।"
-
-#. js-lingui-id: zdTUvE
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Row level permission predicate to delete not found"
-msgstr "মুছে ফেলার জন্য সারি-স্তরের অনুমতি প্রেডিকেট পাওয়া যায়নি"
-
-#. js-lingui-id: aeNy7i
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Row level permission predicate to update not found"
-msgstr "আপডেটের জন্য সারি-স্তরের অনুমতি প্রেডিকেট পাওয়া যায়নি"
-
-#. js-lingui-id: B4yoLq
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Row level permission predicate with this universal identifier already exists"
-msgstr "এই ইউনিভার্সাল আইডেন্টিফায়ারসহ সারি-স্তরের অনুমতি প্রেডিকেট ইতিমধ্যে আছে"
+msgid "Row-level permission rules are not available in BanglaCRM."
+msgstr "BanglaCRM-এ সারি-স্তরের অনুমতির রুল পাওয়া যায় না।"
 
 #. js-lingui-id: 2feo6q
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
@@ -10218,6 +10024,7 @@ msgstr "সার্চ ভেক্টর"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -10270,18 +10077,6 @@ msgstr "রান দেখুন"
 msgctxt "commandMenuItem.shortLabel"
 msgid "See Runs"
 msgstr "রান দেখুন"
-
-#. js-lingui-id: pRQO5R
-#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
-msgctxt "commandMenuItem.label"
-msgid "See Version"
-msgstr "ভার্সন দেখুন"
-
-#. js-lingui-id: onFkTP
-#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
-msgctxt "commandMenuItem.shortLabel"
-msgid "See Version"
-msgstr "ভার্সন দেখুন"
 
 #. js-lingui-id: cyovqN
 #: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
@@ -10545,6 +10340,20 @@ msgstr "সেটিংস মেনু আইটেমের শিরোনা
 msgid "Settings menu item title is required"
 msgstr "সেটিংস মেনু আইটেমের শিরোনাম আবশ্যক"
 
+#. js-lingui-id: r+zQgZ
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
+msgctxt "commandMenuItem.shortLabel"
+msgid "Share"
+msgstr "শেয়ার করুন"
+
+#. js-lingui-id: yBQtdU
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
+#: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
+msgctxt "commandMenuItem.label"
+msgid "Share {objectLabelSingular}"
+msgstr "{objectLabelSingular} শেয়ার করুন"
+
 #. js-lingui-id: mPgP26
 #: src/engine/workspace-manager/twenty-standard-application/constants/standard-command-menu-item.constant.ts
 msgctxt "commandMenuItem.shortLabel"
@@ -10563,20 +10372,17 @@ msgctxt "fieldMetadata.description"
 msgid "Shared record"
 msgstr "শেয়ার করা রেকর্ড"
 
-#. js-lingui-id: 4FadYd
-#: src/engine/core-modules/record-share/utils/validate-share-with-principals-or-throw.util.ts
-msgid "shareWith names a role that does not belong to this workspace"
-msgstr "shareWith এমন একটি ভূমিকার নাম উল্লেখ করেছে যা এই ওয়ার্কস্পেসের নয়"
+#. js-lingui-id: K9lEbt
+#: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
+msgctxt "objectMetadata.labelSingular"
+msgid "Short link"
+msgstr "সংক্ষিপ্ত লিংক"
 
-#. js-lingui-id: 4PQnEW
-#: src/engine/core-modules/record-share/utils/validate-share-with-principals-or-throw.util.ts
-msgid "shareWith names a workspace member that does not belong to this workspace"
-msgstr "shareWith এমন একজন ওয়ার্কস্পেস সদস্যের নাম উল্লেখ করেছে যিনি এই ওয়ার্কস্পেসের নন"
-
-#. js-lingui-id: qTLqMS
-#: src/engine/core-modules/record-share/utils/validate-share-with-arg-or-throw.util.ts
-msgid "shareWith names the same principal more than once"
-msgstr "shareWith একই প্রিন্সিপালের নাম একাধিকবার উল্লেখ করেছে"
+#. js-lingui-id: Cftw//
+#: src/engine/workspace-manager/twenty-standard-application/utils/object-metadata/create-standard-flat-object-metadata.util.ts
+msgctxt "objectMetadata.labelPlural"
+msgid "Short links"
+msgstr "সংক্ষিপ্ত লিংক"
 
 #. js-lingui-id: dOTj0U
 #: src/engine/core-modules/record-export/services/record-export.workspace-service.ts
@@ -10819,16 +10625,6 @@ msgctxt "fieldMetadata.label"
 msgid "Spreadsheet"
 msgstr "স্প্রেডশিট"
 
-#. js-lingui-id: IP+RN5
-#: src/engine/core-modules/sso/sso.exception.ts
-msgid "SSO configuration error."
-msgstr "SSO কনফিগারেশনে ত্রুটি।"
-
-#. js-lingui-id: NflMcG
-#: src/engine/core-modules/sso/sso.exception.ts
-msgid "SSO is disabled."
-msgstr "SSO নিষ্ক্রিয় করা আছে।"
-
 #. js-lingui-id: drcYgn
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
@@ -10933,11 +10729,6 @@ msgstr "অবস্থাসমূহ"
 msgid "Statuses cannot be set manually."
 msgstr "অবস্থা ম্যানুয়ালি নির্ধারণ করা যায় না।"
 
-#. js-lingui-id: u+rv4L
-#: src/modules/workflow/workflow-runner/workspace-services/workflow-runner.workspace-service.ts
-msgid "Step is not a form"
-msgstr "ধাপটি কোনো ফর্ম নয়"
-
 #. js-lingui-id: 9vB6Yo
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workflow-run-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.label"
@@ -10993,26 +10784,6 @@ msgstr "বিষয়"
 msgctxt "fieldMetadata.label"
 msgid "Subject"
 msgstr "বিষয়"
-
-#. js-lingui-id: x0Vn7k
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Subscription is not in trial period."
-msgstr "সাবস্ক্রিপশন ট্রায়াল সময়কালে নেই।"
-
-#. js-lingui-id: nnWIIb
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Subscription item not found."
-msgstr "সাবস্ক্রিপশন আইটেম পাওয়া যায়নি।"
-
-#. js-lingui-id: uo7UmH
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Subscription not found."
-msgstr "সাবস্ক্রিপশন পাওয়া যায়নি।"
-
-#. js-lingui-id: VNohoc
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Subscription phase not found."
-msgstr "সাবস্ক্রিপশন পর্যায় পাওয়া যায়নি।"
 
 #. js-lingui-id: RUXdNM
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-call-recording-standard-flat-field-metadata.util.ts
@@ -11319,6 +11090,12 @@ msgctxt "fieldMetadata.description"
 msgid "TaskTarget task"
 msgstr "TaskTarget কাজ"
 
+#. js-lingui-id: nuuwhl
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.label"
+msgid "Template and resolved URL hash"
+msgstr "টেমপ্লেট ও সমাধানকৃত URL-এর হ্যাশ"
+
 #. js-lingui-id: 2kFzQB
 #: src/engine/core-modules/file/file.exception.ts
 msgid "Temporary file cannot be downloaded."
@@ -11431,6 +11208,13 @@ msgstr "অ্যাপ্লিকেশনে কোনো বৈধ ভূম
 msgid "The application key-value entry could not be saved. Please try again."
 msgstr "অ্যাপ্লিকেশনের কী-ভ্যালু এন্ট্রি সংরক্ষণ করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।"
 
+#. js-lingui-id: Y24OF2
+#: src/engine/core-modules/application/application-manifest/utils/add-workflow-manifests-to-flat-entity-maps-or-throw.util.ts
+#: src/engine/core-modules/workflow/exceptions/core-workflow-metadata.exception.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/validate-application-workflow-version.util.ts
+msgid "The application workflow definition is invalid."
+msgstr "অ্যাপ্লিকেশন ওয়ার্কফ্লোর সংজ্ঞাটি সঠিক নয়।"
+
 #. js-lingui-id: WPAHpm
 #: src/engine/core-modules/logic-function/logic-function-trigger/triggers/route/exceptions/route-trigger.exception.ts
 msgid "The application's production dependencies are too large to install. Move packages that are not imported by its logic functions (UI libraries, dev tooling) out of \"dependencies\"."
@@ -11481,6 +11265,12 @@ msgstr "প্রতিষ্ঠানের মোট বার্ষিক র
 #: src/engine/core-modules/application/connection-provider/connection-provider.exception.ts
 msgid "The connection-provider manifest is missing required fields."
 msgstr "কানেকশন-প্রোভাইডার ম্যানিফেস্টে প্রয়োজনীয় ফিল্ড নেই।"
+
+#. js-lingui-id: qTOWOx
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "The creator of the link"
+msgstr "লিংকটির নির্মাতা"
 
 #. js-lingui-id: WhUgpA
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/build-standard-target-flat-field-metadatas.util.ts
@@ -11542,11 +11332,6 @@ msgstr "ডিফল্ট ভূমিকা মোছা যায় না�
 #: src/engine/metadata-modules/role/role.service.ts
 msgid "The default role for this workspace could not be found. Please contact support for assistance."
 msgstr "এই ওয়ার্কস্পেসের ডিফল্ট ভূমিকা পাওয়া যায়নি। সহায়তার জন্য অনুগ্রহ করে সাপোর্টের সাথে যোগাযোগ করুন।"
-
-#. js-lingui-id: mkzyoh
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "The development instance slot for this Organization key is already in use on another server."
-msgstr "এই Organization কী-এর ডেভেলপমেন্ট ইনস্ট্যান্স স্লট ইতোমধ্যে অন্য একটি সার্ভারে ব্যবহৃত হচ্ছে।"
 
 #. js-lingui-id: 22Peto
 #: src/engine/core-modules/approved-access-domain/approved-access-domain.exception.ts
@@ -11650,6 +11435,12 @@ msgstr "এই টাইমলাইন কার্যকলাপের ধর
 msgid "The initial version of a workflow can not be deleted"
 msgstr "ওয়ার্কফ্লোর প্রাথমিক সংস্করণ মোছা যায় না"
 
+#. js-lingui-id: EJ2jHl
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "The last editor of the link"
+msgstr "লিংকটির সর্বশেষ সম্পাদক"
+
 #. js-lingui-id: s8R9ou
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-message-list-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -11745,6 +11536,11 @@ msgstr "প্যাকেজের উৎস যাচাই করার জ�
 msgctxt "fieldMetadata.description"
 msgid "The people this campaign was sent to"
 msgstr "যেসব ব্যক্তির কাছে এই ক্যাম্পেইন পাঠানো হয়েছে"
+
+#. js-lingui-id: lO2q5Z
+#: src/modules/workflow/workflow-runner/workspace-services/workflow-runner.workspace-service.ts
+msgid "The permissions of this run no longer allow submitting this form."
+msgstr "এই রানের বর্তমান অনুমতিতে আর এই ফর্ম জমা দেওয়া যায় না।"
 
 #. js-lingui-id: HvJTSR
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-message-list-member-standard-flat-field-metadata.util.ts
@@ -11903,6 +11699,11 @@ msgctxt "fieldMetadata.description"
 msgid "The workflow automated trigger type"
 msgstr "ওয়ার্কফ্লোর স্বয়ংক্রিয় ট্রিগারের ধরন"
 
+#. js-lingui-id: yf0hmT
+#: src/engine/core-modules/application/application-manifest/converters/from-workflow-step-manifest-to-action-or-throw.util.ts
+msgid "The workflow field does not belong to the referenced object."
+msgstr "ওয়ার্কফ্লো ফিল্ডটি উল্লেখিত অবজেক্টের নয়।"
+
 #. js-lingui-id: ilJZDO
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workflow-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -11914,6 +11715,16 @@ msgstr "ওয়ার্কফ্লোর সর্বশেষ প্রক�
 msgctxt "fieldMetadata.description"
 msgid "The workflow name"
 msgstr "ওয়ার্কফ্লোর নাম"
+
+#. js-lingui-id: UAyJ4f
+#: src/engine/core-modules/application/application-manifest/converters/from-workflow-step-manifest-to-action-or-throw.util.ts
+msgid "The workflow record picker must reference an object."
+msgstr "ওয়ার্কফ্লো রেকর্ড পিকারে অবশ্যই একটি অবজেক্ট উল্লেখ করতে হবে।"
+
+#. js-lingui-id: R6vHYk
+#: src/engine/core-modules/application/application-manifest/converters/from-workflow-step-manifest-to-action-or-throw.util.ts
+msgid "The workflow references metadata that is not available to this application."
+msgstr "ওয়ার্কফ্লোটি এমন মেটাডেটা উল্লেখ করেছে যা এই অ্যাপ্লিকেশনের জন্য উপলব্ধ নয়।"
 
 #. js-lingui-id: 3uACdY
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workflow-version-standard-flat-field-metadata.util.ts
@@ -11986,11 +11797,6 @@ msgstr "ফিরে যাওয়ার মতো কোনো পূর্�
 #: src/engine/core-modules/workspace/services/workspace.service.ts
 msgid "These fields cannot be updated before the workspace is activated: {fieldsList}."
 msgstr "ওয়ার্কস্পেস সক্রিয় করার আগে এই ফিল্ডগুলো আপডেট করা যায় না: {fieldsList}।"
-
-#. js-lingui-id: YZk5x6
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "These two relation fields do not point to the same object"
-msgstr "এই দুটি রিলেশন ফিল্ড একই অবজেক্টকে নির্দেশ করে না"
 
 #. js-lingui-id: bypqPt
 #: src/engine/core-modules/server-route-trigger/exceptions/server-route-trigger.exception.ts
@@ -12125,15 +11931,20 @@ msgstr "এই সংযুক্ত অ্যাকাউন্ট এই অ�
 msgid "This connection is not allowed."
 msgstr "এই সংযোগ অনুমোদিত নয়।"
 
-#. js-lingui-id: 4GicxZ
-#: src/engine/metadata-modules/ai/ai.exception.ts
-msgid "This conversation belongs to a workflow run and can only be read."
-msgstr "এই কথোপকথন একটি ওয়ার্কফ্লো রানের অংশ এবং শুধুমাত্র পড়া যাবে।"
+#. js-lingui-id: rTgIgB
+#: src/engine/metadata-modules/ai/ai-tool-call-answer/services/tool-call-answer.service.ts
+msgid "This conversation is busy. Try again."
+msgstr "এই কথোপকথন ব্যস্ত আছে। আবার চেষ্টা করুন।"
 
 #. js-lingui-id: y3SNqs
 #: src/engine/metadata-modules/ai/ai.exception.ts
 msgid "This conversation is too long for the model. Start a new thread to continue."
 msgstr "মডেলের জন্য এই কথোপকথন অতিরিক্ত দীর্ঘ। চালিয়ে যেতে একটি নতুন থ্রেড শুরু করুন।"
+
+#. js-lingui-id: ONkxGu
+#: src/engine/metadata-modules/ai/ai.exception.ts
+msgid "This conversation is waiting for an answer to an earlier request."
+msgstr "এই কথোপকথন আগের একটি অনুরোধের উত্তরের অপেক্ষায় আছে।"
 
 #. js-lingui-id: z7bcpf
 #: src/engine/core-modules/approved-access-domain/approved-access-domain.exception.ts
@@ -12190,11 +12001,6 @@ msgstr "এই এক্সপোর্ট অন্য একটি সেশ�
 msgid "This export download has already started or expired."
 msgstr "এই এক্সপোর্ট ডাউনলোড ইতোমধ্যে শুরু হয়েছে অথবা মেয়াদোত্তীর্ণ হয়েছে।"
 
-#. js-lingui-id: yKb71p
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "This feature is complimentary up to {MAX_SEATS_WITHOUT_ENTERPRISE_KEY} seats. Your instance is above that, so an Organization key is required."
-msgstr "এই ফিচার {MAX_SEATS_WITHOUT_ENTERPRISE_KEY}টি সিট পর্যন্ত বিনামূল্যে। আপনার ইন্সট্যান্স এর চেয়ে বেশি হওয়ায় একটি Organization কী প্রয়োজন।"
-
 #. js-lingui-id: hsi+jf
 #: src/engine/core-modules/workspace/workspace.exception.ts
 msgid "This feature is not enabled."
@@ -12209,11 +12015,6 @@ msgstr "এই ফিল্ড পরিবর্তন করা যায় �
 #: src/modules/workflow/common/workspace-services/workflow-version-query-validation.workspace-service.ts
 msgid "This field cannot be updated directly on a workflow version"
 msgstr "এই ফিল্ড ওয়ার্কফ্লো সংস্করণে সরাসরি আপডেট করা যায় না"
-
-#. js-lingui-id: NDBu6g
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "This field does not belong to the workspace member object"
-msgstr "এই ফিল্ড ওয়ার্কস্পেস সদস্য অবজেক্টের অন্তর্গত নয়"
 
 #. js-lingui-id: AKIPVa
 #: src/engine/metadata-modules/field-metadata/field-metadata.exception.ts
@@ -12262,11 +12063,6 @@ msgstr "এই ফাইল পাথ আপলোড করার জন্য 
 msgid "This file upload has already been finalized."
 msgstr "এই ফাইল আপলোড ইতোমধ্যে চূড়ান্ত করা হয়েছে।"
 
-#. js-lingui-id: Ee9ncG
-#: src/modules/workflow/workflow-runner/workspace-services/workflow-runner.workspace-service.ts
-msgid "This form is no longer awaiting a submission"
-msgstr "এই ফর্ম আর কোনো সাবমিশনের অপেক্ষায় নেই"
-
 #. js-lingui-id: bHna44
 #: src/engine/core-modules/server-route-trigger/exceptions/server-route-trigger.exception.ts
 msgid "This HTTP method is not allowed on this server route."
@@ -12282,16 +12078,6 @@ msgstr "এই আইডেন্টিফায়ার সিস্টেম�
 msgid "This index does not exist or has already been deleted."
 msgstr "এই ইনডেক্স নেই অথবা ইতোমধ্যে মুছে ফেলা হয়েছে।"
 
-#. js-lingui-id: AGMd5o
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "This instance did not report a server identifier. Set SERVER_ID on this instance, then try again."
-msgstr "এই ইন্সট্যান্স কোনো সার্ভার আইডেন্টিফায়ার জানায়নি। এই ইন্সট্যান্সে SERVER_ID সেট করুন, তারপর আবার চেষ্টা করুন।"
-
-#. js-lingui-id: wQ3edW
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "This kind of credit grant cannot be created by hand."
-msgstr "এই ধরনের ক্রেডিট গ্রান্ট ম্যানুয়ালি তৈরি করা যায় না।"
-
 #. js-lingui-id: AFqkCe
 #: src/engine/core-modules/usage-limit/exceptions/usage-limit.exception.ts
 msgid "This limit cannot be saved."
@@ -12301,16 +12087,6 @@ msgstr "এই সীমা সংরক্ষণ করা যায় না�
 #: src/engine/core-modules/usage-limit/exceptions/usage-limit.exception.ts
 msgid "This limit changed while you were editing it. Reload and try again."
 msgstr "আপনি সম্পাদনা করার সময় এই সীমা পরিবর্তিত হয়েছে। রিলোড করে আবার চেষ্টা করুন।"
-
-#. js-lingui-id: ReKpPg
-#: src/engine/core-modules/event-logs/event-logs.exception.ts
-msgid "This log filter is not valid."
-msgstr "এই লগ ফিল্টার বৈধ নয়।"
-
-#. js-lingui-id: BuvBj9
-#: src/engine/core-modules/event-logs/event-logs.exception.ts
-msgid "This log table is not valid."
-msgstr "এই লগ টেবিল বৈধ নয়।"
 
 #. js-lingui-id: 6Z/zIt
 #: src/engine/metadata-modules/permissions/permissions.exception.ts
@@ -12366,11 +12142,6 @@ msgstr "এই অবজেক্টের কোনো সার্চ ভে�
 msgid "This object permission is already set for the role"
 msgstr "এই অবজেক্টের অনুমতি ইতোমধ্যে ভূমিকাটির জন্য নির্ধারিত আছে"
 
-#. js-lingui-id: RZF775
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "This operand is not supported on a relation field"
-msgstr "রিলেশন ফিল্ডে এই অপারেন্ড সমর্থিত নয়"
-
 #. js-lingui-id: 7ZdJO2
 #: src/engine/twenty-orm/exceptions/twenty-orm.exception.ts
 msgid "This operation is not allowed."
@@ -12385,11 +12156,6 @@ msgstr "এই অপারেশন সমর্থিত নয়।"
 #: src/engine/api/graphql/workspace-query-runner/constants/postgres-error-messages.constants.ts
 msgid "This operation references a record that does not exist or cannot be modified due to existing relationships."
 msgstr "এই অপারেশন এমন একটি রেকর্ডকে নির্দেশ করছে যা নেই অথবা বিদ্যমান সম্পর্কের কারণে পরিবর্তন করা যায় না।"
-
-#. js-lingui-id: 8TiDJj
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "This Organization key is already in use on another server instance. Release it from that server, or transfer it to this one."
-msgstr "এই Organization কী ইতোমধ্যে অন্য একটি সার্ভার ইন্সট্যান্সে ব্যবহৃত হচ্ছে। সেই সার্ভার থেকে এটি মুক্ত করুন, অথবা এই সার্ভারে স্থানান্তর করুন।"
 
 #. js-lingui-id: 3q5jw3
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-role-permission-flag-validator.service.ts
@@ -12406,11 +12172,6 @@ msgstr "এই প্রোভাইডার সমর্থিত নয়।
 #: src/engine/core-modules/public-domain/public-domain.exception.ts
 msgid "This public domain is already registered."
 msgstr "এই পাবলিক ডোমেইন ইতোমধ্যে নিবন্ধিত।"
-
-#. js-lingui-id: z7QJbR
-#: src/engine/metadata-modules/ai/ai.exception.ts
-msgid "This question has already been answered."
-msgstr "এই প্রশ্নের উত্তর ইতোমধ্যে দেওয়া হয়েছে।"
 
 #. js-lingui-id: TjUnO1
 #: src/engine/api/graphql/workspace-query-runner/constants/postgres-error-messages.constants.ts
@@ -12432,10 +12193,15 @@ msgstr "এই রেকর্ড মোছা যাবে না, কারণ
 msgid "This record does not exist or has been deleted."
 msgstr "এই রেকর্ড নেই অথবা মুছে ফেলা হয়েছে।"
 
-#. js-lingui-id: 9F8Ddo
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "This relation field cannot be used in a record rule"
-msgstr "এই রিলেশন ফিল্ড রেকর্ড রুলে ব্যবহার করা যায় না"
+#. js-lingui-id: 16eZJL
+#: src/engine/metadata-modules/ai/ai.exception.ts
+msgid "This request for input could not be found."
+msgstr "ইনপুটের এই অনুরোধটি পাওয়া যায়নি।"
+
+#. js-lingui-id: KQoPVq
+#: src/engine/metadata-modules/ai/ai.exception.ts
+msgid "This request is no longer waiting for an answer."
+msgstr "এই অনুরোধটি আর উত্তরের অপেক্ষায় নেই।"
 
 #. js-lingui-id: rExecr
 #: src/engine/metadata-modules/ai/ai.exception.ts
@@ -12561,6 +12327,21 @@ msgstr "এই ওয়ার্কফ্লো ইতোমধ্যে আছ
 msgid "This workflow already exists."
 msgstr "এই ওয়ার্কফ্লো ইতোমধ্যে আছে।"
 
+#. js-lingui-id: MuU6yL
+#: src/engine/core-modules/workflow/services/core-workflow-access.service.ts
+msgid "This workflow is managed by an application and is read-only"
+msgstr "এই ওয়ার্কফ্লো একটি অ্যাপ্লিকেশন দ্বারা পরিচালিত এবং কেবল পড়ার জন্য"
+
+#. js-lingui-id: M5Arzg
+#: src/engine/metadata-modules/ai/ai.exception.ts
+msgid "This workflow is waiting for an answer. Answer it before sending a message."
+msgstr "এই ওয়ার্কফ্লো উত্তরের অপেক্ষায় আছে। বার্তা পাঠানোর আগে এর উত্তর দিন।"
+
+#. js-lingui-id: ZyyOUp
+#: src/modules/workflow/workflow-executor/exceptions/workflow-step-executor.exception.ts
+msgid "This workflow step is not allowed with the permissions of the workflow."
+msgstr "ওয়ার্কফ্লোর অনুমতিতে এই ওয়ার্কফ্লো ধাপটি অনুমোদিত নয়।"
+
 #. js-lingui-id: cqZK9Z
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-workflow-version-validator.service.ts
 msgid "This workflow version already exists"
@@ -12586,17 +12367,6 @@ msgstr "এই ওয়ার্কফ্লো সংস্করণ কোন
 msgid "This workflow version is not ready to be activated. {reasons}"
 msgstr "এই ওয়ার্কফ্লো সংস্করণ সক্রিয় করার জন্য প্রস্তুত নয়। {reasons}"
 
-#. js-lingui-id: o/Kt/Y
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "This workspace already has a subscription."
-msgstr "এই ওয়ার্কস্পেসের ইতোমধ্যে একটি সাবস্ক্রিপশন আছে।"
-
-#. js-lingui-id: aJq3VL
-#: src/engine/core-modules/billing/billing.exception.ts
-#: src/engine/core-modules/billing/constants/subscription-inactive-reason-user-friendly-message.constant.ts
-msgid "This workspace has no active subscription."
-msgstr "এই ওয়ার্কস্পেসের কোনো সক্রিয় সাবস্ক্রিপশন নেই।"
-
 #. js-lingui-id: CHG0Iz
 #: src/engine/core-modules/usage-limit/utils/get-stock-exhausted-user-friendly-message.util.ts
 msgid "This workspace has reached its record limit."
@@ -12608,20 +12378,10 @@ msgstr "এই ওয়ার্কস্পেস রেকর্ডের স
 msgid "This workspace has reached its storage limit."
 msgstr "এই ওয়ার্কস্পেস স্টোরেজের সীমায় পৌঁছে গেছে।"
 
-#. js-lingui-id: ChHeV3
-#: src/engine/core-modules/billing/constants/subscription-inactive-reason-user-friendly-message.constant.ts
-msgid "This workspace is suspended."
-msgstr "এই ওয়ার্কস্পেস স্থগিত করা হয়েছে।"
-
 #. js-lingui-id: ZSp7x/
 #: src/engine/core-modules/auth/auth.exception.ts
 msgid "This workspace is suspended. Choose a plan to reactivate it."
 msgstr "এই ওয়ার্কস্পেস স্থগিত করা হয়েছে। পুনরায় সক্রিয় করতে একটি প্ল্যান বেছে নিন।"
-
-#. js-lingui-id: L7DDtt
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "This workspace member field cannot be compared"
-msgstr "এই ওয়ার্কস্পেস সদস্য ফিল্ডের তুলনা করা যায় না"
 
 #. js-lingui-id: IdEnkZ
 #: src/engine/core-modules/application/application.exception.ts
@@ -13371,6 +13131,7 @@ msgstr "আপডেটের সময়"
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-opportunity-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-person-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-record-share-standard-flat-field-metadata.util.ts
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-task-target-standard-flat-field-metadata.util.ts
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-timeline-activity-standard-flat-field-metadata.util.ts
@@ -13393,6 +13154,12 @@ msgstr "আপডেট করা ফিল্ডের নাম লেবে�
 msgid "Upsert"
 msgstr "আপসার্ট"
 
+#. js-lingui-id: CfAilE
+#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-short-link-standard-flat-field-metadata.util.ts
+msgctxt "fieldMetadata.description"
+msgid "URL as authored in the campaign, including variables"
+msgstr "ক্যাম্পেইনে যেভাবে লেখা হয়েছে সেই URL, ভেরিয়েবলসহ"
+
 #. js-lingui-id: Gjk0so
 #: src/engine/metadata-modules/flat-page-layout-widget/validators/utils/validate-iframe-url.util.ts
 msgid "URL must be a string"
@@ -13402,11 +13169,6 @@ msgstr "URL অবশ্যই একটি স্ট্রিং হতে হ�
 #: src/engine/metadata-modules/flat-page-layout-widget/validators/utils/validate-iframe-url.util.ts
 msgid "URL must be a string for widget \"{widgetTitle}\""
 msgstr "\"{widgetTitle}\" উইজেটের জন্য URL অবশ্যই একটি স্ট্রিং হতে হবে"
-
-#. js-lingui-id: P7NKk0
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Usage could not be read. Please try again later."
-msgstr "ব্যবহারের তথ্য পড়া যায়নি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
 
 #. js-lingui-id: tGvlMG
 #: src/engine/core-modules/usage-limit/exceptions/usage-limit.exception.ts
@@ -13478,7 +13240,6 @@ msgstr "ব্যবহারকারী এই ওয়ার্কস্প�
 
 #. js-lingui-id: siJgSI
 #: src/engine/core-modules/auth/auth.exception.ts
-#: src/engine/core-modules/sso/sso.exception.ts
 #: src/engine/core-modules/user/user.exception.ts
 msgid "User not found."
 msgstr "ব্যবহারকারী খুঁজে পাওয়া যায়নি।"
@@ -13550,14 +13311,61 @@ msgctxt "fieldMetadata.description"
 msgid "User's preferred time format"
 msgstr "ব্যবহারকারীর পছন্দের সময়ের ফরম্যাট"
 
+#. js-lingui-id: lgqX2U
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+msgid "Validation rule error field must belong to the rule's object"
+msgstr "ভ্যালিডেশন রুলের ত্রুটি ফিল্ড অবশ্যই রুলের অবজেক্টের হতে হবে"
+
+#. js-lingui-id: s3MXA5
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+msgid "Validation rule expression cannot be parsed"
+msgstr "ভ্যালিডেশন রুলের এক্সপ্রেশন পার্স করা যায়নি"
+
+#. js-lingui-id: zPzkn5
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+msgid "Validation rule message is required"
+msgstr "ভ্যালিডেশন রুলের বার্তা আবশ্যক"
+
+#. js-lingui-id: YHVOJA
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+msgid "Validation rule name is required"
+msgstr "ভ্যালিডেশন রুলের নাম আবশ্যক"
+
+#. js-lingui-id: tRNbCu
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+msgid "Validation rule not found"
+msgstr "ভ্যালিডেশন রুল পাওয়া যায়নি"
+
+#. js-lingui-id: 4U57GB
+#: src/engine/metadata-modules/validation-rule/validation-rule.exception.ts
+msgid "Validation rule not found."
+msgstr "ভ্যালিডেশন রুল পাওয়া যায়নি।"
+
+#. js-lingui-id: Wkov6K
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+msgid "Validation rule object not found"
+msgstr "ভ্যালিডেশন রুলের অবজেক্ট পাওয়া যায়নি"
+
+#. js-lingui-id: /zScA0
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-validation-rule-validator.service.ts
+msgid "Validation rules cannot be added to system objects"
+msgstr "সিস্টেম অবজেক্টে ভ্যালিডেশন রুল যোগ করা যায় না"
+
 #. js-lingui-id: sFN4Dx
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/get-invalid-view-filter-value-error.util.ts
 msgid "Value \"{stringifiedValue}\" is not valid for operand \"{operand}\" on field type \"{filterType}\"."
 msgstr "\"{stringifiedValue}\" মানটি \"{filterType}\" ফিল্ড টাইপের \"{operand}\" অপারেন্ডের জন্য বৈধ নয়।"
 
 #. js-lingui-id: ccqQWi
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/utils/get-invalid-view-filter-value-error.util.ts
 msgid "Value \"{stringifiedValue}\" is not valid for operand \"{operand}\" on field type \"{filterType}\". {hint}"
 msgstr "\"{stringifiedValue}\" মানটি \"{filterType}\" ফিল্ড টাইপের \"{operand}\" অপারেন্ডের জন্য বৈধ নয়। {hint}"
@@ -13571,11 +13379,6 @@ msgstr "\"{widgetTitle}\" উইজেটের চার্ট ফিল্ট�
 #: src/engine/metadata-modules/flat-page-layout-widget/validators/utils/validate-chart-filter.util.ts
 msgid "Value \"{stringifiedValue}\" of a chart filter of widget \"{widgetTitle}\" is not valid for operand \"{operand}\" on field type \"{filterType}\". {hint}"
 msgstr "\"{widgetTitle}\" উইজেটের চার্ট ফিল্টারের \"{stringifiedValue}\" মানটি \"{filterType}\" ফিল্ড টাইপের \"{operand}\" অপারেন্ডের জন্য বৈধ নয়। {hint}"
-
-#. js-lingui-id: l+Dvh5
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Value \"{stringifiedValue}\" resolves to no record for operand \"{operand}\", the current record is not available to a row level permission predicate"
-msgstr "\"{stringifiedValue}\" মানটি \"{operand}\" অপারেন্ডের জন্য কোনো রেকর্ডে সমাধান হয় না; বর্তমান রেকর্ডটি সারি-স্তরের অনুমতি প্রেডিকেটের জন্য উপলব্ধ নয়"
 
 #. js-lingui-id: UBPzFQ
 #: src/engine/metadata-modules/flat-field-metadata/validators/utils/validate-enum-flat-field-metadata.util.ts
@@ -14293,6 +14096,7 @@ msgstr "রানের সাথে সংযুক্ত ওয়ার্ক
 #. js-lingui-id: dNmZ33
 #: src/engine/core-modules/workflow/services/core-workflow-access.service.ts
 #: src/engine/core-modules/workflow/services/core-workflow-id-resolution.service.ts
+#: src/engine/core-modules/workflow/services/core-workflow-mutation.workspace-service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-workflow-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-workflow-validator.service.ts
 #: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-workflow-validator.service.ts
@@ -14416,12 +14220,6 @@ msgstr "সংস্করণের সাথে সংযুক্ত ওয়
 msgctxt "fieldMetadata.description"
 msgid "Workflow runs linked to the workflow."
 msgstr "ওয়ার্কফ্লোর সাথে সংযুক্ত ওয়ার্কফ্লো রান।"
-
-#. js-lingui-id: 0madNH
-#: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-agent-chat-thread-standard-flat-field-metadata.util.ts
-msgctxt "fieldMetadata.label"
-msgid "Workflow Step ID"
-msgstr "ওয়ার্কফ্লো ধাপের ID"
 
 #. js-lingui-id: dD9Vpa
 #: src/modules/workflow/common/exceptions/workflow-version-step.exception.ts
@@ -14624,18 +14422,6 @@ msgctxt "fieldMetadata.label"
 msgid "Workspace"
 msgstr "ওয়ার্কস্পেস"
 
-#. js-lingui-id: bK8AyJ
-#: src/engine/core-modules/billing-webhook/services/billing-webhook-subscription.service.ts
-#: src/engine/core-modules/billing-webhook/services/billing-webhook-subscription.service.ts
-#: src/engine/core-modules/billing-webhook/services/billing-webhook-subscription.service.ts
-msgid "Workspace {workspaceId} is not found."
-msgstr "ওয়ার্কস্পেস {workspaceId} খুঁজে পাওয়া যায়নি।"
-
-#. js-lingui-id: lNgTSN
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Workspace cannot be deleted: subscription is not yet canceled."
-msgstr "ওয়ার্কস্পেস মুছে ফেলা যাবে না: সাবস্ক্রিপশন এখনো বাতিল করা হয়নি।"
-
 #. js-lingui-id: XsSVrR
 #: src/engine/core-modules/auth/services/sign-in-up.service.ts
 msgid "Workspace creation is restricted to admins"
@@ -14712,17 +14498,6 @@ msgstr "ওয়ার্কস্পেস সদস্যের অ্যা�
 msgid "Workspace member cannot be updated."
 msgstr "ওয়ার্কস্পেস সদস্যকে আপডেট করা যাবে না।"
 
-#. js-lingui-id: w/yUkA
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Workspace member field \"{workspaceMemberFieldName}\" is not a many-to-one relation, its value cannot be resolved for the current user"
-msgstr "ওয়ার্কস্পেস সদস্য ফিল্ড \"{workspaceMemberFieldName}\" একটি many-to-one রিলেশন নয়, বর্তমান ব্যবহারকারীর জন্য এর মান নির্ধারণ করা যাবে না"
-
-#. js-lingui-id: y0vEqt
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-#: src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service.ts
-msgid "Workspace member field metadata not found"
-msgstr "ওয়ার্কস্পেস সদস্য ফিল্ড মেটাডেটা খুঁজে পাওয়া যায়নি"
-
 #. js-lingui-id: YvE7G6
 #: src/engine/workspace-manager/twenty-standard-application/utils/field-metadata/compute-workspace-member-standard-flat-field-metadata.util.ts
 msgctxt "fieldMetadata.description"
@@ -14775,16 +14550,6 @@ msgstr "ওয়ার্কস্পেসের নাম আবশ্যক"
 msgid "Workspace not found"
 msgstr "ওয়ার্কস্পেস খুঁজে পাওয়া যায়নি"
 
-#. js-lingui-id: eQwIyW
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Workspace not found for customer event."
-msgstr "গ্রাহক ইভেন্টের জন্য ওয়ার্কস্পেস খুঁজে পাওয়া যায়নি।"
-
-#. js-lingui-id: 5Io9Sh
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Workspace not found for subscription event."
-msgstr "সাবস্ক্রিপশন ইভেন্টের জন্য ওয়ার্কস্পেস খুঁজে পাওয়া যায়নি।"
-
 #. js-lingui-id: EhVOPs
 #: src/engine/core-modules/auth/auth.exception.ts
 #: src/engine/core-modules/logic-function/logic-function-trigger/triggers/route/exceptions/route-trigger.exception.ts
@@ -14817,6 +14582,11 @@ msgstr "ওয়ার্কস্পেসের স্কিমা খুঁ�
 #: src/engine/metadata-modules/ai/ai-chat/services/workspace-setup-chat.service.ts
 msgid "Workspace setup"
 msgstr "ওয়ার্কস্পেস সেটআপ"
+
+#. js-lingui-id: 5TbIzO
+#: src/engine/core-modules/application/application-manifest/converters/from-workflow-manifest-to-universal-flat-workflow-or-throw.util.ts
+msgid "Workspace workflows cannot be adopted by an application."
+msgstr "ওয়ার্কস্পেস ওয়ার্কফ্লো কোনো অ্যাপ্লিকেশনের অধীনে নেওয়া যায় না।"
 
 #. js-lingui-id: kjLpTn
 #: src/engine/metadata-modules/view-field/exceptions/view-field.exception.ts
@@ -14896,6 +14666,11 @@ msgstr "হ্যাঁ"
 msgid "You are not allowed to access this function."
 msgstr "আপনার এই ফাংশনে প্রবেশের অনুমতি নেই।"
 
+#. js-lingui-id: OkhBdX
+#: src/engine/metadata-modules/ai/ai.exception.ts
+msgid "You are not allowed to answer this request."
+msgstr "এই অনুরোধের উত্তর দেওয়ার অনুমতি আপনার নেই।"
+
 #. js-lingui-id: chHKg8
 #: src/engine/subscriptions/event-stream.exception.ts
 msgid "You are not authorized to perform this action."
@@ -14957,6 +14732,11 @@ msgstr "সর্বশেষ অ্যাডমিনিস্ট্রেট�
 #: src/engine/core-modules/admin-panel/services/admin-panel-server-admin.service.ts
 msgid "You cannot revoke admin panel access from the last server administrator."
 msgstr "সর্বশেষ সার্ভার অ্যাডমিনিস্ট্রেটর থেকে অ্যাডমিন প্যানেলের প্রবেশাধিকার প্রত্যাহার করা যাবে না।"
+
+#. js-lingui-id: YAKRJR
+#: src/modules/workflow/workflow-builder/workflow-version-step/workflow-version-step-operations.workspace-service.ts
+msgid "You cannot select this record in this form."
+msgstr "এই ফর্মে আপনি এই রেকর্ডটি নির্বাচন করতে পারবেন না।"
 
 #. js-lingui-id: y2sD5W
 #: src/modules/messaging/message-outbound-manager/utils/get-connected-account-sendable-handle-or-throw.util.ts
@@ -15048,6 +14828,7 @@ msgstr "ওয়ার্কস্পেসের ব্লকলিস্ট �
 #: src/engine/core-modules/application/application.exception.ts
 #: src/engine/core-modules/auth/auth.exception.ts
 #: src/engine/core-modules/logic-function/logic-function-trigger/triggers/route/exceptions/route-trigger.exception.ts
+#: src/engine/guards/exceptions/auth-principal-refused.exception.ts
 #: src/engine/metadata-modules/permissions/permissions.exception.ts
 msgid "You do not have permission to perform this action."
 msgstr "এই অ্যাকশনটি সম্পাদন করার অনুমতি আপনার নেই।"
@@ -15092,21 +14873,6 @@ msgstr "ওয়ার্কস্পেস-স্তরের ভিউ তৈ
 msgid "You don't have permission to modify this view."
 msgstr "এই ভিউ পরিবর্তন করার অনুমতি আপনার নেই।"
 
-#. js-lingui-id: WCKl4k
-#: src/engine/core-modules/workspace-invitation/workspace-invitation.exception.ts
-msgid "You have reached the maximum number of invitations for this step."
-msgstr "এই ধাপের জন্য আপনি আমন্ত্রণের সর্বোচ্চ সীমায় পৌঁছে গেছেন।"
-
-#. js-lingui-id: FKZs7e
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "You have reached the maximum number of license refreshes allowed today for this Organization key. Please try again later."
-msgstr "এই Organization কী-এর জন্য আজ অনুমোদিত লাইসেন্স রিফ্রেশের সর্বোচ্চ সীমায় আপনি পৌঁছে গেছেন। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
-
-#. js-lingui-id: wvXHJI
-#: src/engine/core-modules/enterprise/enterprise.exception.ts
-msgid "You have reached the maximum number of server transfers allowed in the last 30 days for this Organization key. Please try again later."
-msgstr "এই Organization কী-এর জন্য গত ৩০ দিনে অনুমোদিত সার্ভার ট্রান্সফারের সর্বোচ্চ সীমায় আপনি পৌঁছে গেছেন। অনুগ্রহ করে পরে আবার চেষ্টা করুন।"
-
 #. js-lingui-id: GFlHFf
 #: src/modules/blocklist/utils/build-blocklist-mutation-context-or-throw.util.ts
 msgid "You must be authenticated to manage the blocklist."
@@ -15134,11 +14900,6 @@ msgstr "আপনার অ্যাপ্লিকেশনের প্রো�
 msgid "Your AWS SES account is still in the sandbox, so this domain cannot send to unverified recipients. Request production access from AWS, then verify the domain again."
 msgstr "আপনার AWS SES অ্যাকাউন্ট এখনো স্যান্ডবক্সে আছে, তাই এই ডোমেইন থেকে যাচাই না করা প্রাপকদের কাছে পাঠানো যাবে না। AWS-এর কাছে প্রোডাকশন অ্যাক্সেসের অনুরোধ করুন, তারপর ডোমেইনটি আবার যাচাই করুন।"
 
-#. js-lingui-id: J5Vm4Q
-#: src/engine/core-modules/billing/billing.validate.ts
-msgid "Your billing subscription is corrupted. Please contact support."
-msgstr "আপনার বিলিং সাবস্ক্রিপশনে ত্রুটি দেখা দিয়েছে। অনুগ্রহ করে সাপোর্টের সাথে যোগাযোগ করুন।"
-
 #. js-lingui-id: K48BuZ
 #: src/engine/core-modules/application/application-registration/application-registration.exception.ts
 msgid "Your GitHub account does not own the organization that publishes this package. If you are an owner, make sure you granted this app access to the organization on GitHub's authorization screen (Organization access section)."
@@ -15148,11 +14909,6 @@ msgstr "যে অর্গানাইজেশন এই প্যাকেজ
 #: src/engine/core-modules/auth/services/auth.service.ts
 msgid "Your Password Has Been Successfully Changed"
 msgstr "আপনার পাসওয়ার্ড সফলভাবে পরিবর্তন করা হয়েছে"
-
-#. js-lingui-id: AKLZnk
-#: src/engine/core-modules/billing/billing.exception.ts
-msgid "Your payment method was declined. Please update it and try again."
-msgstr "আপনার পেমেন্ট পদ্ধতি প্রত্যাখ্যাত হয়েছে। অনুগ্রহ করে এটি আপডেট করে আবার চেষ্টা করুন।"
 
 #. js-lingui-id: XxkUFT
 #: src/engine/metadata-modules/permissions/permissions.service.ts
@@ -15166,16 +14922,6 @@ msgstr "এই ওয়ার্কস্পেসে আপনার ভূম
 msgctxt "fieldMetadata.description"
 msgid "Your team member responsible for managing the company account"
 msgstr "কোম্পানির অ্যাকাউন্ট পরিচালনার দায়িত্বে থাকা আপনার টিম সদস্য"
-
-#. js-lingui-id: sOfbGC
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty plan renews soon"
-msgstr "আপনার Twenty প্ল্যান শীঘ্রই নবায়ন হবে"
-
-#. js-lingui-id: qW+K5e
-#: src/engine/core-modules/billing/reminders/services/billing-reminder.service.ts
-msgid "Your Twenty trial is ending soon"
-msgstr "আপনার Twenty ট্রায়াল শীঘ্রই শেষ হচ্ছে"
 
 #. js-lingui-id: ej/tZF
 #: src/engine/core-modules/graphql/hooks/use-graphql-error-handler.hook.ts

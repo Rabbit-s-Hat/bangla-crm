@@ -51,7 +51,7 @@ import { RolePermissionConfig } from 'src/engine/twenty-orm/types/role-permissio
 import { buildRowLevelPermissionRecordFilter } from 'src/engine/twenty-orm/utils/build-row-level-permission-record-filter.util';
 import { computePermissionIntersection } from 'src/engine/twenty-orm/utils/compute-permission-intersection.util';
 import { type RowAccessPolicySubject } from 'src/engine/twenty-orm/types/row-access-policy.type';
-import { isRecordMatchingRLSRowLevelPermissionPredicate } from 'src/engine/twenty-orm/utils/is-record-matching-rls-row-level-permission-predicate.util';
+import { isRecordMatchingQueryFilter } from 'src/engine/subscriptions/object-record-event/utils/is-record-matching-query-filter.util';
 import { canRolesAccessAllRecords } from 'src/engine/core-modules/record-share/utils/can-roles-access-all-records.util';
 import { resolveRoleIdsForUser } from 'src/engine/twenty-orm/utils/resolve-role-ids-for-user.util';
 import { WorkspaceCacheService } from 'src/engine/workspace-cache/services/workspace-cache.service';
@@ -62,6 +62,7 @@ type StreamPermissionsContext = {
   flatRowLevelPermissionPredicateMaps: FlatRowLevelPermissionPredicateMaps;
   flatRowLevelPermissionPredicateGroupMaps: FlatRowLevelPermissionPredicateGroupMaps;
   flatFieldMetadataMaps: FlatEntityMaps<FlatFieldMetadata>;
+  flatObjectMetadataMaps: FlatEntityMaps<FlatObjectMetadata>;
   userWorkspaceRoleMap: UserWorkspaceRoleMap;
   rolesPermissions: ObjectsPermissionsByRoleId;
   roleIdsWithAllRecordsAccess: string[];
@@ -262,6 +263,7 @@ export class ObjectRecordEventPublisher {
         event: filteredEvent,
         objectMetadata: workspaceEventBatch.objectMetadata,
         flatFieldMetadataMaps: permissionsContext.flatFieldMetadataMaps,
+        flatObjectMetadataMaps: permissionsContext.flatObjectMetadataMaps,
       });
 
       if (matchedQueryIds.length === 0) {
@@ -544,11 +546,13 @@ export class ObjectRecordEventPublisher {
     event,
     objectMetadata,
     flatFieldMetadataMaps,
+    flatObjectMetadataMaps,
   }: {
     queries: Record<string, RecordOrMetadataGqlOperationSignature>;
     event: ObjectRecordSubscriptionEvent;
     objectMetadata: FlatObjectMetadata;
     flatFieldMetadataMaps: FlatEntityMaps<FlatFieldMetadata>;
+    flatObjectMetadataMaps: FlatEntityMaps<FlatObjectMetadata>;
   }): string[] {
     const matchedQueryIds: string[] = [];
 
@@ -563,6 +567,7 @@ export class ObjectRecordEventPublisher {
           event,
           objectMetadata,
           flatFieldMetadataMaps,
+          flatObjectMetadataMaps,
         })
       ) {
         matchedQueryIds.push(queryId);
@@ -577,11 +582,13 @@ export class ObjectRecordEventPublisher {
     event,
     objectMetadata,
     flatFieldMetadataMaps,
+    flatObjectMetadataMaps,
   }: {
     operationSignature: RecordGqlOperationSignature;
     event: ObjectRecordSubscriptionEvent;
     objectMetadata: FlatObjectMetadata;
     flatFieldMetadataMaps: FlatEntityMaps<FlatFieldMetadata>;
+    flatObjectMetadataMaps: FlatEntityMaps<FlatObjectMetadata>;
   }): boolean {
     if (operationSignature.objectNameSingular !== event.objectNameSingular) {
       return false;
@@ -614,11 +621,12 @@ export class ObjectRecordEventPublisher {
         : [deliveredRecord];
 
     return candidateRecords.some((record) =>
-      isRecordMatchingRLSRowLevelPermissionPredicate({
+      isRecordMatchingQueryFilter({
         record,
         filter: queryFilter,
         flatObjectMetadata: objectMetadata,
         flatFieldMetadataMaps,
+        flatObjectMetadataMaps,
         shouldIgnoreSoftDeleteDefaultFilter,
       }),
     );
@@ -631,6 +639,7 @@ export class ObjectRecordEventPublisher {
       flatRowLevelPermissionPredicateMaps,
       flatRowLevelPermissionPredicateGroupMaps,
       flatFieldMetadataMaps,
+      flatObjectMetadataMaps,
       userWorkspaceRoleMap,
       rolesPermissions,
       roleIdsWithAllRecordsAccess,
@@ -639,6 +648,7 @@ export class ObjectRecordEventPublisher {
       'flatRowLevelPermissionPredicateMaps',
       'flatRowLevelPermissionPredicateGroupMaps',
       'flatFieldMetadataMaps',
+      'flatObjectMetadataMaps',
       'userWorkspaceRoleMap',
       'rolesPermissions',
       'roleIdsWithAllRecordsAccess',
@@ -649,6 +659,7 @@ export class ObjectRecordEventPublisher {
       flatRowLevelPermissionPredicateMaps,
       flatRowLevelPermissionPredicateGroupMaps,
       flatFieldMetadataMaps,
+      flatObjectMetadataMaps,
       userWorkspaceRoleMap,
       rolesPermissions,
       roleIdsWithAllRecordsAccess,

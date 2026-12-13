@@ -18,7 +18,6 @@ import { updateToolPartOutput } from '@/ai/utils/updateToolPartOutput';
 import { currentWorkspaceState } from '@/auth/states/currentWorkspaceState';
 import { dispatchBrowserEvent } from '@/browser-event/utils/dispatchBrowserEvent';
 import { getToastOptionsFromError } from '@/error-handler/utils/getToastOptionsFromError';
-import { markWorkspaceCreditsExhausted } from '@/workspace/utils/updateWorkspaceResourceCreditCap';
 import { useToast } from 'twenty-ui/components';
 import { isGraphqlErrorOfType } from '~/utils/is-graphql-error-of-type.util';
 
@@ -95,9 +94,7 @@ export const useAnswerAgentChatToolCall = () => {
       } catch (error) {
         store.set(isAwaitingFirstChunkAtom, false);
 
-        // The banner reads the workspace flag, then the thread error when no resource credit item carries that flag
         if (isAiChatCreditsExhaustedError(error)) {
-          store.set(currentWorkspaceState.atom, markWorkspaceCreditsExhausted);
           store.set(
             errorAtom,
             CombinedGraphQLErrors.is(error) || error instanceof Error

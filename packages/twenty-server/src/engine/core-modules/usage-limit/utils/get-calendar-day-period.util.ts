@@ -1,12 +1,13 @@
-/* @license Enterprise */
-
 import { type UsagePeriod } from 'src/engine/core-modules/usage-limit/types/usage-period.type';
 
-export const getCalendarDayPeriod = (now: Date): UsagePeriod => ({
-  periodStart: new Date(
-    Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()),
-  ),
-  periodEnd: new Date(
-    Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1),
-  ),
-});
+// BanglaCRM: the current UTC day.
+export const getCalendarDayPeriod = (now: Date): UsagePeriod => {
+  const year = now.getUTCFullYear();
+  const month = now.getUTCMonth();
+  const day = now.getUTCDate();
+
+  return {
+    periodStart: new Date(Date.UTC(year, month, day)),
+    periodEnd: new Date(Date.UTC(year, month, day + 1)),
+  };
+};

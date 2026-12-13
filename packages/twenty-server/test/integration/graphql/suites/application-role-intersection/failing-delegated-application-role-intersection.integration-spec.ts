@@ -1,6 +1,5 @@
 import { randomUUID } from 'crypto';
 
-import { checkoutSession } from 'test/integration/graphql/suites/user-session/utils/checkout-session.util';
 import {
   createWorkspaceBlocklistEntry,
   destroyWorkspaceBlocklistEntry,
@@ -91,19 +90,6 @@ const testCases: EachTestingContext<TestContext>[] = [
           expectToFail: true,
         }),
       readTarget: readWorkspaceDisplayName,
-    },
-  },
-  {
-    // A refused checkout persists nothing to read back, so the refusal itself is
-    // the whole observable effect.
-    title: 'the billing checkout permission path',
-    context: {
-      attempt: (token) =>
-        checkoutSession({
-          input: { recurringInterval: 'Month' },
-          token,
-          expectToFail: true,
-        }),
     },
   },
   {

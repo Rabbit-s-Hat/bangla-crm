@@ -1,5 +1,8 @@
 import { fromStorage, fromUrl } from '@lingui/detect-locale';
-import { APP_LOCALES, DEFAULT_APP_LOCALE } from 'twenty-shared/translations';
+import {
+  type APP_LOCALES,
+  DEFAULT_APP_LOCALE,
+} from 'twenty-shared/translations';
 import { isDefined, isValidLocale, normalizeLocale } from 'twenty-shared/utils';
 import { dynamicActivate } from '~/utils/i18n/dynamicActivate';
 

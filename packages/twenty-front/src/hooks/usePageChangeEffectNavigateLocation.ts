@@ -115,7 +115,7 @@ export const usePageChangeEffectNavigateLocation = () => {
   if (isWorkspaceSuspended) {
     if (!isMatchingLocation(location, AppPath.SettingsCatchAll)) {
       return `${AppPath.SettingsCatchAll.replace('/*', '')}/${
-        SettingsPath.Billing
+        SettingsPath.General
       }`;
     }
 

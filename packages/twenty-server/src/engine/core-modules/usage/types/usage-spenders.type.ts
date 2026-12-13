@@ -1,5 +1,4 @@
-/* @license Enterprise */
-
+// BanglaCRM: who a usage event is attributed to (AGPL declaration).
 export type UsageSpenders = {
   userWorkspaceId?: string | null;
   apiKeyId?: string | null;

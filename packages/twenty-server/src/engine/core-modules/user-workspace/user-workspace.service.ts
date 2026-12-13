@@ -387,7 +387,6 @@ export class UserWorkspaceService {
       relations: {
         userWorkspaces: {
           workspace: {
-            workspaceSsoIdentityProviders: true,
             approvedAccessDomains: true,
           },
         },
@@ -638,24 +637,7 @@ export class UserWorkspaceService {
             fileFolder: FileFolder.CorePicture,
           })
         : '',
-      sso:
-        workspace.workspaceSsoIdentityProviders?.reduce(
-          (acc, identityProvider) =>
-            acc.concat(
-              identityProvider.status === 'Inactive'
-                ? []
-                : [
-                    {
-                      id: identityProvider.id,
-                      name: identityProvider.name,
-                      issuer: identityProvider.issuer,
-                      type: identityProvider.type,
-                      status: identityProvider.status,
-                    },
-                  ],
-            ),
-          [] as AvailableWorkspace['sso'],
-        ) ?? [],
+      sso: [],
     };
   }
 

@@ -1,18 +1,23 @@
-import { isMetadataWritePermitted } from 'src/engine/twenty-orm/utils/is-metadata-write-permitted.util';
 import { isDefined } from 'twenty-shared/utils';
+import { MetadataReadability } from 'twenty-shared/types';
 
-import { buildNamedRecordGrantExpression } from 'src/engine/core-modules/record-share/utils/build-named-record-grant-expression.util';
-import { buildRecordShareGate } from 'src/engine/core-modules/record-share/utils/build-record-share-gate.util';
-import { isRecordGrantBeyondRoleAllowed } from 'src/engine/core-modules/record-share/utils/is-record-grant-beyond-role-allowed.util';
+import { buildFieldMapsFromFlatObjectMetadata } from 'src/engine/metadata-modules/flat-field-metadata/utils/build-field-maps-from-flat-object-metadata.util';
 import {
-  type RowAccessExpression,
   type RowAccessPolicy,
   type RowAccessPolicyContext,
   type RowAccessPolicyTarget,
 } from 'src/engine/twenty-orm/types/row-access-policy.type';
+import { isMetadataWritePermitted } from 'src/engine/twenty-orm/utils/is-metadata-write-permitted.util';
 import { isObjectOperationPermitted } from 'src/engine/twenty-orm/utils/is-object-operation-permitted.util';
-import { renderRowLevelPermissionFilterToSql } from 'src/engine/twenty-orm/utils/render-row-level-permission-filter-to-sql.util';
 
+// BanglaCRM (AGPL) row access: object-level role permissions plus the
+// object's readability. There is no per-record sharing and no row-level
+// permission rules.
+//   OPEN / INHERITED -> visible to anyone the role lets read the object
+//   SYSTEM           -> never visible outside the system context
+//   APPLICATION      -> only the owning application
+//   PRIVATE          -> records the member created (plus records without a
+//                       creator), or everything for all-records roles
 export const buildRowAccessPolicy = ({
   subject,
   environment,
@@ -22,28 +27,20 @@ export const buildRowAccessPolicy = ({
     return { kind: 'open' };
   }
 
-  const context = { subject, environment };
-  // Inherited writes also need the parent's writability, or a child could become writable through a SYSTEM parent
+  const isOwningApplication = subject.isOwningApplication(
+    target.flatObjectMetadata,
+  );
+
   if (
     target.operationType !== 'select' &&
     !isMetadataWritePermitted({
       writability: target.flatObjectMetadata.writability,
       isSystemContext: false,
-      isOwningApplication: subject.isOwningApplication(
-        target.flatObjectMetadata,
-      ),
+      isOwningApplication,
     })
   ) {
     return { kind: 'denied' };
   }
-
-  const namedRecordGrant = isRecordGrantBeyondRoleAllowed({
-    flatObjectMetadata: target.flatObjectMetadata,
-    operationType: target.operationType,
-    isRecordSharingEnabled: environment.isRecordSharingEnabled,
-  })
-    ? buildNamedRecordGrantExpression(context, target)
-    : undefined;
 
   if (
     isDefined(subject.objectsPermissions) &&
@@ -53,75 +50,41 @@ export const buildRowAccessPolicy = ({
       objectsPermissions: subject.objectsPermissions,
     })
   ) {
-    return isDefined(namedRecordGrant)
-      ? { kind: 'gated', expression: namedRecordGrant }
-      : { kind: 'denied' };
-  }
-
-  const recordShareGate = buildRecordShareGate({
-    context,
-    target,
-    buildParentPolicy: (parentTarget) =>
-      buildRowAccessPolicy({ ...context, ...parentTarget }),
-  });
-
-  if (recordShareGate.kind === 'denied') {
     return { kind: 'denied' };
   }
 
-  const roleFilter = buildRoleFilterExpression(context, target);
-  const operands = [
-    roleFilter,
-    recordShareGate.kind === 'gated' ? recordShareGate.expression : undefined,
-  ].filter(isDefined);
+  switch (target.flatObjectMetadata.readability) {
+    case MetadataReadability.SYSTEM:
+      return { kind: 'denied' };
+    case MetadataReadability.APPLICATION:
+      return isOwningApplication ? { kind: 'open' } : { kind: 'denied' };
+    case MetadataReadability.PRIVATE: {
+      if (isOwningApplication || subject.canAccessAllRecords) {
+        return { kind: 'open' };
+      }
 
-  if (operands.length === 0) {
-    return { kind: 'open' };
+      const { fieldIdByName } = buildFieldMapsFromFlatObjectMetadata(
+        environment.flatFieldMetadataMaps,
+        target.flatObjectMetadata,
+      );
+
+      if (
+        !isDefined(fieldIdByName['createdBy']) ||
+        !isDefined(subject.principalIds)
+      ) {
+        return { kind: 'denied' };
+      }
+
+      return {
+        kind: 'gated',
+        expression: {
+          kind: 'createdByMember',
+          tableAlias: target.tableAlias,
+          memberIds: subject.principalIds,
+        },
+      };
+    }
+    default:
+      return { kind: 'open' };
   }
-
-  // The share gate already admits named grants, so only a role filter keeps
-  // one out and needs the grant as an alternative
-  if (isDefined(roleFilter) && isDefined(namedRecordGrant)) {
-    return {
-      kind: 'gated',
-      expression: {
-        kind: 'or',
-        operands: [{ kind: 'and', operands }, namedRecordGrant],
-      },
-    };
-  }
-
-  return { kind: 'gated', expression: { kind: 'and', operands } };
-};
-
-const buildRoleFilterExpression = (
-  { subject, environment }: RowAccessPolicyContext,
-  { tableAlias, flatObjectMetadata }: RowAccessPolicyTarget,
-): RowAccessExpression | undefined => {
-  const recordFilter =
-    subject.resolveRowLevelPermissionRecordFilter(flatObjectMetadata);
-
-  if (!isDefined(recordFilter)) {
-    return undefined;
-  }
-
-  const condition = renderRowLevelPermissionFilterToSql({
-    recordFilter,
-    tableAlias,
-    objectMetadata: flatObjectMetadata,
-    flatFieldMetadataMaps: environment.flatFieldMetadataMaps,
-  });
-
-  // A filter whose predicates all cancel out restricts nothing
-  if (condition === null) {
-    return undefined;
-  }
-
-  return {
-    kind: 'roleFilter',
-    tableAlias,
-    flatObjectMetadata,
-    recordFilter,
-    condition,
-  };
 };

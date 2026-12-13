@@ -19,6 +19,11 @@ msgid "{actorName} updated server administrator access for {targetName} ({target
 msgstr "{actorName} {targetName} ({targetEmail})-এর সার্ভার অ্যাডমিনিস্ট্রেটর প্রবেশাধিকার আপডেট করেছেন।"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "{PRODUCT_NAME} is a {COMPANY_NAME} product"
+msgstr "{PRODUCT_NAME} একটি {COMPANY_NAME} পণ্য"
+
+#. js-lingui-explicit-id
 #: src/emails/send-invite-link.email.tsx
 msgid "{senderName} (<0>{senderEmail}</0>) has invited you to join a workspace called <1>{workspaceName}</1>."
 msgstr "{senderName} (<0>{senderEmail}</0>) আপনাকে <1>{workspaceName}</1> নামের একটি ওয়ার্কস্পেসে যোগ দিতে আমন্ত্রণ জানিয়েছেন।"
@@ -49,6 +54,11 @@ msgid "After that, the workspace and all of its data will be permanently deleted
 msgstr "এরপর ওয়ার্কস্পেস ও এর সমস্ত ডেটা স্থায়ীভাবে মুছে ফেলা হবে — এবং আমরা তা আর ফিরিয়ে আনতে পারব না।"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Built on Twenty"
+msgstr "Twenty-র ওপর তৈরি"
+
+#. js-lingui-explicit-id
 #: src/emails/send-email-verification-link.email.tsx
 msgid "Confirm new email"
 msgstr "নতুন ইমেইল নিশ্চিত করুন"
@@ -74,11 +84,6 @@ msgid "Dear {userName},"
 msgstr "প্রিয় {userName},"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Developers"
-msgstr "ডেভেলপার"
-
-#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Disabled"
 msgstr "নিষ্ক্রিয়"
@@ -89,14 +94,14 @@ msgid "Enabled"
 msgstr "সক্রিয়"
 
 #. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Free and open-source software (AGPL-3.0)"
+msgstr "মুক্ত ও ওপেন-সোর্স সফটওয়্যার (AGPL-3.0)"
+
+#. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
 msgid "Full admin panel access: {fullAdminStatus}"
 msgstr "সম্পূর্ণ অ্যাডমিন প্যানেল প্রবেশাধিকার: {fullAdminStatus}"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Github"
-msgstr "Github"
 
 #. js-lingui-explicit-id
 #: src/emails/warn-suspended-workspace.email.tsx
@@ -199,11 +204,6 @@ msgid "Reactivate workspace"
 msgstr "ওয়ার্কস্পেস পুনরায় সক্রিয় করুন"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Read Twenty's user guide"
-msgstr "Twenty-এর ব্যবহারকারী নির্দেশিকা পড়ুন"
-
-#. js-lingui-explicit-id
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset"
 msgstr "রিসেট"
@@ -212,11 +212,6 @@ msgstr "রিসেট"
 #: src/emails/password-reset-link.email.tsx
 msgid "Reset your password 🗝"
 msgstr "আপনার পাসওয়ার্ড রিসেট করুন 🗝"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "San Francisco / Paris"
-msgstr "সান ফ্রান্সিসকো / প্যারিস"
 
 #. js-lingui-explicit-id
 #: src/emails/server-admin-access-changed.email.tsx
@@ -232,6 +227,11 @@ msgstr "সেট"
 #: src/emails/password-reset-link.email.tsx
 msgid "Set your password 🗝"
 msgstr "আপনার পাসওয়ার্ড সেট করুন 🗝"
+
+#. js-lingui-explicit-id
+#: src/components/Footer.tsx
+msgid "Source code"
+msgstr "সোর্স কোড"
 
 #. js-lingui-explicit-id
 #: src/emails/clean-suspended-workspace.email.tsx
@@ -259,16 +259,6 @@ msgid "To keep your workspace and everything you've built, add a payment method 
 msgstr "আপনার ওয়ার্কস্পেস এবং আপনার তৈরি করা সবকিছু রাখতে, একটি পেমেন্ট পদ্ধতি যোগ করুন এবং একটি প্ল্যান বেছে নিন।"
 
 #. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Twenty.com, Public Benefit Corporation"
-msgstr "Twenty.com, Public Benefit Corporation"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "User guide"
-msgstr "ব্যবহারকারী নির্দেশিকা"
-
-#. js-lingui-explicit-id
 #: src/emails/validate-approved-access-domain.email.tsx
 #: src/emails/validate-approved-access-domain.email.tsx
 msgid "Validate domain"
@@ -281,28 +271,18 @@ msgstr "ইমেইল যাচাই করুন"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
-msgid "Visit Twenty's developer documentation"
-msgstr "Twenty-এর ডেভেলপার ডকুমেন্টেশন দেখুন"
+msgid "View the source code of {PRODUCT_NAME}"
+msgstr "{PRODUCT_NAME}-এর সোর্স কোড দেখুন"
 
 #. js-lingui-explicit-id
 #: src/components/Footer.tsx
-msgid "Visit Twenty's GitHub repository"
-msgstr "Twenty-এর GitHub রিপোজিটরি দেখুন"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit Twenty's website"
-msgstr "Twenty-এর ওয়েবসাইট দেখুন"
+msgid "Visit the website of Twenty, the open-source CRM this product is built on"
+msgstr "Twenty-র ওয়েবসাইট দেখুন, যে ওপেন-সোর্স CRM-এর ওপর এই পণ্যটি তৈরি"
 
 #. js-lingui-explicit-id
 #: src/emails/billing-trial-converting.email.tsx
 msgid "We don't like surprise charges, so here's a friendly heads up."
 msgstr "আমরা অপ্রত্যাশিত চার্জ পছন্দ করি না, তাই আগেভাগেই আপনাকে জানিয়ে রাখছি।"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Website"
-msgstr "ওয়েবসাইট"
 
 #. js-lingui-explicit-id
 #: src/components/WhatIsTwenty.tsx
@@ -353,33 +333,3 @@ msgstr "আপনার ওয়ার্কস্পেস মুছে ফে
 #: src/emails/warn-suspended-workspace.email.tsx
 msgid "Your workspace is paused"
 msgstr "আপনার ওয়ার্কস্পেস স্থগিত আছে"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Source code"
-msgstr "সোর্স কোড"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "View the source code of {PRODUCT_NAME}"
-msgstr "{PRODUCT_NAME}-এর সোর্স কোড দেখুন"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Built on Twenty"
-msgstr "Twenty-র ওপর তৈরি"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Visit the website of Twenty, the open-source CRM this product is built on"
-msgstr "Twenty-র ওয়েবসাইট দেখুন, যে ওপেন-সোর্স CRM-এর ওপর এই পণ্যটি তৈরি"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "Free and open-source software (AGPL-3.0)"
-msgstr "মুক্ত ও ওপেন-সোর্স সফটওয়্যার (AGPL-3.0)"
-
-#. js-lingui-explicit-id
-#: src/components/Footer.tsx
-msgid "{PRODUCT_NAME} is a {COMPANY_NAME} product"
-msgstr "{PRODUCT_NAME} একটি {COMPANY_NAME} পণ্য"

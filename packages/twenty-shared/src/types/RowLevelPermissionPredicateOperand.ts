@@ -1,5 +1,4 @@
-/* @license Enterprise */
-
+// Values of the core."rowLevelPermissionPredicate_operand_enum" database type
 export enum RowLevelPermissionPredicateOperand {
   IS = 'IS',
   IS_NOT_NULL = 'IS_NOT_NULL',

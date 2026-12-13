@@ -1,9 +1,7 @@
-/* @license Enterprise */
-
 import { Injectable, type OnModuleInit } from '@nestjs/common';
 import { DiscoveryService } from '@nestjs/core';
 
-import { assertUnreachable, isDefined } from 'twenty-shared/utils';
+import { isDefined } from 'twenty-shared/utils';
 
 import { type CreditAllowanceProvider } from 'src/engine/core-modules/usage-limit/interfaces/credit-allowance-provider.service';
 import { type AnchoredPeriodUnit } from 'src/engine/core-modules/usage-limit/types/anchored-period-unit.type';
@@ -16,22 +14,32 @@ import { getCalendarMonthPeriod } from 'src/engine/core-modules/usage-limit/util
 import { getCalendarWeekPeriod } from 'src/engine/core-modules/usage-limit/utils/get-calendar-week-period.util';
 import { isAnchoredPeriodUnit } from 'src/engine/core-modules/usage-limit/utils/is-anchored-period-unit.util';
 
+const CALENDAR_PERIOD_BUILDERS: Record<
+  CalendarPeriodUnit,
+  (now: Date) => UsagePeriod
+> = {
+  day: getCalendarDayPeriod,
+  week: getCalendarWeekPeriod,
+  month: getCalendarMonthPeriod,
+};
+
+// BanglaCRM: AGPL implementation of the usage-limit periods. Calendar units are computed from the current UTC time;
+// the allowance period comes from whichever CreditAllowanceProvider is registered.
 @Injectable()
 export class UsagePeriodService implements OnModuleInit {
-  private creditAllowanceProvider: CreditAllowanceProvider;
+  private allowanceProvider: CreditAllowanceProvider;
 
   constructor(private readonly discoveryService: DiscoveryService) {}
 
   onModuleInit() {
-    this.creditAllowanceProvider = findCreditAllowanceProvider(
-      this.discoveryService,
-    );
+    this.allowanceProvider = findCreditAllowanceProvider(this.discoveryService);
   }
 
   async hasAllowancePeriod(workspaceId: string): Promise<boolean> {
-    return isDefined(
-      await this.creditAllowanceProvider.getCreditAllowancePeriod(workspaceId),
-    );
+    const period =
+      await this.allowanceProvider.getCreditAllowancePeriod(workspaceId);
+
+    return isDefined(period);
   }
 
   async findCurrentPeriod({
@@ -41,11 +49,11 @@ export class UsagePeriodService implements OnModuleInit {
     workspaceId: string;
     periodUnit: AnchoredPeriodUnit;
   }): Promise<UsagePeriod | null> {
-    if (periodUnit !== 'allowancePeriod') {
-      return this.getCalendarPeriod(periodUnit);
+    if (periodUnit === 'allowancePeriod') {
+      return this.allowanceProvider.getCreditAllowancePeriod(workspaceId);
     }
 
-    return this.creditAllowanceProvider.getCreditAllowancePeriod(workspaceId);
+    return CALENDAR_PERIOD_BUILDERS[periodUnit](new Date());
   }
 
   async findCurrentPeriodsByUnit({
@@ -55,39 +63,20 @@ export class UsagePeriodService implements OnModuleInit {
     workspaceId: string;
     periodUnits: PeriodUnit[];
   }): Promise<Partial<Record<PeriodUnit, UsagePeriod>>> {
-    const anchoredPeriodUnits = [
-      ...new Set(periodUnits.filter(isAnchoredPeriodUnit)),
-    ];
+    const result: Partial<Record<PeriodUnit, UsagePeriod>> = {};
 
-    const periods = await Promise.all(
-      anchoredPeriodUnits.map(async (periodUnit) => ({
-        periodUnit,
-        period: await this.findCurrentPeriod({ workspaceId, periodUnit }),
-      })),
-    );
+    for (const periodUnit of new Set(periodUnits)) {
+      if (!isAnchoredPeriodUnit(periodUnit)) {
+        continue;
+      }
 
-    return Object.fromEntries(
-      periods
-        .filter(({ period }) => isDefined(period))
-        .map(({ periodUnit, period }) => [periodUnit, period]),
-    );
-  }
+      const period = await this.findCurrentPeriod({ workspaceId, periodUnit });
 
-  private getCalendarPeriod(periodUnit: CalendarPeriodUnit): UsagePeriod {
-    const now = new Date();
-
-    switch (periodUnit) {
-      case 'day':
-        return getCalendarDayPeriod(now);
-      case 'week':
-        return getCalendarWeekPeriod(now);
-      case 'month':
-        return getCalendarMonthPeriod(now);
-      default:
-        return assertUnreachable(
-          periodUnit,
-          `Unknown period unit ${periodUnit}`,
-        );
+      if (isDefined(period)) {
+        result[periodUnit] = period;
+      }
     }
+
+    return result;
   }
 }

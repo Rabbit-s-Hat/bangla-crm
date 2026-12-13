@@ -1,4 +1,7 @@
-import { isUsageRefusedError } from 'src/engine/core-modules/billing/utils/is-usage-refused-error.util';
+import {
+  UsageLimitException,
+  UsageLimitExceptionCode,
+} from 'src/engine/core-modules/usage-limit/exceptions/usage-limit.exception';
 import {
   AiException,
   AiExceptionCode,
@@ -33,7 +36,10 @@ export const isUserFacingWorkflowExecutorError = (error: unknown): boolean => {
     return USER_FACING_STEP_EXECUTOR_EXCEPTION_CODES.includes(error.code);
   }
 
-  if (isUsageRefusedError(error)) {
+  if (
+    error instanceof UsageLimitException &&
+    error.code === UsageLimitExceptionCode.QUOTA_EXHAUSTED
+  ) {
     return true;
   }
 

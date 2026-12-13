@@ -1,5 +1,3 @@
-/* @license Enterprise */
-
 import { Field, InputType } from '@nestjs/graphql';
 
 import { Type } from 'class-transformer';
@@ -14,11 +12,12 @@ import GraphQLJSON from 'graphql-type-json';
 import {
   RowLevelPermissionPredicateGroupLogicalOperator,
   RowLevelPermissionPredicateOperand,
-  RowLevelPermissionPredicateValue,
+  type RowLevelPermissionPredicateValue,
 } from 'twenty-shared/types';
 
 import { UUIDScalarType } from 'src/engine/api/graphql/workspace-schema-builder/graphql-types/scalars';
 
+// Kept so the GraphQL schema stays stable; BanglaCRM rejects every upsert.
 @InputType()
 export class RowLevelPermissionPredicateInput {
   @IsUUID()
@@ -34,15 +33,19 @@ export class RowLevelPermissionPredicateInput {
   @Field(() => RowLevelPermissionPredicateOperand)
   operand: RowLevelPermissionPredicateOperand;
 
+  @IsOptional()
   @Field(() => GraphQLJSON, { nullable: true })
   value?: RowLevelPermissionPredicateValue | null;
 
+  @IsOptional()
   @Field(() => String, { nullable: true })
   subFieldName?: string | null;
 
+  @IsOptional()
   @Field(() => String, { nullable: true })
   workspaceMemberFieldMetadataId?: string | null;
 
+  @IsOptional()
   @Field(() => String, { nullable: true })
   workspaceMemberSubFieldName?: string | null;
 
@@ -51,6 +54,7 @@ export class RowLevelPermissionPredicateInput {
   @Field(() => UUIDScalarType, { nullable: true })
   rowLevelPermissionPredicateGroupId?: string | null;
 
+  @IsOptional()
   @Field(() => Number, { nullable: true })
   positionInRowLevelPermissionPredicateGroup?: number | null;
 }
@@ -75,6 +79,7 @@ export class RowLevelPermissionPredicateGroupInput {
   @Field(() => RowLevelPermissionPredicateGroupLogicalOperator)
   logicalOperator: RowLevelPermissionPredicateGroupLogicalOperator;
 
+  @IsOptional()
   @Field(() => Number, { nullable: true })
   positionInRowLevelPermissionPredicateGroup?: number | null;
 }

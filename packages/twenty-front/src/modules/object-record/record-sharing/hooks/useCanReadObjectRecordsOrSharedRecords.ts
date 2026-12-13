@@ -1,15 +1,8 @@
 import { type EnrichedObjectMetadataItem } from '@/object-metadata/types/EnrichedObjectMetadataItem';
 import { useObjectPermissionsForObject } from '@/object-record/hooks/useObjectPermissionsForObject';
-import { useIsFeatureEnabled } from '@/workspace/hooks/useIsFeatureEnabled';
-import { isShareableObjectMetadataItem } from '@/object-record/record-sharing/utils/isShareableObjectMetadataItem';
-import {
-  FeatureFlagKey,
-  ObjectSharingReach,
-} from '~/generated-metadata/graphql';
 
-// A record shared by name reaches people whose role cannot read its object,
-// so a direct link must still be fetched; the server returns nothing when
-// the record was not shared with them
+// BanglaCRM has no record sharing: a record is readable only when the
+// current role can read its object
 export const useCanReadObjectRecordsOrSharedRecords = (
   objectMetadataItem: Pick<
     EnrichedObjectMetadataItem,
@@ -19,14 +12,6 @@ export const useCanReadObjectRecordsOrSharedRecords = (
   const objectPermissions = useObjectPermissionsForObject(
     objectMetadataItem.id,
   );
-  const isRecordLevelSharingEnabled = useIsFeatureEnabled(
-    FeatureFlagKey.IS_RECORD_LEVEL_SHARING_ENABLED,
-  );
 
-  return (
-    objectPermissions.canReadObjectRecords ||
-    (isRecordLevelSharingEnabled &&
-      isShareableObjectMetadataItem(objectMetadataItem) &&
-      objectMetadataItem.sharingReach === ObjectSharingReach.WORKSPACE)
-  );
+  return objectPermissions.canReadObjectRecords;
 };

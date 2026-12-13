@@ -1,11 +1,7 @@
-/* @license Enterprise */
-
-import { assertUnreachable } from 'twenty-shared/utils';
-
 import { type RowAccessExpression } from 'src/engine/twenty-orm/types/row-access-policy.type';
 
-// Parent policies are left out: writes check parents on their own through
-// validateInheritedParentsAreWritableOrThrow
+// True when the expression depends on column values an update could change,
+// so the repository has to re-check the record after the update
 export const isRowAccessExpressionReadingRoleFilter = (
   expression: RowAccessExpression,
 ): boolean => {
@@ -14,12 +10,9 @@ export const isRowAccessExpressionReadingRoleFilter = (
     case 'or':
       return expression.operands.some(isRowAccessExpressionReadingRoleFilter);
     case 'roleFilter':
+    case 'createdByMember':
       return true;
-    case 'recordShared':
-    case 'recordNotRestricted':
-    case 'inheritedReadability':
-      return false;
     default:
-      return assertUnreachable(expression);
+      return false;
   }
 };

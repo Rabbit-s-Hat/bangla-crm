@@ -1,25 +1,17 @@
-/* @license Enterprise */
-
-import { assertUnreachable } from 'twenty-shared/utils';
+import { isDefined } from 'twenty-shared/utils';
 
 import { type RecordShareGrant } from 'src/engine/core-modules/record-share/types/record-share-grant.type';
-import { resolveRecordIdsRestrictedForPrincipals } from 'src/engine/core-modules/record-share/utils/resolve-record-ids-restricted-for-principals.util';
-import { resolveRecordIdsSharedWithPrincipals } from 'src/engine/core-modules/record-share/utils/resolve-record-ids-shared-with-principals.util';
 import { type FlatEntityMaps } from 'src/engine/metadata-modules/flat-entity/types/flat-entity-maps.type';
 import { type OrmFlatFieldMetadata } from 'src/engine/metadata-modules/flat-field-metadata/types/orm-flat-field-metadata.type';
 import {
   type RowAccessExpression,
   type RowAccessPolicy,
 } from 'src/engine/twenty-orm/types/row-access-policy.type';
-import { isRecordMatchingRLSRowLevelPermissionPredicate } from 'src/engine/twenty-orm/utils/is-record-matching-rls-row-level-permission-predicate.util';
 
 export type RowAccessRecord = { id: string } & Record<string, unknown>;
 
-type InheritedReadabilityExpression = Extract<
-  RowAccessExpression,
-  { kind: 'inheritedReadability' }
->;
-
+// Kept so existing callers compile; BanglaCRM policies never need the share
+// or parent lookups
 export type RowAccessEvaluationContext<TRecord extends RowAccessRecord> = {
   flatFieldMetadataMaps: FlatEntityMaps<OrmFlatFieldMetadata>;
   shouldIgnoreSoftDeleteDefaultFilter: boolean;
@@ -27,19 +19,56 @@ export type RowAccessEvaluationContext<TRecord extends RowAccessRecord> = {
     objectMetadataId: string;
     recordIds: string[];
   }) => Promise<RecordShareGrant[]>;
-  // Parents live in other tables, so whoever holds the records resolves them
   resolveRecordIdsReadableThroughParents: (args: {
-    expression: InheritedReadabilityExpression;
+    expression: Extract<RowAccessExpression, { kind: 'inheritedReadability' }>;
     records: TRecord[];
   }) => Promise<Set<string>>;
 };
 
-// The in-memory counterpart of compileRowAccessPolicy: both read the same
-// policy, so a record admitted by a query is admitted here and vice versa
+const readCreatorMemberId = (record: Record<string, unknown>) => {
+  const createdBy = record.createdBy as
+    | { workspaceMemberId?: string | null }
+    | null
+    | undefined;
+
+  return (
+    createdBy?.workspaceMemberId ??
+    (record.createdByWorkspaceMemberId as string | null | undefined) ??
+    null
+  );
+};
+
+const isRecordAdmitted = (
+  expression: RowAccessExpression,
+  record: RowAccessRecord,
+): boolean => {
+  switch (expression.kind) {
+    case 'and':
+      return expression.operands.every((operand) =>
+        isRecordAdmitted(operand, record),
+      );
+    case 'or':
+      return expression.operands.some((operand) =>
+        isRecordAdmitted(operand, record),
+      );
+    case 'createdByMember': {
+      const creatorMemberId = readCreatorMemberId(record);
+
+      return (
+        !isDefined(creatorMemberId) ||
+        expression.memberIds.includes(creatorMemberId)
+      );
+    }
+    default:
+      // Role filters, record shares and inherited readability are not
+      // produced by the BanglaCRM policy builder
+      return false;
+  }
+};
+
 export const evaluateRowAccessPolicy = async <TRecord extends RowAccessRecord>({
   policy,
   records,
-  context,
 }: {
   policy: RowAccessPolicy;
   records: TRecord[];
@@ -51,138 +80,10 @@ export const evaluateRowAccessPolicy = async <TRecord extends RowAccessRecord>({
     case 'denied':
       return new Set();
     case 'gated':
-      return evaluateRowAccessExpression({
-        expression: policy.expression,
-        records,
-        context,
-      });
-    default:
-      return assertUnreachable(policy);
-  }
-};
-
-const evaluateRowAccessExpression = async <TRecord extends RowAccessRecord>({
-  expression,
-  records,
-  context,
-}: {
-  expression: RowAccessExpression;
-  records: TRecord[];
-  context: RowAccessEvaluationContext<TRecord>;
-}): Promise<Set<string>> => {
-  if (records.length === 0) {
-    return new Set();
-  }
-
-  const recordIds = records.map((record) => record.id);
-
-  switch (expression.kind) {
-    case 'and': {
-      let admittedRecords = records;
-
-      for (const operand of expression.operands) {
-        const admittedIds = await evaluateRowAccessExpression({
-          expression: operand,
-          records: admittedRecords,
-          context,
-        });
-
-        admittedRecords = admittedRecords.filter((record) =>
-          admittedIds.has(record.id),
-        );
-      }
-
-      return new Set(admittedRecords.map((record) => record.id));
-    }
-    case 'or': {
-      const admittedIds = new Set<string>();
-
-      for (const operand of expression.operands) {
-        const remainingRecords = records.filter(
-          (record) => !admittedIds.has(record.id),
-        );
-        const operandAdmittedIds = await evaluateRowAccessExpression({
-          expression: operand,
-          records: remainingRecords,
-          context,
-        });
-
-        for (const admittedId of operandAdmittedIds) {
-          admittedIds.add(admittedId);
-        }
-      }
-
-      return admittedIds;
-    }
-    case 'roleFilter': {
-      const matchingRecordIds = records
-        .filter((record) =>
-          isRecordMatchingRLSRowLevelPermissionPredicate({
-            record,
-            filter: expression.recordFilter,
-            flatObjectMetadata: expression.flatObjectMetadata,
-            flatFieldMetadataMaps: context.flatFieldMetadataMaps,
-            shouldIgnoreSoftDeleteDefaultFilter:
-              context.shouldIgnoreSoftDeleteDefaultFilter,
-          }),
-        )
-        .map((record) => record.id);
-
-      return new Set(matchingRecordIds);
-    }
-    case 'recordShared': {
-      const sharedRecordIds = resolveRecordIdsSharedWithPrincipals({
-        recordShares: await context.fetchRecordShares({
-          objectMetadataId: expression.objectMetadataId,
-          recordIds,
-        }),
-        principalIds: expression.principalIds,
-        accessLevels: expression.accessLevels,
-      });
-
-      const admittedRecordIds = recordIds.filter((id) =>
-        sharedRecordIds.has(id),
+      return new Set(
+        records
+          .filter((record) => isRecordAdmitted(policy.expression, record))
+          .map((record) => record.id),
       );
-
-      return new Set(admittedRecordIds);
-    }
-    case 'recordNotRestricted': {
-      const restrictedRecordIds = resolveRecordIdsRestrictedForPrincipals({
-        recordShares: await context.fetchRecordShares({
-          objectMetadataId: expression.objectMetadataId,
-          recordIds,
-        }),
-        principalIds: expression.principalIds,
-        accessLevels: expression.accessLevels,
-      });
-
-      const admittedRecordIds = recordIds.filter(
-        (id) => !restrictedRecordIds.has(id),
-      );
-
-      return new Set(admittedRecordIds);
-    }
-    case 'inheritedReadability': {
-      const sharedRecordIds = await evaluateRowAccessExpression({
-        expression: {
-          kind: 'recordShared',
-          tableAlias: expression.tableAlias,
-          objectMetadataId: expression.objectMetadataId,
-          principalIds: expression.principalIds,
-          accessLevels: expression.accessLevels,
-        },
-        records,
-        context,
-      });
-      const readableThroughParentIds =
-        await context.resolveRecordIdsReadableThroughParents({
-          expression,
-          records: records.filter((record) => !sharedRecordIds.has(record.id)),
-        });
-
-      return new Set([...sharedRecordIds, ...readableThroughParentIds]);
-    }
-    default:
-      return assertUnreachable(expression);
   }
 };

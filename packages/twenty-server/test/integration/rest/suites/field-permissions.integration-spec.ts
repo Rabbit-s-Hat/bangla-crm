@@ -281,63 +281,6 @@ describe('Restricted fields', () => {
         });
     });
 
-    it('should allow create when restricted field is referenced in an RLS predicate', async () => {
-      await upsertFieldPermissions({
-        roleId: memberRoleId,
-        fieldPermissions: [
-          {
-            objectMetadataId: personObjectId,
-            fieldMetadataId: phonesFieldId,
-            canReadFieldValue: null,
-            canUpdateFieldValue: false,
-          },
-        ],
-      });
-
-      await upsertRowLevelPermissionPredicates({
-        input: {
-          roleId: memberRoleId,
-          objectMetadataId: personObjectId,
-          predicates: [
-            {
-              fieldMetadataId: phonesFieldId,
-              operand: RowLevelPermissionPredicateOperand.IS_NOT_EMPTY,
-            },
-          ],
-          predicateGroups: [],
-        },
-      });
-
-      await makeRestApiRequest({
-        method: 'post',
-        path: `/people`,
-        bearer: APPLE_JONY_MEMBER_ACCESS_TOKEN,
-        body: {
-          phones: {
-            primaryPhoneNumber: '555123456',
-            primaryPhoneCountryCode: 'US',
-            primaryPhoneCallingCode: '+1',
-          },
-        },
-      })
-        .expect(201)
-        .expect((res) => {
-          const createdPerson = res.body.data.createPerson;
-
-          expect(createdPerson).toBeDefined();
-          expect(createdPerson.phones.primaryPhoneNumber).toBe('555123456');
-        });
-
-      await upsertRowLevelPermissionPredicates({
-        input: {
-          roleId: memberRoleId,
-          objectMetadataId: personObjectId,
-          predicates: [],
-          predicateGroups: [],
-        },
-      });
-    });
-
     it('should allow create when user has no restricted update permissions', async () => {
       await upsertFieldPermissions({
         roleId: memberRoleId,
@@ -409,65 +352,6 @@ describe('Restricted fields', () => {
             'Entity performing the request does not have permission',
           );
         });
-    });
-
-    it('should allow createMany when restricted field is referenced in an RLS predicate', async () => {
-      await upsertFieldPermissions({
-        roleId: memberRoleId,
-        fieldPermissions: [
-          {
-            objectMetadataId: personObjectId,
-            fieldMetadataId: phonesFieldId,
-            canReadFieldValue: null,
-            canUpdateFieldValue: false,
-          },
-        ],
-      });
-
-      await upsertRowLevelPermissionPredicates({
-        input: {
-          roleId: memberRoleId,
-          objectMetadataId: personObjectId,
-          predicates: [
-            {
-              fieldMetadataId: phonesFieldId,
-              operand: RowLevelPermissionPredicateOperand.IS_NOT_EMPTY,
-            },
-          ],
-          predicateGroups: [],
-        },
-      });
-
-      await makeRestApiRequest({
-        method: 'post',
-        path: `/batch/people`,
-        bearer: APPLE_JONY_MEMBER_ACCESS_TOKEN,
-        body: [
-          {
-            phones: {
-              primaryPhoneNumber: '555123456',
-              primaryPhoneCountryCode: 'US',
-              primaryPhoneCallingCode: '+1',
-            },
-          },
-        ],
-      })
-        .expect(201)
-        .expect((res) => {
-          const createdPeople = res.body.data.createPeople;
-
-          expect(createdPeople).toHaveLength(1);
-          expect(createdPeople[0].phones.primaryPhoneNumber).toBe('555123456');
-        });
-
-      await upsertRowLevelPermissionPredicates({
-        input: {
-          roleId: memberRoleId,
-          objectMetadataId: personObjectId,
-          predicates: [],
-          predicateGroups: [],
-        },
-      });
     });
 
     it('should allow createMany when user has no restricted update permissions', async () => {

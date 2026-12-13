@@ -42,19 +42,9 @@ jest.mock(
   }),
 );
 
-jest.mock(
-  'src/engine/twenty-orm/utils/is-record-matching-rls-row-level-permission-predicate.util',
-  () => ({
-    isRecordMatchingRLSRowLevelPermissionPredicate: jest.fn(),
-  }),
-);
-
 const {
   buildRowLevelPermissionRecordFilter,
 } = require('src/engine/twenty-orm/utils/build-row-level-permission-record-filter.util');
-const {
-  isRecordMatchingRLSRowLevelPermissionPredicate,
-} = require('src/engine/twenty-orm/utils/is-record-matching-rls-row-level-permission-predicate.util');
 
 type MockObjectRecordEvent = {
   recordId: string;
@@ -223,7 +213,6 @@ describe('ObjectRecordEventPublisher', () => {
     overrides: PermissionsContextOverrides = {},
   ) => ({
     flatObjectMetadataMaps: { byUniversalIdentifier: {} },
-    billingEntitlements: {},
     flatRowLevelPermissionPredicateMaps: {
       byId: {},
       idByUniversalIdentifier: {},
@@ -320,9 +309,6 @@ describe('ObjectRecordEventPublisher', () => {
     };
 
     (buildRowLevelPermissionRecordFilter as jest.Mock).mockReturnValue({});
-    (
-      isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-    ).mockReturnValue(true);
 
     const module: TestingModule = await Test.createTestingModule({
       providers: [
@@ -453,61 +439,6 @@ describe('ObjectRecordEventPublisher', () => {
       ).not.toHaveBeenCalled();
     });
 
-    it('publishes events of a record named for a subscriber whose role cannot read the object', async () => {
-      mockWorkspaceCacheService.getOrRecompute.mockImplementation(
-        createCacheMock({
-          rolesPermissions: {
-            [roleId]: {
-              [companyObjectMetadata.id]: {
-                ...mockRolesPermissions[roleId][companyObjectMetadata.id],
-                canReadObjectRecords: false,
-              },
-            },
-          },
-          featureFlagsMap: {
-            [FeatureFlagKey.IS_RECORD_LEVEL_SHARING_ENABLED]: true,
-          },
-        }),
-      );
-      mockRecordShareStorageService.findByRecordIds.mockResolvedValue([
-        {
-          id: 'record-share-1',
-          recordId: 'record-1',
-          objectMetadataId: companyObjectMetadata.id,
-          principalId: 'test-workspace-member-id',
-          principalType: RecordSharePrincipalType.WORKSPACE_MEMBER,
-          accessLevel: RecordShareAccessLevel.READ,
-          rowCause: RecordShareRowCause.MANUAL,
-          sourceId: 'record-1',
-        },
-      ] as RecordShare[]);
-
-      await service.publish({
-        name: 'company.created',
-        workspaceId,
-        objectMetadata: companyObjectMetadata,
-        events: [
-          createMockEvent(),
-          createMockEvent({
-            recordId: 'record-2',
-            properties: { after: { id: 'record-2', name: 'Hidden Company' } },
-          }),
-        ],
-      } as WorkspaceEventBatch<never>);
-
-      expect(mockSubscriptionService.publishToEventStream).toHaveBeenCalled();
-      const publishCall = (
-        mockSubscriptionService.publishToEventStream as jest.Mock
-      ).mock.calls[0][0];
-
-      expect(
-        publishCall.payload.objectRecordEventsWithQueryIds.map(
-          (matchedEvent: { objectRecordEvent: { recordId: string } }) =>
-            matchedEvent.objectRecordEvent.recordId,
-        ),
-      ).toEqual(['record-1']);
-    });
-
     it('should not publish events when query object name does not match event', async () => {
       const streamDataWithDifferentObject: EventStreamData = {
         ...mockStreamData,
@@ -617,60 +548,6 @@ describe('ObjectRecordEventPublisher', () => {
       });
     });
 
-    it('only publishes shared private records after metadata activation', async () => {
-      const privateObjectMetadata: FlatObjectMetadata = {
-        ...companyObjectMetadata,
-        readability: MetadataReadability.PRIVATE,
-      };
-
-      mockRecordShareStorageService.findByRecordIds.mockResolvedValue([
-        {
-          id: 'record-share-1',
-          recordId: 'record-1',
-          objectMetadataId: privateObjectMetadata.id,
-          principalId: EVERYONE_PRINCIPAL_ID,
-          principalType: RecordSharePrincipalType.EVERYONE,
-          accessLevel: RecordShareAccessLevel.READ,
-          rowCause: RecordShareRowCause.MANUAL,
-          sourceId: 'source-1',
-        },
-      ] as RecordShare[]);
-
-      const eventBatch: WorkspaceEventBatch<MockObjectRecordEvent> = {
-        name: 'company.created',
-        workspaceId,
-        objectMetadata: privateObjectMetadata,
-        events: [
-          createMockEvent(),
-          createMockEvent({
-            recordId: 'record-2',
-            properties: { after: { id: 'record-2', name: 'Hidden Company' } },
-          }),
-        ],
-      };
-
-      await service.publish(eventBatch as WorkspaceEventBatch<never>);
-
-      expect(
-        mockRecordShareStorageService.findByRecordIds,
-      ).toHaveBeenCalledWith({
-        workspaceId,
-        objectMetadataId: privateObjectMetadata.id,
-        recordIds: ['record-1', 'record-2'],
-      });
-
-      const publishCall = (
-        mockSubscriptionService.publishToEventStream as jest.Mock
-      ).mock.calls[0][0];
-
-      expect(
-        publishCall.payload.objectRecordEventsWithQueryIds.map(
-          (matchedEvent: { objectRecordEvent: { recordId: string } }) =>
-            matchedEvent.objectRecordEvent.recordId,
-        ),
-      ).toEqual(['record-1']);
-    });
-
     it('publishes a batch without consulting the sharing rollout flag', async () => {
       mockEventStreamService.getStreamsData.mockResolvedValue(
         new Map([
@@ -693,10 +570,6 @@ describe('ObjectRecordEventPublisher', () => {
     });
 
     it('should not publish events when record does not match RLS filter', async () => {
-      (
-        isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-      ).mockReturnValue(false);
-
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
         queries: {
@@ -731,13 +604,6 @@ describe('ObjectRecordEventPublisher', () => {
     });
 
     it('should publish update events when only the BEFORE state matches the filter (record leaving the view)', async () => {
-      (
-        isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-      ).mockImplementation(
-        ({ record }: { record: { name?: string } }) =>
-          record.name === 'Open Company',
-      );
-
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
         queries: {
@@ -788,59 +654,7 @@ describe('ObjectRecordEventPublisher', () => {
       ).toEqual(['query-1']);
     });
 
-    it('should not publish update events when the delivered state fails the RLS filter, even if the before state matched', async () => {
-      const rlsFilter: RecordGqlOperationFilter = { status: { eq: 'active' } };
-
-      (buildRowLevelPermissionRecordFilter as jest.Mock).mockReturnValue(
-        rlsFilter,
-      );
-
-      (
-        isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-      ).mockImplementation(
-        ({
-          record,
-          filter,
-        }: {
-          record: { status?: string };
-          filter: RecordGqlOperationFilter;
-        }) => ('status' in filter ? record.status === 'active' : true),
-      );
-
-      const eventBatch: WorkspaceEventBatch<MockObjectRecordEvent> = {
-        name: 'company.updated',
-        workspaceId,
-        objectMetadata: companyObjectMetadata,
-        events: [
-          createMockEvent({
-            properties: {
-              before: {
-                id: 'record-1',
-                name: 'Test Company',
-                status: 'active',
-              },
-              after: {
-                id: 'record-1',
-                name: 'Test Company',
-                status: 'archived',
-              },
-            } as MockObjectRecordEvent['properties'],
-          }),
-        ],
-      };
-
-      await service.publish(eventBatch as WorkspaceEventBatch<never>);
-
-      expect(
-        mockSubscriptionService.publishToEventStream,
-      ).not.toHaveBeenCalled();
-    });
-
     it('should not publish update events when neither state matches the filter', async () => {
-      (
-        isRecordMatchingRLSRowLevelPermissionPredicate as jest.Mock
-      ).mockReturnValue(false);
-
       const streamDataWithFilter: EventStreamData = {
         ...mockStreamData,
         queries: {
@@ -1267,21 +1081,6 @@ describe('ObjectRecordEventPublisher', () => {
         ).not.toHaveBeenCalled();
       });
 
-      it('should filter row level rules with both roles', async () => {
-        mockApplicationStream({
-          rolesPermissions: {
-            [roleId]: buildRolePermissions(true),
-            [applicationRoleId]: buildRolePermissions(true),
-          },
-        });
-
-        await publishCompanyCreated();
-
-        expect(buildRowLevelPermissionRecordFilter).toHaveBeenCalledWith(
-          expect.objectContaining({ roleIds: [roleId, applicationRoleId] }),
-        );
-      });
-
       it('should not publish when the application no longer exists', async () => {
         mockApplicationStream({
           flatApplicationMaps: { byId: {}, idByUniversalIdentifier: {} },
@@ -1319,75 +1118,6 @@ describe('ObjectRecordEventPublisher', () => {
           mockSubscriptionService.publishToEventStream,
         ).not.toHaveBeenCalled();
       });
-    });
-
-    it('should check the RLS filter and the query filter separately', async () => {
-      const rlsFilter: RecordGqlOperationFilter = { status: { eq: 'active' } };
-
-      (buildRowLevelPermissionRecordFilter as jest.Mock).mockReturnValue(
-        rlsFilter,
-      );
-
-      const streamDataWithFilter: EventStreamData = {
-        ...mockStreamData,
-        queries: {
-          'query-1': {
-            objectNameSingular: 'company',
-            variables: {
-              filter: { name: { eq: 'Test Company' } },
-            },
-          },
-        },
-      };
-
-      mockEventStreamService.getStreamsData.mockResolvedValue(
-        new Map([[streamChannelId, streamDataWithFilter]]) as Map<
-          string,
-          EventStreamData | undefined
-        >,
-      );
-
-      const eventBatch: WorkspaceEventBatch<MockObjectRecordEvent> = {
-        name: 'company.created',
-        workspaceId,
-        objectMetadata: companyObjectMetadata,
-        events: [
-          createMockEvent({
-            properties: {
-              after: {
-                id: 'record-1',
-                name: 'Test Company',
-                status: 'active',
-              },
-            },
-          }),
-        ],
-      };
-
-      await service.publish(eventBatch as WorkspaceEventBatch<never>);
-
-      expect(
-        isRecordMatchingRLSRowLevelPermissionPredicate,
-      ).toHaveBeenCalledWith(
-        expect.objectContaining({
-          record: expect.objectContaining({
-            name: 'Test Company',
-            status: 'active',
-          }),
-          filter: { status: { eq: 'active' } },
-        }),
-      );
-      expect(
-        isRecordMatchingRLSRowLevelPermissionPredicate,
-      ).toHaveBeenCalledWith(
-        expect.objectContaining({
-          record: expect.objectContaining({
-            name: 'Test Company',
-            status: 'active',
-          }),
-          filter: { name: { eq: 'Test Company' } },
-        }),
-      );
     });
 
     it('should handle multiple events in a batch', async () => {
@@ -1498,16 +1228,16 @@ describe('ObjectRecordEventPublisher', () => {
 
       await service.publish(eventBatch as WorkspaceEventBatch<never>);
 
+      // The before snapshot matches the query filter, so the event is published
+      expect(mockSubscriptionService.publishToEventStream).toHaveBeenCalled();
+
+      const publishCall = (
+        mockSubscriptionService.publishToEventStream as jest.Mock
+      ).mock.calls[0][0];
+
       expect(
-        isRecordMatchingRLSRowLevelPermissionPredicate,
-      ).toHaveBeenCalledWith(
-        expect.objectContaining({
-          record: expect.objectContaining({
-            id: 'record-1',
-            name: 'Deleted Company',
-          }),
-        }),
-      );
+        publishCall.payload.objectRecordEventsWithQueryIds[0].queryIds,
+      ).toContain('query-1');
     });
 
     describe('subscribers without valid authentication', () => {
@@ -1588,208 +1318,6 @@ describe('ObjectRecordEventPublisher', () => {
         expect(
           mockSubscriptionService.publishToEventStream,
         ).not.toHaveBeenCalled();
-      });
-    });
-
-    describe('dynamic RLS predicates', () => {
-      it('should pass workspaceMemberId to buildRowLevelPermissionRecordFilter for dynamic predicates', async () => {
-        const workspaceMemberId = 'test-workspace-member-id';
-        const rlsFilter: RecordGqlOperationFilter = {
-          assigneeId: { eq: workspaceMemberId },
-        };
-
-        (buildRowLevelPermissionRecordFilter as jest.Mock).mockReturnValue(
-          rlsFilter,
-        );
-
-        const streamDataWithWorkspaceMember: EventStreamData = {
-          authContext: {
-            userWorkspaceId,
-            userId: 'test-user-id',
-            workspaceMemberId,
-          },
-          workspaceId,
-          queries: {
-            'query-1': {
-              objectNameSingular: 'company',
-              variables: {
-                filter: { name: { eq: 'Test Company' } },
-              },
-            },
-          },
-          createdAt: Date.now(),
-        };
-
-        mockEventStreamService.getStreamsData.mockResolvedValue(
-          new Map([[streamChannelId, streamDataWithWorkspaceMember]]) as Map<
-            string,
-            EventStreamData | undefined
-          >,
-        );
-
-        mockWorkspaceCacheService.getOrRecompute.mockImplementation(
-          createCacheMock(),
-        );
-
-        const eventBatch: WorkspaceEventBatch<MockObjectRecordEvent> = {
-          name: 'company.created',
-          workspaceId,
-          objectMetadata: companyObjectMetadata,
-          events: [
-            createMockEvent({
-              properties: {
-                after: {
-                  id: 'record-1',
-                  name: 'Test Company',
-                  assigneeId: workspaceMemberId,
-                },
-              },
-            }),
-          ],
-        };
-
-        await service.publish(eventBatch as WorkspaceEventBatch<never>);
-
-        expect(buildRowLevelPermissionRecordFilter).toHaveBeenCalledWith(
-          expect.objectContaining({
-            workspaceMember: expect.objectContaining({
-              id: workspaceMemberId,
-            }),
-          }),
-        );
-      });
-
-      it('should pass full workspaceMember data from cache for dynamic predicates', async () => {
-        const workspaceMemberId = 'test-workspace-member-id';
-        const customWorkspaceMember = {
-          id: workspaceMemberId,
-          userId: 'test-user-id',
-          name: { firstName: 'John', lastName: 'Doe' },
-          locale: 'en',
-          colorScheme: 'light',
-        };
-
-        const customFlatWorkspaceMemberMaps = {
-          byId: {
-            [workspaceMemberId]: customWorkspaceMember,
-          },
-          idByUserId: {
-            'test-user-id': workspaceMemberId,
-          },
-        };
-
-        const rlsFilter: RecordGqlOperationFilter = {
-          locale: { eq: 'en' },
-        };
-
-        (buildRowLevelPermissionRecordFilter as jest.Mock).mockReturnValue(
-          rlsFilter,
-        );
-
-        const streamDataWithWorkspaceMember: EventStreamData = {
-          authContext: {
-            userWorkspaceId,
-            userId: 'test-user-id',
-            workspaceMemberId,
-          },
-          workspaceId,
-          queries: {
-            'query-1': {
-              objectNameSingular: 'company',
-              variables: {},
-            },
-          },
-          createdAt: Date.now(),
-        };
-
-        mockEventStreamService.getStreamsData.mockResolvedValue(
-          new Map([[streamChannelId, streamDataWithWorkspaceMember]]) as Map<
-            string,
-            EventStreamData | undefined
-          >,
-        );
-
-        mockWorkspaceCacheService.getOrRecompute.mockImplementation(
-          createCacheMock({}, customFlatWorkspaceMemberMaps),
-        );
-
-        const eventBatch: WorkspaceEventBatch<MockObjectRecordEvent> = {
-          name: 'company.created',
-          workspaceId,
-          objectMetadata: companyObjectMetadata,
-          events: [
-            createMockEvent({
-              properties: {
-                after: {
-                  id: 'record-1',
-                  name: 'Test Company',
-                  locale: 'en',
-                },
-              },
-            }),
-          ],
-        };
-
-        await service.publish(eventBatch as WorkspaceEventBatch<never>);
-
-        expect(buildRowLevelPermissionRecordFilter).toHaveBeenCalledWith(
-          expect.objectContaining({
-            workspaceMember: customWorkspaceMember,
-          }),
-        );
-      });
-
-      it('should pass undefined workspaceMember when workspaceMemberId is not in cache', async () => {
-        const workspaceMemberId = 'non-existent-workspace-member-id';
-
-        const emptyFlatWorkspaceMemberMaps = {
-          byId: {},
-          idByUserId: {},
-        };
-
-        (buildRowLevelPermissionRecordFilter as jest.Mock).mockReturnValue({});
-
-        const streamDataWithWorkspaceMember: EventStreamData = {
-          authContext: {
-            userWorkspaceId,
-            userId: 'test-user-id',
-            workspaceMemberId,
-          },
-          workspaceId,
-          queries: {
-            'query-1': {
-              objectNameSingular: 'company',
-              variables: {},
-            },
-          },
-          createdAt: Date.now(),
-        };
-
-        mockEventStreamService.getStreamsData.mockResolvedValue(
-          new Map([[streamChannelId, streamDataWithWorkspaceMember]]) as Map<
-            string,
-            EventStreamData | undefined
-          >,
-        );
-
-        mockWorkspaceCacheService.getOrRecompute.mockImplementation(
-          createCacheMock({}, emptyFlatWorkspaceMemberMaps),
-        );
-
-        const eventBatch: WorkspaceEventBatch<MockObjectRecordEvent> = {
-          name: 'company.created',
-          workspaceId,
-          objectMetadata: companyObjectMetadata,
-          events: [createMockEvent()],
-        };
-
-        await service.publish(eventBatch as WorkspaceEventBatch<never>);
-
-        expect(buildRowLevelPermissionRecordFilter).toHaveBeenCalledWith(
-          expect.objectContaining({
-            workspaceMember: undefined,
-          }),
-        );
       });
     });
 

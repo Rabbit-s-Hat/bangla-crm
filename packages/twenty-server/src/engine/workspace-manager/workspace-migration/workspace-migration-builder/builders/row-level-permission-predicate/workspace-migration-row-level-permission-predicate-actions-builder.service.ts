@@ -1,14 +1,12 @@
-/* @license Enterprise */
-
 import { Injectable } from '@nestjs/common';
 
 import { ALL_METADATA_NAME } from 'twenty-shared/metadata';
 
-import { UniversalUpdateRowLevelPermissionPredicateAction } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/builders/row-level-permission-predicate/types/workspace-migration-row-level-permission-predicate-action.type';
+import { type UniversalUpdateRowLevelPermissionPredicateAction } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/builders/row-level-permission-predicate/types/workspace-migration-row-level-permission-predicate-action.type';
 import { WorkspaceEntityMigrationBuilderService } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/services/workspace-entity-migration-builder.service';
-import { FlatEntityUpdateValidationArgs } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/types/universal-flat-entity-update-validation-args.type';
-import { UniversalFlatEntityValidationArgs } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/types/universal-flat-entity-validation-args.type';
-import { UniversalFlatEntityValidationReturnType } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/types/universal-flat-entity-validation-result.type';
+import { type FlatEntityUpdateValidationArgs } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/types/universal-flat-entity-update-validation-args.type';
+import { type UniversalFlatEntityValidationArgs } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/types/universal-flat-entity-validation-args.type';
+import { type UniversalFlatEntityValidationReturnType } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/types/universal-flat-entity-validation-result.type';
 import { FlatRowLevelPermissionPredicateValidatorService } from 'src/engine/workspace-manager/workspace-migration/workspace-migration-builder/validators/services/flat-row-level-permission-predicate-validator.service';
 
 @Injectable()
@@ -41,14 +39,12 @@ export class WorkspaceMigrationRowLevelPermissionPredicateActionsBuilderService 
       };
     }
 
-    const { flatEntityToValidate } = args;
-
     return {
       status: 'success',
       action: {
         type: 'create',
         metadataName: 'rowLevelPermissionPredicate',
-        flatEntity: flatEntityToValidate,
+        flatEntity: args.flatEntityToValidate,
       },
     };
   }
@@ -73,18 +69,12 @@ export class WorkspaceMigrationRowLevelPermissionPredicateActionsBuilderService 
       };
     }
 
-    const {
-      flatEntityToValidate: {
-        universalIdentifier: predicateUniversalIdentifier,
-      },
-    } = args;
-
     return {
       status: 'success',
       action: {
         type: 'delete',
         metadataName: 'rowLevelPermissionPredicate',
-        universalIdentifier: predicateUniversalIdentifier,
+        universalIdentifier: args.flatEntityToValidate.universalIdentifier,
       },
     };
   }
@@ -111,16 +101,17 @@ export class WorkspaceMigrationRowLevelPermissionPredicateActionsBuilderService 
 
     const { universalIdentifier, flatEntityUpdate } = args;
 
-    const updateAction: UniversalUpdateRowLevelPermissionPredicateAction = {
-      type: 'update',
-      metadataName: 'rowLevelPermissionPredicate',
-      universalIdentifier,
-      update: flatEntityUpdate,
-    };
+    const updateRowLevelPermissionPredicateAction: UniversalUpdateRowLevelPermissionPredicateAction =
+      {
+        type: 'update',
+        metadataName: 'rowLevelPermissionPredicate',
+        universalIdentifier,
+        update: flatEntityUpdate,
+      };
 
     return {
       status: 'success',
-      action: updateAction,
+      action: updateRowLevelPermissionPredicateAction,
     };
   }
 }

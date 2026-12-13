@@ -168,26 +168,6 @@ export class MessageCampaignBatchDeliveryService {
         !blockedAddresses.has(recipient.email.trim().toLowerCase()),
     ).length;
 
-    const sendRefusal =
-      deliverableRecipientCount === 0
-        ? null
-        : await this.emailBillingService.findEmailSendRefusal({
-            workspaceId,
-            spenders: { userWorkspaceId: data.userWorkspaceId },
-            emailCount: deliverableRecipientCount,
-          });
-
-    if (isDefined(sendRefusal)) {
-      await this.settleWholeBatchAs({
-        claimToken,
-        recipients: claimedRecipients,
-        state: CAMPAIGN_DELIVERY_STATE.SKIPPED,
-        skipReason: CAMPAIGN_SKIP_REASON.OUT_OF_CREDITS,
-      });
-
-      return;
-    }
-
     const sendSlotRefusal =
       deliverableRecipientCount === 0
         ? null

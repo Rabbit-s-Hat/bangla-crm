@@ -51,6 +51,16 @@
       "label": "TypeSafe AI",
       "apiKey": "{{TYPESAFE_AI_API_KEY}}",
       "models": ["jev-latest"]
+    },
+    {
+      "name": "openrouter",
+      "npm": "@ai-sdk/openai-compatible",
+      "label": "OpenRouter",
+      "apiKey": "{{OPENROUTER_API_KEY}}",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "models": {
+        "vendor": "openrouter"
+      }
     }
   ]
 }

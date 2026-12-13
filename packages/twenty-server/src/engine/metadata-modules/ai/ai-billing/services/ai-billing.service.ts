@@ -1,6 +1,5 @@
 import { Injectable, Logger } from '@nestjs/common';
 
-import { BillingUsageService } from 'src/engine/core-modules/billing/services/billing-usage.service';
 import { UsageLimitQuotaService } from 'src/engine/core-modules/usage-limit/services/usage-limit-quota.service';
 import { type QuotaCost } from 'src/engine/core-modules/usage-limit/types/quota-cost.type';
 import { UsageOperationType } from 'src/engine/core-modules/usage/enums/usage-operation-type.enum';
@@ -29,26 +28,15 @@ export class AiBillingService {
   constructor(
     private readonly usageRecorderService: UsageRecorderService,
     private readonly aiModelRegistryService: AiModelRegistryService,
-    private readonly billingUsageService: BillingUsageService,
     private readonly usageLimitQuotaService: UsageLimitQuotaService,
   ) {}
 
-  async assertAiExecutionAllowed({
-    workspaceId,
-    operationType,
-    spenders,
-  }: {
+  // BanglaCRM has no billing: AI execution is never refused for credits or subscription.
+  async assertAiExecutionAllowed(_params: {
     workspaceId: string;
     operationType: UsageOperationType;
     spenders: UsageSpenders;
-  }): Promise<void> {
-    await this.billingUsageService.assertUsageAllowed({
-      workspaceId,
-      resourceType: UsageResourceType.AI,
-      operationType,
-      spenders,
-    });
-  }
+  }): Promise<void> {}
 
   private async consumeQuota({
     workspaceId,
